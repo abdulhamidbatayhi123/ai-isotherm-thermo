@@ -21,7 +21,7 @@ pasting.
   - E-mail: abdulhamid.batayhi@std.yildiz.edu.tr (institutional address)
   - ORCID: 0009-0007-0374-6755 (link it in the ACS profile; JCIM asks that it not be typed into the manuscript)
 - Keywords (JCIM asks for about 8-10): metal-organic frameworks; covalent organic frameworks; water adsorption;
-  adsorption isotherm; isosteric heat; temperature extrapolation; physics-informed machine learning; shape constraints;
+  adsorption isotherm; isosteric heat; temperature extrapolation; neural networks; shape constraints;
   monotonicity; pre-registration
 - Funding: none (this research received no specific funding)
 - Competing interests: none
