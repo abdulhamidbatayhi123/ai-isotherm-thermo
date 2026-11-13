@@ -39,14 +39,15 @@ uptake that falls as pressure rises; monotonicity can be built into a model or a
 pre-registered benchmark on \V{n_conf}{13} frameworks, each model predicted the isotherm at the highest or lowest
 measured temperature, \V{step_lo}{5} to \V{step_hi}{25}~K beyond its training data, and a potential-based model (P),
 monotone and linear at low pressure by construction, was compared with a relaxed, penalty-trained version of it, neural networks and
-classical models. At its accuracy-tuned weight the penalty version predicted falling or negative uptake in
-\V{h3_vpen}{9} of \V{h3_fits}{26} extrapolations, and a weight chosen post hoc on development materials still left
-\V{vw_sel_in}{4}, while the accuracy comparisons were inconclusive (ratio of P's error to the penalty version's
-\V{h1b_R}{1.10}, \V{ci_main}{95}\% confidence interval \V{h1b_lo}{0.93} to \V{h1b_hi}{1.65}; non-inferiority within
-\V{sesoi_pct}{25}\% not shown) and characteristic-curve models had the lowest median errors. Because P's heats were
+classical models. The accuracy comparisons were inconclusive (P's error over the penalty version's,
+\V{h1b_R}{1.10}; \V{ci_main}{95}\% confidence interval \V{h1b_lo}{0.93} to \V{h1b_hi}{1.65}; non-inferiority
+within \V{sesoi_pct}{25}\% not shown), characteristic-curve models had the lowest median errors, and the penalty
+version predicted falling or negative uptake in \V{h3_vpen}{9} of \V{h3_fits}{26} extrapolations at its
+accuracy-tuned weight and in \V{vw_sel_in}{4} at a post hoc weight from development materials. P's heats were
 free in sign, its isosteric heat left \V{qst_lo}{0} to \V{qst_hi}{150}~kJ\,mol$^{-1}$ in \V{h3q_p_any}{14}
-extrapolations, and the same freedom caused its worst error: shape constraints guarantee monotone isotherms without tuning a weight,
-but the temperature dependence needs constraints of its own.
+extrapolations (\V{h3q_p_neg}{10} negative), and a post hoc variant with positive heats removed its
+worst error: shape constraints guarantee monotone isotherms without tuning a weight, but the temperature dependence
+needs constraints of its own.
 \end{abstract}
 
 \section*{Introduction}
@@ -148,9 +149,9 @@ inconclusive accuracy comparison of the hard shape constraints with the penalty 
 \V{h1b_lo}{0.93} to \V{h1b_hi}{1.65}): no cost was detected, but a cost larger than the margin could not be
 excluded. The two differ in how they obtain the shape. At the weight chosen for accuracy the penalty left violations
 in \V{h3_vpen}{9} of \V{h3_fits}{26} extrapolations; in post hoc refits a far heavier weight removed them, but a
-weight chosen on the development materials left \V{vw_sel_in}{4}. The hard constraints exclude them by construction. (iii) The finding that the same model's heats left the physical range in \V{h3q_p_any}{14} of
-\V{h3_fits}{26} extrapolations because its temperature dependence is free in sign; this freedom also explains its
-worst failure.
+weight chosen on the development materials left \V{vw_sel_in}{4}. The hard constraints exclude them by construction. (iii) The finding that the same model's heats, free in sign, left the physical range in \V{h3q_p_any}{14} of
+\V{h3_fits}{26} extrapolations (\V{h3q_p_neg}{10} with negative values); a post hoc refit with positive heats traced
+its worst failure to this freedom.
 (iv) Descriptive and exploratory evidence on the temperature dependence: the characteristic curves had the lowest
 median errors, a classical isostere extrapolation could not be told apart from P (post hoc), and positive heats, added after the
 verdicts, removed P's worst failure, which marks the temperature dependence as the next thing to constrain.
@@ -393,7 +394,8 @@ at constant loading; Note~S\snote{4}).
 \label{tab:cells}
 \input{tab_cells.tex}
 \par\smallskip{\footnotesize\raggedright Median
-$E$: median held-out error in \% of $\qref$. $R$: Hodges--Lehmann ratio of P's error over the model's (below one, P
+$E$: median held-out error in \% of $\qref$, taken on $\log_{10} E$ (for the \V{h3_fits}{26} fits, the geometric
+mean of the two middle values). $R$: Hodges--Lehmann ratio of P's error over the model's (below one, P
 is more accurate) with its exact \V{ci_main}{95}\% interval, from the frozen analysis code; for V-pen, A-hard, F-none
 and C1 these are the confirmatory estimates of Figure~\ref{fig:verdicts}. Violating fits: the count of
 Figure~\ref{fig:verdicts}b (for the isostere extrapolation, in parentheses, the fits whose isosteres cross by more
@@ -617,8 +619,9 @@ neither detected an accuracy cost nor excluded one larger than the \V{sesoi_pct}
 far heavier penalty weight gave the same shape to the tolerance of the count, but only a weight found on the test
 materials did so; a weight chosen on the development materials left violations in \V{vw_sel_in}{4} of
 \V{h3_fits}{26} extrapolations. The hard constraint gives the guarantee without that choice, and no accuracy
-advantage was found. The same constraints left the temperature dependence free, and the model's worst extrapolation
-and its out-of-range heats came from that freedom. For temperature extrapolation of water isotherms in these
+advantage was found. The same constraints left the temperature dependence free in sign; the model's heats left the
+physical range in \V{h3q_p_any}{14} of \V{h3_fits}{26} extrapolations, and a post hoc refit traced its worst
+extrapolation to that freedom. For temperature extrapolation of water isotherms in these
 frameworks, the evidence points to the temperature dependence, including the signs of the heats and expansion
 coefficients, as what to constrain next, and to more measured temperatures as what to measure.
 
@@ -642,7 +645,7 @@ freeze and \V{n_ledger_post}{8} after the verdicts).
 Water adsorption isotherms of MOFs and COFs measured at several temperatures on one sample were collected from the
 primary literature and from the NIST/ARPA-E adsorption database\cite{isodb}. The confirmatory
 data come from published
-studies\cite{hanikel2019,taylor2012,nguyen2020,nguyen2022,schweng2024,rieth2017,tan2021,oppenheim2025,grunenberg2023,lin2006},
+studies\cite{hanikel2019,taylor2012,nguyen2020,nguyen2022,schweng2024,rieth2017,tan2021,oppenheim2025,grunenberg2023,lin2006}
 (the COF-SO\ID{\textsubscript{3}}H isotherms were digitized from the supporting
 information of the article's preprint\cite{schweng2023pre}), and the development data from two further studies and
 one of the same\cite{rezk2012,cadiau2015,tan2021}; Table~S1 gives the source of
@@ -894,7 +897,7 @@ synthetic truths for the heat, digitization error and model definitions (Notes S
 
 \begin{acknowledgement}
 During the preparation of this work the author used a generative AI assistant (Claude Opus~\ID{5} and Opus~\ID{5.5},
-Anthropic, through Claude Code) as a tool to assist with drafting and language editing of the manuscript, the
+Anthropic, through Claude Code and Claude Science) as a tool to assist with drafting and language editing of the manuscript, the
 Supporting Information and the cover letter (all sections), with writing and checking the code of the analysis and
 the figures (including the second scorer used to cross-check the analysis), and with checking bibliographic records.
 The author designed the study, made every scientific decision, reviewed and edited all content, and takes full

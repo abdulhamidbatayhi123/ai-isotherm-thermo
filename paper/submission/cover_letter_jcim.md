@@ -35,8 +35,9 @@ that each verdict could fail. On 13 frameworks (5 MOFs, 8 COFs), in a factorial 
   interval 0.93 to 1.65), so the pre-registered non-inferiority claim was not shown. The characteristic curves had the
   lowest median errors, and a classical isostere extrapolation could not be told apart from the hard model, although
   its isosteres crossed in 15 of 26 extrapolations.
-- The temperature dependence, left free in sign, produced heats outside 0 to 150 kJ mol⁻¹ in 14 of 26 extrapolations
-  and the worst single extrapolation, which points to constraints on the temperature dependence as the next step.
+- Left free in sign, the temperature dependence allowed heats outside 0 to 150 kJ mol⁻¹ in 14 of 26 extrapolations
+  (10 of them negative), and a post hoc refit with positive heats removed the worst single extrapolation, which points
+  to constraints on the temperature dependence as the next step.
 
 For the JCIM reader the transferable parts are the benchmark protocol, which applies to any learned model of
 scientific data with physical constraints, a table of every model in the design, and a short set of recommendations
