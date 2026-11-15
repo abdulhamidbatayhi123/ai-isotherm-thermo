@@ -110,8 +110,8 @@ def main():
     n = counts()
     sat = float(step(np.array([0.9]), T_OUT)[0])
     nl = chr(10)
-    isotherms(a1, "shape built in", 0.0, f"shape violations{nl}{n['P'][0]} of {n['P'][1]} fits")
-    isotherms(a2, "shape as penalty", real_dip() * sat, f"shape violations{nl}{n['V-pen'][0]} of {n['V-pen'][1]} fits")
+    isotherms(a1, "shape built in", 0.0, f"violations{nl}{n['P'][0]} of {n['P'][1]} fits")
+    isotherms(a2, "shape as penalty", real_dip() * sat, f"violations{nl}{n['V-pen'][0]} of {n['V-pen'][1]} fits")
     a1.set_ylabel("uptake", fontsize=PT, labelpad=1.5)
     from matplotlib.lines import Line2D
     hs = [Line2D([], [], color=fs.temp_colour(T_TRAIN[1]), lw=1.1),
