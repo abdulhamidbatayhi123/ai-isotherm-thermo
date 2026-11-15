@@ -42,7 +42,7 @@ DESC = ("<p>Archive of the repository github.com/abdulhamidbatayhi123/ai-isother
         "set is in the freeze manifest.</p>")
 
 
-VERSION = "v1.1.4"
+VERSION = "v1.1.5"
 KEYWORDS = ["metal-organic frameworks", "covalent organic frameworks", "water adsorption", "adsorption isotherm",
             "isosteric heat", "physics-informed machine learning", "shape constraints", "pre-registration",
             "benchmark"]

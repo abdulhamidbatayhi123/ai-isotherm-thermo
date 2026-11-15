@@ -7,9 +7,10 @@ pasting.
 1. Manuscript: `paper/tex/main.pdf` (the LaTeX source `paper/tex/main.tex` with figures, if the system asks for source)
 2. Supporting Information: `paper/tex/si.pdf`
 3. TOC graphic: `paper/submission/toc_graphic.tif` (3.25 x 1.75 in, 600 dpi, RGB)
-4. Cover letter: `paper/submission/jcim_checklist.pdf`, JCIM's "Submission Cover Letter and Author Checklist"
-   completed in the form's structure (the guidelines require it in lieu of a cover letter; source
-   `jcim_checklist.md`); attach `paper/submission/cover_letter_jcim.pdf` too if the system accepts a second file
+4. Cover letter: `paper/submission/cover_letter_jcim.pdf` (the live JCIM guidelines, read 2026-11-16: "A cover letter
+   must accompany every manuscript submission"; it may be pasted in or attached). Optional extra:
+   `paper/submission/jcim_checklist.pdf` (JCIM's older "Submission Cover Letter and Author Checklist" form, completed;
+   source `jcim_checklist.md`), as a supplementary file only if the system offers a slot
 
 ## Form fields
 - Journal: Journal of Chemical Information and Modeling
@@ -20,7 +21,8 @@ pasting.
     University, 34220 Istanbul, Türkiye
   - E-mail: abdulhamid.batayhi@std.yildiz.edu.tr (institutional address)
   - ORCID: 0009-0007-0374-6755 (link it in the ACS profile; JCIM asks that it not be typed into the manuscript)
-- Keywords (JCIM asks for about 8-10): metal-organic frameworks; covalent organic frameworks; water adsorption;
+- Keywords (only if the form asks; JCIM's ~8-10 keyword rule is stated for Perspectives and Reviews, and the
+  manuscript has no keyword list): metal-organic frameworks; covalent organic frameworks; water adsorption;
   adsorption isotherm; isosteric heat; temperature extrapolation; neural networks; shape constraints;
   monotonicity; pre-registration
 - Funding: none (this research received no specific funding)
@@ -35,12 +37,12 @@ pasting.
 - Generative AI: disclosed in the Acknowledgment (Claude Opus 5 and Opus 5.5, Anthropic, through Claude Code and Claude Science; drafting
   and language editing, code, bibliographic checks; the author designed the study and made every decision)
 
-## Abstract (198 words, 4 sentences, as rendered)
-Learned models of water isotherms in metal-organic and covalent organic frameworks (MOFs and COFs) can predict uptake that falls as pressure rises, and monotonicity can either be built into the model or added as a training penalty. In a pre-registered benchmark on 13 frameworks, a potential-based model (P), monotone with a finite Henry slope by construction, was compared with a penalty-trained relaxation of it, neural networks and classical models in predicting the isotherm at the highest or lowest measured temperature, 5 to 25 K beyond the nearest training temperature. None of the four accuracy comparisons separated P from its comparator (against the penalty model, error ratio 1.10, 95% confidence interval 0.93 to 1.65; non-inferiority within 25% not established), characteristic-curve models had the lowest median errors (descriptive), and the penalty model predicted falling or negative uptake in 9 of 26 extrapolations at its accuracy-tuned weight and in 4 at a post hoc weight chosen on development materials. P’s shape constraints thus guarantee monotone isotherms without tuning a weight, but not heats of physical sign or size: its isosteric heat left 0 to 150 kJ mol⁻¹ in 14 extrapolations (10 negative), so the temperature dependence needs constraints of its own.
+## Abstract (200 words, 4 sentences, as rendered)
+Learned models of water isotherms in metal-organic and covalent organic frameworks (MOFs and COFs) can predict uptake that falls as pressure rises, and monotonicity can be built into the model or added as a training penalty. In a pre-registered benchmark on 13 frameworks, a potential-based model (P), monotone with a finite Henry slope by construction, was compared with a penalty-trained relaxation of it, neural networks and classical models in predicting the isotherm at the highest or lowest measured temperature, 5 to 25 K beyond the nearest training temperature. None of the four accuracy comparisons separated P from its comparator (against the penalty model, error ratio 1.10, 95% confidence interval 0.93 to 1.65; non-inferiority within 25% not established), characteristic-curve models had the lowest median errors (descriptive), and the penalty model predicted falling or negative uptake in 9 of 26 extrapolations at its accuracy-tuned weight and in 4 at a post hoc weight chosen on development materials. P’s shape constraints guarantee monotone isotherms without tuning a weight, but not heats of physical sign or size: its isosteric heat left the range 0 to 150 kJ mol⁻¹ in 14 extrapolations (10 negative, post hoc), so the temperature dependence needs constraints of its own.
 
 ## Data and software availability
 Code, run records, results, pre-registration and freeze manifest: https://github.com/abdulhamidbatayhi123/ai-isotherm-thermo,
-archived at https://doi.org/10.5281/zenodo.24264148 (v1.1.4). Isotherm point lists: 6 confirmatory and 1 development
+archived at https://doi.org/10.5281/zenodo.24265911 (v1.1.5). Isotherm point lists: 6 confirmatory and 1 development
 materials with CC BY 4.0 sources are public in data/open; 6 confirmatory and 3 development materials are extracted by
 the repository's scripts from free sources (NIST/ARPA-E database, open-access source data and supporting information);
 COF-432 comes from a subscription article (list available to the editor and reviewers in confidence).

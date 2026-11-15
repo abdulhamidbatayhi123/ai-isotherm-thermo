@@ -3,7 +3,7 @@ those against the results files); the X-7/X-8 numbers are in results/vpen_weight
 and results/isostere_baseline.json. Editor-in-Chief and address as given in the live JCIM author guidelines
 (researcher-resources.acs.org, read 2026-11-11). Re-check the numbers against the final build before submitting. -->
 
-15 November 2026
+16 November 2026
 
 Prof. Kenneth M. Merz, Jr.\
 Editor-in-Chief, Journal of Chemical Information and Modeling
@@ -23,7 +23,8 @@ does not propose a model that wins. It asks whether a constraint strategy change
 that a null answer could be told apart from an inconclusive one; here the accuracy comparison was inconclusive, and
 the paper says so. The comparisons, an equivalence margin, the words of every possible outcome (including a classical
 model that wins) and the analysis code were frozen before any confirmatory fit, and synthetic data checked beforehand
-that each verdict could fail. On 13 frameworks (5 MOFs, 8 COFs), in a factorial design crossing the shape constraint
+which verdicts could fail (one that could not was made descriptive; for the primary one, a penalty win could not be
+produced). On 13 frameworks (5 MOFs, 8 COFs), in a factorial design crossing the shape constraint
 (none, penalty, hard) with the temperature structure, the results are:
 
 - The hard constraints gave monotone, non-negative isotherms in every fit, whereas the penalty at its accuracy-tuned
@@ -32,7 +33,7 @@ that each verdict could fail. On 13 frameworks (5 MOFs, 8 COFs), in a factorial 
   test materials did so: the lightest weight that removed the violations on the development materials left
   violations in 4 of 26 test extrapolations. The hard constraint gives the guarantee without that choice; no accuracy advantage was found.
 - The accuracy comparisons were inconclusive. Against the penalty model the error ratio was 1.10 (95% confidence
-  interval 0.93 to 1.65), so the pre-registered non-inferiority claim was not shown. The characteristic curves had the
+  interval 0.93 to 1.65), so the pre-registered non-inferiority claim was not established. The characteristic curves had the
   lowest median errors, and a classical isostere extrapolation could not be told apart from the hard model, although
   its isosteres crossed in 15 of 26 extrapolations.
 - Left free in sign, the temperature dependence allowed heats outside 0 to 150 kJ mol⁻¹ in 14 of 26 extrapolations
@@ -45,7 +46,7 @@ for learned isotherm models in the Discussion. The work also matches the journal
 frozen pre-registration and its hash manifest, a public ledger of every deviation and every analysis added after the
 verdicts, a separately written second scorer, all run records, and a manuscript build that checks every number in
 the text against its source file are public (github.com/abdulhamidbatayhi123/ai-isotherm-thermo; archived at
-doi:10.5281/zenodo.24264148). Following the journal's 2020 editorial on data sharing, the isotherm point lists
+doi:10.5281/zenodo.24265911). Following the journal's 2020 editorial on data sharing, the isotherm point lists
 from openly licensed sources are public, the repository's scripts extract those of all but one other material from
 freely available sources, and the remaining list, from a subscription article, is available to the editor and
 reviewers in confidence.

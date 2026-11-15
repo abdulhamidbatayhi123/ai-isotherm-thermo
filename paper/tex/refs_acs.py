@@ -59,10 +59,10 @@ OVERRIDES = {
     "krishnapriyan2021": "Krishnapriyan, A. S.; Gholami, A.; Zhe, S.; Kirby, R. M.; Mahoney, M. W. Characterizing possible "
                          "failure modes in physics-informed neural networks. In " + BS + "textit{Advances in Neural "
                          "Information Processing Systems 34}; Curran Associates, 2021; pp 26548--26560. arXiv:2109.01050.",
-    # this study's archive (scripts/zenodo_draft_p3a.py), v1.1.4 published on Zenodo 2026-11-16
+    # this study's archive (scripts/zenodo_draft_p3a.py), v1.1.5 published on Zenodo 2026-11-16
     "zenodo_p3a": "Batayhi, A. Code, results and pre-registration for: Hard constraints or penalties? Temperature "
-                  "extrapolation of MOF and COF water isotherms, Ver. 1.1.4; Zenodo, 2026. "
-                  "DOI: 10.5281/zenodo.24264148.",
+                  "extrapolation of MOF and COF water isotherms, Ver. 1.1.5; Zenodo, 2026. "
+                  "DOI: 10.5281/zenodo.24265911.",
     "isodb": "Siderius, D. W.; Shen, V. K.; Johnson, R. D., III; van Zee, R. D., Eds. " + BS + "textit{NIST/ARPA-E "
              "Database of Novel and Emerging Adsorbent Materials}; National Institute of Standards and Technology: "
              "Gaithersburg, MD, 2020; Ver. 1.0.4. DOI: 10.18434/T43882 "

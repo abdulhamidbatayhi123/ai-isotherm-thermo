@@ -108,3 +108,13 @@ pre-registration did not specify, written after the confirmatory verdicts were k
   models differ by colour alone; the TOC dip scaled to the largest real V-pen fall (it was about 1.7 times larger)
   and the violation counts (0 and 9 of 26) read from results/verdicts.json. Three proposals rejected (a cover-letter
   claim that overreached its source, cutting a relevant reference, reordering sections).
+- 2026-11-16, final independent read (workflow wf_5f02e268-beb: three readers, each finding checked by two
+  skeptics; 38 of 42 confirmed): wording fixed where it said more than the results or the ledger. MOF-801 check
+  names its five models; the development-weight rule (X-8) is now said to have been written after the X-7
+  confirmatory counts were known (a check of transfer, not a blind test); the sign/domain split of the
+  pre-registered heat count is labelled post hoc; "fitted equally well" restored to "within 9 %" (as X-6); a
+  near-significant sensitivity result reads "inconclusive"; the main text now states, as PREREG 7.4 requires, that the
+  failure direction of the primary comparison (penalty better) could not be produced synthetically; the ledger description in Methods counts the dated
+  post-verdict entries; figure and cross-reference fixes. Package: the cover letter is the required upload (the live
+  JCIM guidelines require one with every submission), the checklist is optional; the data README lists the
+  materials used only in the sensitivity variants. No result changes.

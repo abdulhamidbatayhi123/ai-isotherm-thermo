@@ -32,7 +32,8 @@ isosteric heat; digitization error; model definitions); references.
 \caption*{Table~S1: The \V{n_conf}{13} confirmatory materials (conf.) and the
 \W{n_dev_word_l}{four} development materials (dev.) after the inclusion rules and the preprocessing. Data: how
 the points were obtained (vector or raster digitization of the published figure, numeric source data, or the NIST
-adsorption database, ISODB). $n_T$: number of temperatures; Points per $T$: points per temperature with $\pss \le
+adsorption database, ISODB). For COF-SO\ID{\textsubscript{3}}H the Source DOI is the published article; its points were
+read from Figure~\ID{S2} of the supporting information of the article's preprint (\ID{10.26434/chemrxiv-2023-mlmlv}). $n_T$: number of temperatures; Points per $T$: points per temperature with $\pss \le
 \V{rule2_cut}{0.90}$; $\qref$: the largest uptake over all temperatures in this range, used only for scoring.
 Every decision and its reason is in data/inclusion\_log.csv; how to obtain each point list (open file, script
 from a free source or subscription source) is in data/open/README.md.}
@@ -139,8 +140,8 @@ better'' ($R = \V{fw_h1a}{0.33}$): with two training temperatures the free netwo
 comparison cannot fail and is reported descriptively. In FLAT the unconstrained network F-none violated
 physics ``often''. In SUB, built for V-pen to win, P was slightly better ($R = \V{sub_h1b}{0.96}$,
 \V{sub_h1b_lo}{0.94} to \V{sub_h1b_hi}{0.99}); the mixture of Langmuir terms in P approximates a sub-linear isotherm
-over the measured range. The accuracy comparison of hard constraints with penalties therefore could not be made to
-fail synthetically, and it is tested as non-inferiority. The rival claim, that penalties suffice for accuracy,
+over the measured range. The failure direction of the accuracy comparison of hard constraints with penalties (penalty better) therefore
+could not be produced synthetically, and it is tested as non-inferiority. The rival claim, that penalties suffice for accuracy,
 predicts the same equivalence, so accuracy alone cannot separate the two approaches; admissibility (H3) is the
 comparison that can.
 
