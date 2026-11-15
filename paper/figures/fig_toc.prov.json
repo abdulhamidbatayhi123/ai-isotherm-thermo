@@ -5,15 +5,20 @@
   44.4
  ],
  "font_pt": [
-  7.0,
+  6.5,
   8.0
  ],
- "made": "2026-11-11 08:25:06",
+ "made": "2026-11-16 01:37:42",
  "hash": "sha256, text files LF-normalised",
  "style": "paper/figstyle.py",
  "style_sha256": "0f686c79fe640ab42dfcbbe4af42df4dfb1fb2f8a965f1fd038daae17597217e",
  "script": "paper/fig_toc.py",
- "script_sha256": "c2756ad4f9d5137d01ccdcc6a2fd9b73243bb20121869fbe5411af51e2429436",
- "inputs": {},
+ "script_sha256": "365830bfb1ad81295f62ef4742f4129b0c0d4c8ddf5a76f67f1d7282850b48a5",
+ "inputs": {
+  "results/verdicts.json": "727112e3b39e6385d188f5255b89af4193d3529f826d2adc2dc7ffc3f729374a",
+  "results/refit_diagnostics.shard0.jsonl": "a9a716306005b1b8a5f17dd7992721621357d1980e359c6832b19525d095809b",
+  "results/refit_diagnostics.shard1.jsonl": "0d06607cee60352ab80457d511672f55d99e00aae064cd82494d5e31a079f51c",
+  "results/refit_diagnostics.shard2.jsonl": "0d003262cc66e3549a11d70769329514d0a9e39ac39593fd76764965de350a6b"
+ },
  "git_dirty_files": []
 }

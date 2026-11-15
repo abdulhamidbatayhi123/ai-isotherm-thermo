@@ -9103,5 +9103,768 @@
    ]
   },
   "type": "journal-article"
+ },
+ "chen2022jcim": {
+  "DOI": "10.1021/acs.jcim.2c00876",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-8746-9917",
+    "authenticated-orcid": true,
+    "given": "Pin",
+    "family": "Chen",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "National Supercomputer Center in Guangzhou, School of Computer Science and Engineering, Sun Yat-sen University, 132 East Circle at University City, Guangzhou510006, P. R. China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rui",
+    "family": "Jiao",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Computer Science and Technology, Tsinghua University, Haidian District, Beijing100084, P. R. China"
+     },
+     {
+      "name": "Institute for AI Industry Research, Tsinghua University, Haidian District, Beijing100084, P. R. China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jinyu",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "National Supercomputer Center in Guangzhou, School of Computer Science and Engineering, Sun Yat-sen University, 132 East Circle at University City, Guangzhou510006, P. R. China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yang",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Computer Science and Technology, Tsinghua University, Haidian District, Beijing100084, P. R. China"
+     },
+     {
+      "name": "Institute for AI Industry Research, Tsinghua University, Haidian District, Beijing100084, P. R. China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yutong",
+    "family": "Lu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "National Supercomputer Center in Guangzhou, School of Computer Science and Engineering, Sun Yat-sen University, 132 East Circle at University City, Guangzhou510006, P. R. China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "editor": null,
+  "title": [
+   "Interpretable Graph Transformer Network for Predicting Adsorption Isotherms of Metal–Organic Frameworks"
+  ],
+  "container-title": [
+   "Journal of Chemical Information and Modeling"
+  ],
+  "short-container-title": [
+   "J. Chem. Inf. Model."
+  ],
+  "volume": "62",
+  "issue": "22",
+  "page": "5446-5456",
+  "article-number": null,
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     11,
+     1
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2022,
+     11,
+     28
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2022,
+     11,
+     1
+    ]
+   ]
+  },
+  "type": "journal-article"
+ },
+ "zhang2025jcim": {
+  "DOI": "10.1021/acs.jcim.5c00341",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-5174-1875",
+    "authenticated-orcid": true,
+    "given": "Shuhao",
+    "family": "Zhang",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Chemistry",
+      "place": [
+       "Pittsburgh, United States"
+      ]
+     },
+     {
+      "name": "Carnegie Mellon University",
+      "place": [
+       "Pittsburgh, United States"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Michael",
+    "family": "Chigaev",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Theoretical Division",
+      "place": [
+       "Los Alamos, United States"
+      ]
+     },
+     {
+      "name": "Los Alamos National Laboratory",
+      "place": [
+       "Los Alamos, United States"
+      ]
+     },
+     {
+      "name": "Department of Electrical Engineering and Computer Sciences",
+      "place": [
+       "Berkeley, United States"
+      ]
+     },
+     {
+      "name": "University of California Berkeley",
+      "place": [
+       "Berkeley, United States"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7581-8497",
+    "authenticated-orcid": true,
+    "given": "Olexandr",
+    "family": "Isayev",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Chemistry",
+      "place": [
+       "Pittsburgh, United States"
+      ]
+     },
+     {
+      "name": "Carnegie Mellon University",
+      "place": [
+       "Pittsburgh, United States"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-1321-4246",
+    "authenticated-orcid": true,
+    "given": "Richard A.",
+    "family": "Messerly",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Theoretical Division",
+      "place": [
+       "Los Alamos, United States"
+      ]
+     },
+     {
+      "name": "Los Alamos National Laboratory",
+      "place": [
+       "Los Alamos, United States"
+      ]
+     },
+     {
+      "name": "Oak Ridge Leadership Computing Facility",
+      "place": [
+       "Oak Ridge, United States"
+      ]
+     },
+     {
+      "name": "Oak Ridge National Laboratory",
+      "place": [
+       "Oak Ridge, United States"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9001-9973",
+    "authenticated-orcid": true,
+    "given": "Nicholas",
+    "family": "Lubbers",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Computer, Computational, and Statistical Sciences Division",
+      "place": [
+       "Los Alamos, United States"
+      ]
+     },
+     {
+      "name": "Los Alamos National Laboratory",
+      "place": [
+       "Los Alamos, United States"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "editor": null,
+  "title": [
+   "Including Physics-Informed Atomization Constraints in Neural Networks for Reactive Chemistry"
+  ],
+  "container-title": [
+   "Journal of Chemical Information and Modeling"
+  ],
+  "short-container-title": [
+   "J. Chem. Inf. Model."
+  ],
+  "volume": "65",
+  "issue": "9",
+  "page": "4367-4380",
+  "article-number": null,
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     29
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     12
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     29
+    ]
+   ]
+  },
+  "type": "journal-article"
+ },
+ "wang2026jcim": {
+  "DOI": "10.1021/acs.jcim.6c00199",
+  "author": [
+   {
+    "given": "Junhao",
+    "family": "Wang",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "School of Artifical Intelligence",
+      "place": [
+       "Tian Jin, China"
+      ]
+     },
+     {
+      "name": "Hebei University of Technology",
+      "place": [
+       "Tian Jin, China"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0006-7353-7249",
+    "authenticated-orcid": true,
+    "given": "JinLin",
+    "family": "Ye",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Artifical Intelligence",
+      "place": [
+       "Tian Jin, China"
+      ]
+     },
+     {
+      "name": "Hebei University of Technology",
+      "place": [
+       "Tian Jin, China"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0109-5334",
+    "authenticated-orcid": true,
+    "given": "Wei",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Artifical Intelligence",
+      "place": [
+       "Tian Jin, China"
+      ]
+     },
+     {
+      "name": "Hebei University of Technology",
+      "place": [
+       "Tian Jin, China"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "editor": null,
+  "title": [
+   "GHGEAT: Gibbs–Helmholtz-Constrained Graph External Attention for Temperature-Dependent Activity Coefficient Prediction at Infinite Dilution"
+  ],
+  "container-title": [
+   "Journal of Chemical Information and Modeling"
+  ],
+  "short-container-title": [
+   "J. Chem. Inf. Model."
+  ],
+  "volume": "66",
+  "issue": "7",
+  "page": "3759-3773",
+  "article-number": null,
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     31
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     4,
+     13
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     31
+    ]
+   ]
+  },
+  "type": "journal-article"
+ },
+ "ash2025": {
+  "DOI": "10.1021/acs.jcim.5c01609",
+  "author": [
+   {
+    "given": "Jeremy R.",
+    "family": "Ash",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Johnson & Johnson Innovative Medicine",
+      "place": [
+       "Spring House, United States"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0006-2742-4817",
+    "authenticated-orcid": true,
+    "given": "Cas",
+    "family": "Wognum",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Valence Laboratories",
+      "place": [
+       "Montréal, Canada"
+      ]
+     },
+     {
+      "name": "Recursion Pharmaceuticals",
+      "place": [
+       "Salt Lake City, United States"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-2992-3402",
+    "authenticated-orcid": true,
+    "given": "Raquel",
+    "family": "Rodríguez-Pérez",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Novartis Pharma AG",
+      "place": [
+       "Basel, Switzerland"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Matteo",
+    "family": "Aldeghi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Bayer Research and Innovation Center",
+      "place": [
+       "Cambridge, United States"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-3645-172X",
+    "authenticated-orcid": true,
+    "given": "Alan C.",
+    "family": "Cheng",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Merck & Co., Inc.",
+      "place": [
+       "South San Francisco, United States"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Djork-Arné",
+    "family": "Clevert",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Pfizer Research and Development",
+      "place": [
+       "Berlin, Germany"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4970-6461",
+    "authenticated-orcid": true,
+    "given": "Ola",
+    "family": "Engkvist",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Computer Science and Engineering",
+      "place": [
+       "Gothenburg, Sweden"
+      ]
+     },
+     {
+      "name": "Chalmers University of Technology & University of Gothenburg",
+      "place": [
+       "Gothenburg, Sweden"
+      ]
+     },
+     {
+      "name": "Molecular AI",
+      "place": [
+       "Gothenburg, Sweden"
+      ]
+     },
+     {
+      "name": "Discovery Sciences AstraZeneca R&D",
+      "place": [
+       "Gothenburg, Sweden"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9767-2043",
+    "authenticated-orcid": true,
+    "given": "Cheng",
+    "family": "Fang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Blueprint Medicines Corporation",
+      "place": [
+       "Cambridge, United States"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Daniel J.",
+    "family": "Price",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Nimbus Therapeutics",
+      "place": [
+       "Boston, United States"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jacqueline M.",
+    "family": "Hughes-Oliver",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Statistics",
+      "place": [
+       "Raleigh, United States"
+      ]
+     },
+     {
+      "name": "North Carolina State University",
+      "place": [
+       "Raleigh, United States"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-2860-7958",
+    "authenticated-orcid": true,
+    "given": "W. Patrick",
+    "family": "Walters",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Relay Therapeutics",
+      "place": [
+       "Cambridge, United States"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "editor": null,
+  "title": [
+   "Practically Significant Method Comparison Protocols for Machine Learning in Small Molecule Drug Discovery"
+  ],
+  "container-title": [
+   "Journal of Chemical Information and Modeling"
+  ],
+  "short-container-title": [
+   "J. Chem. Inf. Model."
+  ],
+  "volume": "65",
+  "issue": "18",
+  "page": "9398-9411",
+  "article-number": null,
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     9,
+     11
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     9,
+     22
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     9,
+     11
+    ]
+   ]
+  },
+  "type": "journal-article"
  }
 }

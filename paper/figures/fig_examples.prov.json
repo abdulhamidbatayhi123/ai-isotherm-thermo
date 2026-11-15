@@ -8,12 +8,12 @@
   6.0,
   8.0
  ],
- "made": "2026-11-12 03:31:09",
+ "made": "2026-11-16 01:30:51",
  "hash": "sha256, text files LF-normalised",
  "style": "paper/figstyle.py",
  "style_sha256": "0f686c79fe640ab42dfcbbe4af42df4dfb1fb2f8a965f1fd038daae17597217e",
  "script": "paper/fig_examples.py",
- "script_sha256": "9c4668c104d62fd8e71e68f30ea87f576b58e26b36d0aa773da3a96936b715a4",
+ "script_sha256": "43cfd18831aabb28e5f3d18ec1588da5fc3ef2723e2f5a0e791680a9fb655eb4",
  "inputs": {
   "results/refit_diagnostics.shard0.jsonl": "a9a716306005b1b8a5f17dd7992721621357d1980e359c6832b19525d095809b",
   "results/refit_diagnostics.shard1.jsonl": "0d06607cee60352ab80457d511672f55d99e00aae064cd82494d5e31a079f51c",

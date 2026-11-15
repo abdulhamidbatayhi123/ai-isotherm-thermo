@@ -93,3 +93,18 @@ pre-registration did not specify, written after the confirmatory verdicts were k
   digitized and not added, because the verdicts were known; adding a material now would be a post hoc change of the
   confirmatory set. The manuscript discloses it (Results, "One calorimetric value"; Limitations). No frozen file or
   verdict changes.
+
+## Presentation (no result changes)
+
+- 2026-11-16, presentation round for JCIM: lessons from the author's sibling papers (PINN machining Paper 1 reviewer
+  reports, Paper A review rounds) and a live study of JCIM's guidelines and recent papers, turned into 20 proposed
+  changes; 17 kept by at least two of three independent checkers (referee, integrity, evidence). Applied: shorter
+  four-sentence abstract (every number unchanged; the post hoc P-sign clause moved out of it); contributions,
+  recommendations, limitations and conclusions as labelled lists, each item tagged pre-registered, post hoc or
+  descriptive; plain section headings instead of run-ins; "Data curation" heading (a JCIM criterion); captions
+  readable without the text (Figure 2 codes defined, ledger codes removed from Figure 3); a one-paragraph summary at
+  the start of Results; the registration stated as self-held (hashes prove content, not time); four JCIM papers cited
+  (Chen 2022, Zhang 2025, Wang 2026, Ash 2025; each read at its source); Figure 3 curves carry markers so no two
+  models differ by colour alone; the TOC dip scaled to the largest real V-pen fall (it was about 1.7 times larger)
+  and the violation counts (0 and 9 of 26) read from results/verdicts.json. Three proposals rejected (a cover-letter
+  claim that overreached its source, cutting a relevant reference, reordering sections).
