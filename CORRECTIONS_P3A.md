@@ -74,3 +74,22 @@ pre-registration did not specify, written after the confirmatory verdicts were k
   "Submission Cover Letter and Author Checklist" completed (paper/submission/jcim_checklist.md/.pdf); the author's
   Paper 1 preprint cited where bed models need temperature-dependent isotherms; SI page size Letter like the
   manuscript. No result changes.
+- 2026-11-15, pre-submission live audit of all 61 references and a novelty refresh (Claude Code; research/lit_3a_ml.md
+  section J): wording corrected where a source supports less than the text said (the characteristic curve is "a
+  common", not "the standard", temperature model; Rittig 2023 is the Gibbs-Duhem penalty, the excess-Gibbs-energy
+  networks are the later works; the excess enthalpy follows from the temperature derivative through Gibbs-Helmholtz;
+  the neural ODE learns dq/dp; Siperstein 2021 fits only the Langmuir model across temperatures; Kim 2016 also gives
+  uptake-resolved heats). Seven newer or missed works cited (Pavsek 2026, Fox 2024, Kim 2020, Zhang 2023, Huan 2026,
+  Mayer 2024, Heinselman 2026); none tests hard against penalty constraints for the temperature extrapolation of
+  measured water isotherms. Reference style made uniform (source dashes, ACS proceedings form). No result changes.
+
+## Data curation found after the verdicts
+
+- 2026-11-15, found by the pre-submission reference audit: MOF-801 (Kim 2018, Nat. Commun. 9, 1191) was excluded
+  under rule 2 (seven points per temperature; PREREG_P3A.md line 90, data/inclusion_log.csv) from the main-text
+  Figure 1b, which ends at 40 % RH. Supplementary Figure 6a of the same study (a raster image, read 2026-11-15) extends
+  the isotherms at 15, 25, 45 and 65 C to 80 to 90 % RH. It was not examined before the freeze. Whether MOF-801 would
+  have passed rules 1, 2 and 5 is open: the 15 and 25 C markers largely overlap (rule 5, occlusion). It was not
+  digitized and not added, because the verdicts were known; adding a material now would be a post hoc change of the
+  confirmatory set. The manuscript discloses it (Results, "One calorimetric value"; Limitations). No frozen file or
+  verdict changes.

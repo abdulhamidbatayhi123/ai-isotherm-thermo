@@ -32,36 +32,40 @@ OVERRIDES = {
                   "Gimelshein, N.; Antiga, L.; Desmaison, A.; Kopf, A.; Yang, E.; DeVito, Z.; Raison, M.; Tejani, A.; "
                   "Chilamkurthy, S.; Steiner, B.; Fang, L.; Bai, J.; Chintala, S. PyTorch: an imperative style, "
                   "high-performance deep learning library. In " + BS + "textit{Advances in Neural Information "
-                  "Processing Systems 32}, " + BS + "textbf{2019}. arXiv:1912.01703.",
+                  "Processing Systems 32}; Curran Associates, 2019. arXiv:1912.01703.",
     "mckinney2010": "McKinney, W. Data structures for statistical computing in Python. In " + BS + "textit{Proceedings "
-                    "of the 9th Python in Science Conference}, " + BS + "textbf{2010}; pp 56--61. "
+                    "of the 9th Python in Science Conference}; SciPy, 2010; pp 56--61. "
                     "DOI: 10.25080/Majora-92bf1922-00a.",
     "schweng2023pre": "Schweng, P.; Li, C.; Guggenberger, P.; Kleitz, F.; Woodward, R. T. A sulfonated covalent organic "
                       "framework for atmospheric water harvesting. " + BS + "textit{ChemRxiv} " + BS + "textbf{2023}. "
                       "DOI: 10.26434/chemrxiv-2023-mlmlv.",
     "liu2020cert": "Liu, X.; Han, X.; Zhang, N.; Liu, Q. Certified monotonic neural networks. In " + BS +
-                   "textit{Advances in Neural Information Processing Systems 33}, " + BS + "textbf{2020}; "
+                   "textit{Advances in Neural Information Processing Systems 33}; Curran Associates, 2020; "
                    "pp 15427--15438. arXiv:2011.10219.",
     "amos2017": "Amos, B.; Xu, L.; Kolter, J. Z. Input convex neural networks. In " + BS + "textit{Proceedings of the "
-                "34th International Conference on Machine Learning}; PMLR, " + BS + "textbf{2017}; Vol. 70, "
+                "34th International Conference on Machine Learning}; PMLR, 2017; Vol. 70, "
                 "pp 146--155. arXiv:1609.07152.",
     "wehenkel2019": "Wehenkel, A.; Louppe, G. Unconstrained monotonic neural networks. In " + BS + "textit{Advances "
-                    "in Neural Information Processing Systems 32}, " + BS + "textbf{2019}. arXiv:1908.05164.",
+                    "in Neural Information Processing Systems 32}; Curran Associates, 2019. arXiv:1908.05164.",
     "cheng2026": "Cheng, B. Equivariant learning of a transferable three-dimensional classical density functional. "
-                 + BS + "textit{arXiv} " + BS + "textbf{2026}, arXiv:2608.13506. https://arxiv.org/abs/2608.13506.",
+                 + BS + "textit{arXiv} " + BS + "textbf{2026}, arXiv:2608.13506. DOI: 10.48550/arXiv.2608.13506.",
     # verified live 2026-11-11: arXiv API (1706.02025, 2109.01050) and proceedings.neurips.cc (NeurIPS 34, pp 26548-26560)
     "marquezneila2017": "M" + BS + "'{a}rquez-Neila, P.; Salzmann, M.; Fua, P. Imposing hard constraints on deep networks: "
-                        "promises and limitations. " + BS + "textit{arXiv} " + BS + "textbf{2017}, arXiv:1706.02025.",
+                        "promises and limitations. " + BS + "textit{arXiv} " + BS + "textbf{2017}, arXiv:1706.02025. DOI: 10.48550/arXiv.1706.02025.",
+    # verified live 2026-11-15: arxiv.org/abs/2609.36947 (authors, title) and DataCite (DOI findable)
+    "pavsek2026": "Pav" + BS + "v{s}ek, J.; Rittig, J. G.; Mitsos, A. A systematic comparison of hard- and "
+                  "soft-constrained physics-informed molecular machine learning with the Clapeyron equation. "
+                  + BS + "textit{arXiv} " + BS + "textbf{2026}, arXiv:2609.36947. DOI: 10.48550/arXiv.2609.36947.",
     "krishnapriyan2021": "Krishnapriyan, A. S.; Gholami, A.; Zhe, S.; Kirby, R. M.; Mahoney, M. W. Characterizing possible "
                          "failure modes in physics-informed neural networks. In " + BS + "textit{Advances in Neural "
-                         "Information Processing Systems 34}, " + BS + "textbf{2021}; pp 26548--26560. arXiv:2109.01050.",
-    # this study's archive (scripts/zenodo_draft_p3a.py), published on Zenodo 2026-11-11
+                         "Information Processing Systems 34}; Curran Associates, 2021; pp 26548--26560. arXiv:2109.01050.",
+    # this study's archive (scripts/zenodo_draft_p3a.py), v1.1.3 published on Zenodo 2026-11-15
     "zenodo_p3a": "Batayhi, A. Code, results and pre-registration for: Hard constraints or penalties? Temperature "
-                  "extrapolation of MOF and COF water isotherms, version 1.1.2. Zenodo, " + BS + "textbf{2026}. "
-                  "DOI: 10.5281/zenodo.24243511.",
+                  "extrapolation of MOF and COF water isotherms, Ver. 1.1.3; Zenodo, 2026. "
+                  "DOI: 10.5281/zenodo.24260611.",
     "isodb": "Siderius, D. W.; Shen, V. K.; Johnson, R. D., III; van Zee, R. D., Eds. " + BS + "textit{NIST/ARPA-E "
              "Database of Novel and Emerging Adsorbent Materials}; National Institute of Standards and Technology: "
-             "Gaithersburg, MD, " + BS + "textbf{2020}; version 1.0.4. DOI: 10.18434/T43882 "
+             "Gaithersburg, MD, 2020; Ver. 1.0.4. DOI: 10.18434/T43882 "
              "(accessed October 13, 2026).",
 }
 

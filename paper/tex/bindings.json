@@ -1699,6 +1699,42 @@
   "ps_fits_all": {
    "expr": "len(PS0+PS1)",
    "fmt": "d"
+  },
+  "l_kim20_T": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "from one isotherm at 298 K"
+  },
+  "l_kim20_n": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "GCMC data of 4,951 CoRE-MOF"
+  },
+  "k16_T1": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "heats against uptake at 30 and 100 C (Fig. 5c)"
+  },
+  "k16_T2": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "heats against uptake at 30 and 100 C (Fig. 5c)"
+  },
+  "k18_fig_rh": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "at 40 % RH (seven points per temperature in the window)"
+  },
+  "k18_lo": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "extends the isotherms at 15, 25, 45 and 65 C to 80 to 90 % RH"
+  },
+  "k18_hi": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "extends the isotherms at 15, 25, 45 and 65 C to 80 to 90 % RH"
+  },
+  "k18_rh_lo": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "extends the isotherms at 15, 25, 45 and 65 C to 80 to 90 % RH"
+  },
+  "k18_rh_hi": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "extends the isotherms at 15, 25, 45 and 65 C to 80 to 90 % RH"
   }
  }
 }

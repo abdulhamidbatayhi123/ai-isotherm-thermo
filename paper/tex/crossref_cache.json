@@ -7803,5 +7803,1305 @@
   "published-print": null,
   "published-online": null,
   "type": "posted-content"
+ },
+ "kim2020": {
+  "DOI": "10.1021/acs.jpcc.0c01757",
+  "author": [
+   {
+    "given": "Seo-Yul",
+    "family": "Kim",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Chemical and Biomolecular Engineering, Yonsei University, 50 Yonsei-ro, Seodaemun-gu, Seoul 03722, Korea"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Seung-Ik",
+    "family": "Kim",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Chemical and Biomolecular Engineering, Yonsei University, 50 Yonsei-ro, Seodaemun-gu, Seoul 03722, Korea"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-3447-4058",
+    "authenticated-orcid": true,
+    "given": "Youn-Sang",
+    "family": "Bae",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Chemical and Biomolecular Engineering, Yonsei University, 50 Yonsei-ro, Seodaemun-gu, Seoul 03722, Korea"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "editor": null,
+  "title": [
+   "Machine-Learning-Based Prediction of Methane Adsorption Isotherms at Varied Temperatures for Experimental Adsorbents"
+  ],
+  "container-title": [
+   "The Journal of Physical Chemistry C"
+  ],
+  "short-container-title": [
+   "J. Phys. Chem. C"
+  ],
+  "volume": "124",
+  "issue": "36",
+  "page": "19538-19547",
+  "article-number": null,
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     8,
+     13
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2020,
+     9,
+     10
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2020,
+     8,
+     13
+    ]
+   ]
+  },
+  "type": "journal-article"
+ },
+ "zhang2023": {
+  "DOI": "10.1021/acssuschemeng.3c01233",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-9444-8479",
+    "authenticated-orcid": true,
+    "given": "Zhiming",
+    "family": "Zhang",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Joint School of National University of Singapore and Tianjin University, International Campus of Tianjin University, Binhai New City, Fuzhou 350207, P. R. China"
+     },
+     {
+      "name": "Department of Chemical and Biomolecular Engineering, National University of Singapore, Singapore 117576, Singapore"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hongjian",
+    "family": "Tang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Chemical and Biomolecular Engineering, National University of Singapore, Singapore 117576, Singapore"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7583-1683",
+    "authenticated-orcid": true,
+    "given": "Mao",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Chemical and Biomolecular Engineering, National University of Singapore, Singapore 117576, Singapore"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Bohui",
+    "family": "Lyu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Joint School of National University of Singapore and Tianjin University, International Campus of Tianjin University, Binhai New City, Fuzhou 350207, P. R. China"
+     },
+     {
+      "name": "Department of Chemical and Biomolecular Engineering, National University of Singapore, Singapore 117576, Singapore"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0048-8849",
+    "authenticated-orcid": true,
+    "given": "Zhongyi",
+    "family": "Jiang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Joint School of National University of Singapore and Tianjin University, International Campus of Tianjin University, Binhai New City, Fuzhou 350207, P. R. China"
+     },
+     {
+      "name": "Key Laboratory for Green Chemical Technology of Ministry of Education, School of Chemical Engineering and Technology, Tianjin University, Tianjin 300072, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-1310-9024",
+    "authenticated-orcid": true,
+    "given": "Jianwen",
+    "family": "Jiang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Chemical and Biomolecular Engineering, National University of Singapore, Singapore 117576, Singapore"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "editor": null,
+  "title": [
+   "Metal–Organic Frameworks for Water Harvesting: Machine Learning-Based Prediction and Rapid Screening"
+  ],
+  "container-title": [
+   "ACS Sustainable Chemistry &amp; Engineering"
+  ],
+  "short-container-title": [
+   "ACS Sustainable Chem. Eng."
+  ],
+  "volume": "11",
+  "issue": "21",
+  "page": "8148-8160",
+  "article-number": null,
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     5,
+     19
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2023,
+     5,
+     29
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2023,
+     5,
+     19
+    ]
+   ]
+  },
+  "type": "journal-article"
+ },
+ "huan2026": {
+  "DOI": "10.1002/aic.70680",
+  "author": [
+   {
+    "given": "Dongming",
+    "family": "Huan",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "State Key Laboratory of Materials‐Oriented Chemical Engineering College of Chemical Engineering, Nanjing Tech University  Nanjing China"
+     },
+     {
+      "name": "Suzhou National Laboratory  Suzhou China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0005-8852-5382",
+    "authenticated-orcid": false,
+    "given": "Chenkai",
+    "family": "Gu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Suzhou National Laboratory  Suzhou China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yawei",
+    "family": "Gu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "State Key Laboratory of Materials‐Oriented Chemical Engineering College of Chemical Engineering, Nanjing Tech University  Nanjing China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Bingbo",
+    "family": "Shen",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "State Key Laboratory of Materials‐Oriented Chemical Engineering College of Chemical Engineering, Nanjing Tech University  Nanjing China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rujing",
+    "family": "Hou",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "State Key Laboratory of Materials‐Oriented Chemical Engineering College of Chemical Engineering, Nanjing Tech University  Nanjing China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-1422-2291",
+    "authenticated-orcid": false,
+    "given": "Jing",
+    "family": "Zhong",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Suzhou National Laboratory  Suzhou China"
+     },
+     {
+      "name": "Jiangsu Key Laboratory of Advanced Catalytic Materials and Technology School of Petrochemical Engineering, Changzhou University  Changzhou China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-2990-6917",
+    "authenticated-orcid": false,
+    "given": "Yichang",
+    "family": "Pan",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "State Key Laboratory of Materials‐Oriented Chemical Engineering College of Chemical Engineering, Nanjing Tech University  Nanjing China"
+     },
+     {
+      "name": "Suzhou National Laboratory  Suzhou China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-6268-3180",
+    "authenticated-orcid": false,
+    "given": "Weihong",
+    "family": "Xing",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "State Key Laboratory of Materials‐Oriented Chemical Engineering College of Chemical Engineering, Nanjing Tech University  Nanjing China"
+     },
+     {
+      "name": "Suzhou National Laboratory  Suzhou China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "editor": null,
+  "title": [
+   "Physics‐constrained artificial intelligence for accelerating experimental discovery of\n                    <scp>MOFs</scp>\n                    in gas separation"
+  ],
+  "container-title": [
+   "AIChE Journal"
+  ],
+  "short-container-title": [
+   "AIChE Journal"
+  ],
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "article-number": "e70680",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     30
+    ]
+   ]
+  },
+  "published-print": null,
+  "published-online": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     30
+    ]
+   ]
+  },
+  "type": "journal-article"
+ },
+ "mayer2024": {
+  "DOI": "10.1021/acs.iecr.4c01395",
+  "author": [
+   {
+    "given": "Fabian",
+    "family": "Mayer",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Energy & Process Systems Engineering, Department of Mechanical and Process Engineering, ETH Zurich, 8092 Zurich, Switzerland"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-9750-5037",
+    "authenticated-orcid": true,
+    "given": "Philipp",
+    "family": "Rehner",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Energy & Process Systems Engineering, Department of Mechanical and Process Engineering, ETH Zurich, 8092 Zurich, Switzerland"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jan",
+    "family": "Seiler",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Energy & Process Systems Engineering, Department of Mechanical and Process Engineering, ETH Zurich, 8092 Zurich, Switzerland"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8013-5439",
+    "authenticated-orcid": true,
+    "given": "Johannes",
+    "family": "Schilling",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Energy & Process Systems Engineering, Department of Mechanical and Process Engineering, ETH Zurich, 8092 Zurich, Switzerland"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8632-357X",
+    "authenticated-orcid": true,
+    "given": "Joachim",
+    "family": "Gross",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Institute of Thermodynamics & Thermal Process Engineering, University of Stuttgart, 70569 Stuttgart, Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-3831-0691",
+    "authenticated-orcid": true,
+    "given": "André",
+    "family": "Bardow",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Energy & Process Systems Engineering, Department of Mechanical and Process Engineering, ETH Zurich, 8092 Zurich, Switzerland"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "editor": null,
+  "title": [
+   "Adsorption Modeling Based on Classical Density Functional Theory and PC-SAFT: Temperature Extrapolation and Fluid Transfer"
+  ],
+  "container-title": [
+   "Industrial &amp; Engineering Chemistry Research"
+  ],
+  "short-container-title": [
+   "Ind. Eng. Chem. Res."
+  ],
+  "volume": "63",
+  "issue": "32",
+  "page": "14137-14147",
+  "article-number": null,
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     8,
+     1
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     8,
+     14
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     8,
+     1
+    ]
+   ]
+  },
+  "type": "journal-article"
+ },
+ "heinselman2026": {
+  "DOI": "10.1002/cphc.202500332",
+  "author": [
+   {
+    "given": "Karen N.",
+    "family": "Heinselman",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "National Laboratory of the Rockies  Golden Colorado USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Cullen M.",
+    "family": "Quine",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "National Laboratory of the Rockies  Golden Colorado USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Katie",
+    "family": "Hurst",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "National Laboratory of the Rockies  Golden Colorado USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Joy",
+    "family": "Cho",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Chemistry &amp; Chemical Biology Harvard University  Cambridge Massachusetts USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Malia B.",
+    "family": "Wenny",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Chemistry &amp; Chemical Biology Harvard University  Cambridge Massachusetts USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jarad A.",
+    "family": "Mason",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Chemistry &amp; Chemical Biology Harvard University  Cambridge Massachusetts USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Gaurav",
+    "family": "Verma",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Chemistry University of North Texas  Denton Texas USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shengqian",
+    "family": "Ma",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Chemistry University of North Texas  Denton Texas USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dalton",
+    "family": "Compton",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Chemistry and Biochemistry Montana State University  Bozeman Montana USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nicholas P.",
+    "family": "Stadie",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Chemistry and Biochemistry Montana State University  Bozeman Montana USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Debabrata",
+    "family": "Sengupta",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Chemistry Northwestern University  Evanston Illinois USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Timur",
+    "family": "Islamoglu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Chemistry Northwestern University  Evanston Illinois USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Omar K.",
+    "family": "Farha",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Chemistry Northwestern University  Evanston Illinois USA"
+     },
+     {
+      "name": "Department of Chemical and Biological Engineering and International Institute for Nanotechnology Northwestern University  Evanston Illinois USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Claudia",
+    "family": "Zlotea",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "University of Paris Est Creteil, CNRS, ICMPE  Thiais France"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andrei",
+    "family": "Agafonov",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "University of Paris Est Creteil, CNRS, ICMPE  Thiais France"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mehrdad",
+    "family": "Asgari",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "The Adsorption and Advanced Materials Laboratory (A2ML) Department of Chemical Engineering and Biotechnology University of Cambridge  Cambridge UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ali",
+    "family": "Al‐Shakhs",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "The Adsorption and Advanced Materials Laboratory (A2ML) Department of Chemical Engineering and Biotechnology University of Cambridge  Cambridge UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dolores",
+    "family": "Lozano‐Castello",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "The Adsorption and Advanced Materials Laboratory (A2ML) Department of Chemical Engineering and Biotechnology University of Cambridge  Cambridge UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "David",
+    "family": "Fairen‐Jimenez",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "The Adsorption and Advanced Materials Laboratory (A2ML) Department of Chemical Engineering and Biotechnology University of Cambridge  Cambridge UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hiroyasu",
+    "family": "Furukawa",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Materials Science Division Lawrence Berkeley National Laboratory  Berkeley California USA"
+     },
+     {
+      "name": "Department of Chemistry University of California  Berkeley California USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yuto",
+    "family": "Yabuuchi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Materials Science Division Lawrence Berkeley National Laboratory  Berkeley California USA"
+     },
+     {
+      "name": "Department of Chemistry University of California  Berkeley California USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Darren P.",
+    "family": "Broom",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Hiden Isochema  Warrington UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Michael J.",
+    "family": "Benham",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Hiden Isochema  Warrington UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jose A.",
+    "family": "Villajos",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Process Analytic Technology Federal Institute for Materials Research and Testing (BAM)  Berlin Germany"
+     },
+     {
+      "name": "Department Hydrogen and Power‐to‐x Iberian Centre of Research in Energy Storage (FUNDECYT‐CIIAE)  Cáceres Spain"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rafael",
+    "family": "Balderas‐Xicohténcatl",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Max Planck Institute for Intelligent Systems  Stuttgart Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Isabella",
+    "family": "Fackelmann",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Max Planck Institute for Intelligent Systems  Stuttgart Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Michael",
+    "family": "Hirscher",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Max Planck Institute for Intelligent Systems  Stuttgart Germany"
+     },
+     {
+      "name": "Advanced Institute for Materials Research (WPI‐AIMR) Tohoku University  Sendai Japan"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "William J.",
+    "family": "Hoover",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Numat  Chicago Illinois USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "William",
+    "family": "Morris",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Numat  Chicago Illinois USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Timothy C.",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Numat  Chicago Illinois USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Philip A.",
+    "family": "Parilla",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "National Laboratory of the Rockies  Golden Colorado USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Thomas",
+    "family": "Gennett",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "National Laboratory of the Rockies  Golden Colorado USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8946-1249",
+    "authenticated-orcid": false,
+    "given": "Sarah",
+    "family": "Shulda",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "National Laboratory of the Rockies  Golden Colorado USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "editor": null,
+  "title": [
+   "An International Laboratory Comparison Study on Approximating the Enthalpy of Adsorption via the Clausius‐Clapeyron Approach"
+  ],
+  "container-title": [
+   "ChemPhysChem"
+  ],
+  "short-container-title": [
+   "ChemPhysChem"
+  ],
+  "volume": "27",
+  "issue": "7",
+  "page": null,
+  "article-number": "e202500332",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     4,
+     9
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     4,
+     14
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2026,
+     4,
+     9
+    ]
+   ]
+  },
+  "type": "journal-article"
+ },
+ "fox2024": {
+  "DOI": "10.1088/2632-2153/ad4a1e",
+  "author": [
+   {
+    "given": "Charles",
+    "family": "Fox",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-9033-1759",
+    "authenticated-orcid": false,
+    "given": "Neil D",
+    "family": "Tran",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "F Nikki",
+    "family": "Nacion",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-6379-9206",
+    "authenticated-orcid": false,
+    "given": "Samiha",
+    "family": "Sharlin",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0100-0227",
+    "authenticated-orcid": true,
+    "given": "Tyler R",
+    "family": "Josephson",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "editor": null,
+  "title": [
+   "Incorporating background knowledge in symbolic regression using a computer algebra system"
+  ],
+  "container-title": [
+   "Machine Learning: Science and Technology"
+  ],
+  "short-container-title": [
+   "Mach. Learn.: Sci. Technol."
+  ],
+  "volume": "5",
+  "issue": "2",
+  "page": "025057",
+  "article-number": null,
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     1
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     1
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     3
+    ]
+   ]
+  },
+  "type": "journal-article"
  }
 }

@@ -15,6 +15,7 @@
 \usepackage{array}
 \usepackage{textcomp}
 \usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Hard Constraints or Penalties? Temperature Extrapolation of MOF and COF Water Isotherms},pdfauthor={Abdulhamid Batayhi}}
 \input{ms_macros.tex}
 \renewcommand*\tocentryname{For Table of Contents Only}
 \renewcommand*\acknowledgementname{Acknowledgment}
@@ -59,11 +60,11 @@ chillers\cite{henninger2012,delange2015,lenzen2019}. These devices run between t
 C\cite{solovyeva2018}. Its design needs the uptake at temperatures where no isotherm was measured, and the isosteric
 heat, which enters cycle and bed models\cite{lenzen2019,batayhi2026}. Both rest on few temperatures. A practical guide asks for
 isotherms spaced by \V{c06_dT}{20}~K or less for a Clausius--Clapeyron heat and advises against extrapolation beyond
-the measured range\cite{nuhnen2020}. For Mg-SU-102, the authors measured isotherms from \V{c33_lo}{15} to
+the measured range\cite{nuhnen2020}, and in an interlaboratory comparison on an identical material, methodological choices in the Clausius--Clapeyron approach contributed to significant discrepancies between laboratories\cite{heinselman2026}. For Mg-SU-102, the authors measured isotherms from \V{c33_lo}{15} to
 \V{c33_hi}{55}~\textdegree C but judged only those from \V{c33_heat_lo}{25} to \V{c33_heat_hi}{40}~\textdegree C to
 have enough data points for reliable heat fits\cite{oppenheim2025}.
 
-The standard temperature model for water in MOFs is the characteristic curve: the uptake is written as a function
+A common temperature model for water in MOFs is the characteristic curve: the uptake is written as a function
 of the adsorption potential $A = RT\ln(p_{\mathrm{sat}}/p)$, the isotherms of all temperatures are expected to fall
 on one curve, and that curve is used to model cycles\cite{liu2020}. Within this approach the isosteric heat is the
 vaporization enthalpy plus $A$\cite{lenzen2019}. Invariance is usually shown by overlaying curves, without an error
@@ -73,20 +74,20 @@ energies as the temperature rises\cite{oppenheim2025}, and MOF-303 loses a large
 \V{c59_lo}{25} and \V{c59_hi}{45}~\textdegree C\cite{hastings2024}. Statistical thermodynamics gives a
 characteristic curve when added sorbate contributes purely energetically, and a temperature-dependent isotherm
 when sorbate number correlates with entropy\cite{shimizu2021}. The other common route, Langmuir or Sips sites with
-temperature-dependent affinities fitted to all temperatures at once\cite{lenzen2019,siperstein2021}, has its own
+temperature-dependent parameters (for Langmuir, an Arrhenius affinity) fitted to isotherms at several temperatures\cite{lenzen2019,siperstein2021}, has its own
 defects. Sips and Freundlich terms do not reduce to Henry's law at zero pressure (their slope there is zero or
 infinite) and their heats diverge at low coverage,
-dual-site Langmuir heats can show an unphysical maximum, and models that fit equally well disagree on the heat
-wherever they extrapolate\cite{siperstein2021}.
+dual-site Langmuir heats can show an unphysical maximum, and models that all fit the isotherms well disagree on the heat
+wherever they extrapolate beyond the measured loadings\cite{siperstein2021}. A physics-based alternative, classical density functional theory with PC-SAFT, extrapolated isotherms of N$_2$, CH$_4$ and CO$_2$ in MOFs to other temperatures, from a single isotherm, better than Langmuir or T\'{o}th models did\cite{mayer2024}.
 
-Machine-learned isotherm models add flexibility but little thermodynamics. In two recent examples temperature is a
+Machine-learned isotherm models add flexibility but little thermodynamics. In several recent examples temperature is a
 plain input: one network predicted methane isotherms of \V{l24_n}{17{,}644} MOFs from \V{l24_lo}{278} to
-\V{l24_hi}{338}~K and was extrapolated to \V{l24_x1}{268} and \V{l24_x2}{358}~K\cite{dong2025}; another predicts
-water isotherms from pressure and structural properties\cite{liu2023}. Trained on molecular simulations, a deep network predicts binary sorption loadings in zeolites as a function of thermodynamic state variables\cite{sun2019}. Where heats appear, they are separate
-outputs. A neural ordinary differential equation learns $\mathrm{d}q/\mathrm{d}\ln p$ at one temperature, observes
+\V{l24_hi}{338}~K and was extrapolated to \V{l24_x1}{268} and \V{l24_x2}{358}~K\cite{dong2025}; another predicted methane isotherms at other temperatures from one at \V{l_kim20_T}{298}~K, trained on simulations of \V{l_kim20_n}{4{,}951} MOFs and checked on measured adsorbents\cite{kim2020}; for water, models predicted isotherms from pressure and structural
+properties\cite{liu2023}, or adsorption properties from structural and chemical features with the operating conditions as inputs\cite{zhang2023}. Trained on molecular simulations, a deep network predicts binary sorption loadings in zeolites as a function of thermodynamic state variables\cite{sun2019}. Where heats appear, they are separate
+outputs. A neural ordinary differential equation learns $\mathrm{d}q/\mathrm{d}p$ at one temperature, observes
 monotonicity without imposing it, and predicts the heat with a second network\cite{lin2025}. A zeolite study joined
 a learned loading at \V{l04_T}{300}~K and an independently learned heat through an integrated Clausius--Clapeyron
-step with a heat that depends on loading but not on temperature\cite{daou2024}. When physics enters, it enters as a penalty. A network
+step with a heat that depends on loading but not on temperature\cite{daou2024}. A physics-constrained network for propylene/propane separation in MOFs integrates physical knowledge into the model, matches the accuracy of conventional models with a small fraction of their training data and extrapolates well\cite{huan2026}. Where physics is imposed on the isotherm itself, it often enters as a penalty. A network
 for hydrogen sorption adds monotonicity as a weighted loss term and reports \V{l02_sat}{98.6}\% monotonicity
 satisfaction, so \V{l02_viol}{1.4}\% of held-out cases violate it\cite{nooraiepour2026}. A penalty-trained network
 is not provably monotone; monotonicity can only be certified afterwards\cite{liu2020cert}, unless the architecture builds it in\cite{wehenkel2019}.
@@ -102,19 +103,19 @@ finite, non-zero Henry slope, which a Sips term with an exponent other than one 
 isosteric heat then follows by Clausius--Clapeyron from second derivatives of the same function and is finite wherever
 $\mathrm{d}q/\mathrm{d}\ln p$ is positive. Neighboring fields already build thermodynamic structure into learned
 models this way: a learned free energy gives fluid properties with exact Maxwell relations\cite{rosenberger2022};
-networks for the excess Gibbs energy of mixtures replaced a Gibbs--Duhem penalty by
-construction\cite{rittig2023,rittig2024,specht2024} and give the excess enthalpy as its temperature derivative\cite{hoffmann2026}; and a learned
+networks for the excess Gibbs energy of mixtures replaced a Gibbs--Duhem penalty\cite{rittig2023} by
+construction\cite{rittig2024,specht2024} and obtain the excess enthalpy from its temperature derivative through the Gibbs--Helmholtz relation\cite{hoffmann2026}; and a learned
 density functional has produced an isotherm of a Lennard-Jones fluid in a model pore\cite{cheng2026}. In the sources we
 searched we found no test of hard against penalty constraints for the temperature extrapolation of measured water
 isotherms.
 % lit_3a_ml.md section F, with its caveats: "not found in the sources searched"; ChemRxiv and the Liu 2023 full text are blind spots
 
-Hard constraints make a model admissible, but not necessarily accurate. Outside chemistry the question has been studied: hard
+Hard constraints make a model admissible, but not necessarily accurate. The question has been studied in general machine learning and, recently, in chemistry: hard
 output constraints on deep networks proved computationally feasible but no better than soft ones\cite{marquezneila2017},
 while networks trained with the residual of a differential equation as a penalty\cite{raissi2019} can face an
 ill-conditioned optimization and fail to learn the physics\cite{krishnapriyan2021}. For phase-transition enthalpies, the error of
 the predicted sublimation enthalpy rose by more than \V{l47_err}{10}~kJ\,mol$^{-1}$ under a hard thermodynamic
-constraint, while a soft constraint kept the accuracy\cite{leenhouts2025}. Two parts of the construction can also act
+constraint, while a soft constraint kept the accuracy\cite{leenhouts2025}. On experimental vapor--liquid equilibria related by the Clapeyron equation, a hard constraint reached accuracy on par with a soft one for the vapor pressure and vapor volume, though not for the liquid volume or the enthalpy of vaporization, at far higher thermodynamic consistency, and an augmented Lagrangian improved the soft constraint's consistency over a fixed penalty weight\cite{pavsek2026}. For adsorption, symbolic regression on measured isotherms stalled when zero uptake at zero pressure, a finite Henry slope and monotonicity were imposed as hard constraints, and could improve when they were soft, depending on the data set, while checking the constraints raised the computational cost about tenfold\cite{fox2024}. Two parts of the construction can also act
 separately: the shape constraint fixes monotonicity and the Henry limit, while the temperature structure (a van't
 Hoff affinity per term, a free dependence on $\C{1}/T$, or a characteristic curve) decides how the isotherm moves
 between temperatures. The open question is which of the two, if either, makes extrapolation in temperature better
@@ -137,8 +138,8 @@ material's highest and lowest temperatures from the others, \V{step_lo}{5} to \V
 training temperature. The design, tests and words of every verdict were fixed
 before any confirmatory fit, including words for a classical model that wins and for models equivalent within
 \V{sesoi_pct}{25}\%. Every defect found in the design, code or data is recorded in a public correction ledger. None of
-the \V{n_conf}{13} materials has a calorimetric water heat; our search found one verified value for a MOF with
-multi-temperature isotherms, a single integral heat for MOF-801\cite{kim2016}, and none for any COF. We therefore test
+the \V{n_conf}{13} materials has a calorimetric water heat. For MOFs with multi-temperature isotherms our search
+found one verified calorimetric source, thermogravimetric and calorimetric (DSC) measurements on MOF-801 that give an integral heat and, under an assumed internal energy of the adsorbed water, heats as a function of uptake at \V{k16_T1}{30} and \V{k16_T2}{100}~\textdegree C\cite{kim2016}; for COFs it found none. We therefore test
 the heat on synthetic truths with exact heats, built on each material's own temperatures and pressures.
 
 The study makes four contributions. (i) A benchmark protocol for constraint strategies in learned models of
@@ -461,7 +462,7 @@ perturbed copies, where it read ``P extrapolates better''.
 calorimetric water heat (an integral value of \V{mof_dsc}{53.3}~kJ\,mol$^{-1}$ at \V{mof_T}{30}~\textdegree
 C\cite{kim2016}), every model fitted to its \W{mof_nT}{five} temperatures gave a heat between \V{mof_lo}{48.5} and
 \V{mof_hi}{54.1}~kJ\,mol$^{-1}$ in the loading window of the measurement (P, \V{mof_p}{51.0}). One integral value
-cannot rank the models; moreover the isotherms (from a different study and sample than the calorimetric value\cite{kim2018}) have seven points per temperature, which fails the inclusion rule, and V-pen had only \V{mof_vp_states}{9} states in the loading window.
+cannot rank the models; moreover the isotherms (from a different study and sample than the calorimetric value\cite{kim2018}) were digitized from the study's main-text figure, which stops at \V{k18_fig_rh}{40}\% relative humidity and gives seven points above zero humidity per temperature, fewer than the inclusion rule requires; V-pen had only \V{mof_vp_states}{9} states in the loading window. A supplementary figure of that study, not examined before the freeze, extends four of the isotherms further (Limitations).
 
 \paragraph{Where the step lands.} For water in these frameworks the uptake step is the quantity that moves with
 temperature. This analysis was declared in advance, but its script and the reading of its definition date from after
@@ -546,8 +547,8 @@ Its isosteres, however, crossed by more than the counting tolerance in \V{iso_fo
 extrapolations, so its isotherm decreased unless read from its monotone envelope, as was done here. The estimated advantage of the hard characteristic curve over P was
 larger on the COFs ($R = \V{cls_h1c_cof}{2.67}$) than on the MOFs (\V{cls_h1c_mof}{0.69}); these are estimates without
 intervals at \V{n_cof}{8} and \V{n_mof}{5} materials, and class is confounded with source paper. The overall comparison
-was inconclusive ($R = \V{h1c_R}{1.51}$, \V{h1c_lo}{0.84} to \V{h1c_hi}{2.87}). The characteristic curve is the
-standard temperature model for water in MOFs\cite{liu2020}, and these results give no reason to prefer a van't Hoff
+was inconclusive ($R = \V{h1c_R}{1.51}$, \V{h1c_lo}{0.84} to \V{h1c_hi}{2.87}). The characteristic curve is a
+common temperature model for water in MOFs\cite{liu2020}, and these results give no reason to prefer a van't Hoff
 mixture over it for water in these frameworks. \W{n_two_train}{Eleven} of the \V{n_conf}{13} materials offer only two
 training temperatures in the extrapolation tasks; with two temperatures, fits of equal training quality disagreed by
 two orders of magnitude at a third, as P's seeds did on COF-SO\ID{\textsubscript{3}}H. The number of temperatures was
@@ -589,7 +590,7 @@ digitized from published figures. The digitization error was measured (Note~S\sn
 \V{e_floor}{0.003} on $E$, well below the smallest observed errors (\V{e_min_lo}{0.008} or more). Occlusion of markers
 excluded several data sets, and the excluded materials may differ from the included ones; because occlusion happens
 where isotherms coincide in relative pressure, close to where the characteristic curve holds, the exclusion may have
-removed materials favorable to A-hard, which remains a caveat on that comparison. The materials are not fully
+removed materials favorable to A-hard, which remains a caveat on that comparison. One data set was missed: MOF-801 was excluded on the main-text figure of its study (seven points above zero humidity per temperature), but a supplementary figure of the same study\cite{kim2018} extends its isotherms at \V{k18_lo}{15} to \V{k18_hi}{65}~\textdegree C to \V{k18_rh_lo}{80} to \V{k18_rh_hi}{90}\% relative humidity. It was found after the verdicts and was not digitized; whether it would have passed the occlusion rule is open, because the markers of two of its temperatures largely overlap. The correction ledger records it. The materials are not fully
 independent: three COFs come from one paper and two from another, and averaging the per-material differences
 within each source paper left the primary comparison unchanged in direction ($R = \V{src_R}{1.12}$, \V{src_lo}{0.92}
 to \V{src_hi}{3.08} over \V{src_n}{10} sources; Table~S7). The isotherms of two materials start only at relative
@@ -601,7 +602,7 @@ parameters include a heat and an expansion coefficient for each of its \W{n_term
 isotherms fix how their sum moves between the two temperatures but hardly how that movement is shared among the
 terms. Different sharings extrapolate differently; this is the mechanism behind the seed spread on
 COF-SO\ID{\textsubscript{3}}H. The penalty comparator V-pen differs from P in two ways, the penalty and a relaxed
-function class (capacities free in sign and every exponent free), so the H1b comparison cannot separate the two. The results therefore apply to extrapolations of \V{step_lo}{5} to
+function class (capacities free in sign and every exponent free), so the H1b comparison cannot separate the two. The penalty weight was tuned and then fixed; an augmented Lagrangian, which raised constraint satisfaction over a fixed weight in a related comparison\cite{pavsek2026}, was not tested. The results therefore apply to extrapolations of \V{step_lo}{5} to
 \V{step_hi}{25}~K from two to \W{max_train_word}{eight} training temperatures (two for \W{n_two_train_l}{eleven} of the
 \V{n_conf}{13} materials), on adsorption branches up to $\pss =
 \V{rule2_cut}{0.90}$. The
@@ -663,7 +664,7 @@ PDF drawing commands, with marker centers mapped through the axis ticks; raster 
 the figure's own marker footprint, with tick marks located to sub-pixel precision and an open-marker veto against
 desorption points. No physical prior was used to filter points. The method was validated against published numeric
 data. On Mg-SU-102 the vector extraction recovered \V{dig_vec_n}{198} of \V{dig_vec_truth}{198} points with a
-root-mean-square uptake error of $\V{dig_vec_rms}{7\times10^{-6}}$~g\,g$^{-1}$. On raster figures of HKUST-1 the
+root-mean-square uptake error of $\V{dig_vec_rms}{7\times10^{-6}}$~g\,g$^{-1}$. On raster figures from another study\cite{kang2024}, of HKUST-1 and an oligomer-incorporated HKUST-1, the
 root-mean-square uptake error was \V{dig_ras_lo}{0.11} to \V{dig_ras_hi}{0.19}\% of the axis span, or
 \V{dig_rel_lo}{0.0012} to \V{dig_rel_hi}{0.0034} of the isotherm's maximum, with no false detections.
 
@@ -748,7 +749,7 @@ loading and temperature, found by inverting the monotone truth, and the root-mea
 kJ\,mol$^{-1}$. A task fails, and is ranked worst, if any compared heat is undefined or not finite, if fewer than
 \V{h2_min_states}{3} states fall in the window, or if the truth cannot reach the model's loading. The
 \W{n_h2_word}{fifteen} comparisons (\W{n_h2_cells_word}{three} models against P in \W{n_truth_word}{five}
-families) are Holm-corrected as one family. The single calorimetric value found for a material with
+families) are Holm-corrected as one family. The integral calorimetric heat found for a material with
 multi-temperature isotherms, MOF-801\cite{kim2016}, is used only in a descriptive check; no claim about the heat of
 a real material is made.
 

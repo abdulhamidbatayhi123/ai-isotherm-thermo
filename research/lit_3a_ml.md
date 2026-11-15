@@ -485,3 +485,46 @@ Caveats that must travel with this statement:
 - **ChemRxiv-targeted searches** (WebSearch, extended mode, 2026-10-13): "chemrxiv thermodynamically consistent neural network adsorption isotherm isosteric heat" and "chemrxiv 2026 machine learning water adsorption isotherm temperature dependence MOF physics-constrained monotonic". No preprint matching a learned potential with hard monotonicity, Henry and Clausius-Clapeyron consistency was returned. Hits were already in this journal (L-keys for Nooraiepour, IsothermODE) or not relevant (ML interatomic potentials for water in Al-MOFs and NbOFFIVE-1-Ni; Gomez-Gualdron's 2019 multi-molecule isotherm MLP at one temperature). Search engines index ChemRxiv incompletely, so this narrows the blind spot but does not close it. A direct ChemRxiv search in a browser is still owed before submission.
 - **L30 Liu et al. 2023**: OpenAlex record (https://api.openalex.org/works/doi:10.1039/D3TA03586G, read 2026-10-13) confirms title, authors, year and closed access. The abstract says the models predict water isotherms "based on uptake pressures and structure properties". A search snippet (SEEN-ONLY) says a random forest was best, on a dataset of 460 adsorbents. A random forest is piecewise constant in pressure, so it has no derivative-based heat and no monotonicity guarantee. The full text is still unread: pubs.rsc.org served a Cloudflare challenge to the built-in browser and returned 403 to WebFetch, and Claude in Chrome was not connected. Status unchanged: must be read in full before submission. Its 460-adsorbent dataset is a possible data source (to the data inventory).
 - **L55 Abd Elwadood, Rouxel, Mao, Dumee 2026**, "AI-driven discovery of high-performance metal-organic frameworks for next-gen atmospheric water harvesting", J. Mater. Chem. A, DOI 10.1039/D6TA01583B. OpenAlex record only (closed access; publisher 403). The abstract is generic (MOF screening for water harvesting). From the title and abstract it is screening, not a thermodynamically constrained isotherm model. Metadata-level evidence only.
+
+
+## J. Pre-submission audit and novelty refresh, 2026-11-15 (Claude Code; every item opened live that day)
+
+Live reference audit of all 61 references (workflow wf_6935a033-e65, adversarially verified) and a novelty sweep.
+Facts below are those the manuscript uses; each was read on the source named.
+
+- **Kim, Kim, Bae 2020**, J. Phys. Chem. C 124, 19538, doi:10.1021/acs.jpcc.0c01757 (Crossref; abstract via OpenAlex).
+  The model predicts methane isotherms at other temperatures from one isotherm at 298 K; GCMC data of 4,951 CoRE-MOF
+  structures; evaluated on experimental methane data for defective MOFs, MOFs with open metal sites and non-MOFs.
+- **Zhang et al. 2023**, ACS Sustainable Chem. Eng. 11, 8148, doi:10.1021/acssuschemeng.3c01233 (abstract via
+  OpenAlex). ML models predict water adsorption properties of MOFs from structural and chemical features and
+  operating conditions as descriptors; trained on experimental isotherms.
+- **Huan et al. 2026**, AIChE J., early view, e70680, doi:10.1002/aic.70680 (abstract via OpenAlex; SI returned 403,
+  so cited at abstract level only). Physics-constrained network for propylene/propane separation in MOFs that
+  integrates physical knowledge into the model; comparable accuracy with under a tenth of the training data;
+  excellent extrapolation.
+- **Mayer et al. 2024**, Ind. Eng. Chem. Res. 63, 14137, doi:10.1021/acs.iecr.4c01395 (abstract via OpenAlex). 1D
+  classical DFT with PC-SAFT; parametrized with a single isotherm, extrapolates to other temperatures better than the
+  Langmuir or Toth models; N2, CH4 and CO2 in MOFs.
+- **Heinselman et al. 2026**, ChemPhysChem 27, e202500332, doi:10.1002/cphc.202500332 (abstract via OpenAlex).
+  Interlaboratory comparison of Clausius-Clapeyron isosteric enthalpies on identical material; methodological
+  choices cause significant discrepancies and artifacts between laboratories.
+- **Pavsek, Rittig, Mitsos 2026**, arXiv:2609.36947 (arxiv.org/abs page; DOI 10.48550/arXiv.2609.36947 findable on
+  DataCite). Hard vs soft (loss) Clapeyron constraints for vapor-liquid equilibrium on experimental data: the hard
+  approach reaches on-par accuracy at far higher thermodynamic consistency; the augmented Lagrangian improves the
+  soft approach's constraint satisfaction over a fixed penalty weight (by a factor of 2) and cuts training epochs.
+- **Fox et al. 2024**, Mach. Learn.: Sci. Technol. 5, 025057, doi:10.1088/2632-2153/ad4a1e (full text, arXiv PDF).
+  Symbolic regression on experimental, historical adsorption data sets (mica, silicalite, Fe-Al2O3) with three
+  constraints: zero uptake at zero pressure, finite Henry slope, monotonicity. Hard constraints (rejecting every
+  failing expression) severely hinder the search; soft constraints improve it; checking constraints raises the
+  runtime by about an order of magnitude.
+- **Kim et al. 2016** (Sci. Rep. 6, 19097; article and SI): besides the integral heat of MOF-801 (53.3 kJ/mol at
+  30 C), the DSC/TGA data give heats against uptake at 30 and 100 C (Fig. 5c), under an assumed internal energy of
+  the adsorbed water.
+- **Kim et al. 2018** (Nat. Commun. 9, 1191; article and SI PDF MOESM1, read 2026-11-15): the main-text Fig. 1b ends
+  at 40 % RH (seven points per temperature in the window), the basis of the frozen exclusion. Supplementary Figure
+  6a (a raster image) extends the isotherms at 15, 25, 45 and 65 C to 80 to 90 % RH (65 C to 80 %, the others to
+  90 %); the 15 and 25 C markers largely overlap. It was not examined before the freeze (CORRECTIONS_P3A.md).
+- **Kang et al. 2024** (Nat. Commun.; article and SI): Fig. 1a, HKUST-1 and F3@HK_30 (fluorophenyl-oligomer-
+  incorporated HKUST-1) at 298 K; Supplementary Fig. 21a, F3@HK_30 at 298 and 318 K; both raster images.
+- Priority check: none of these tests hard against penalty constraints for the temperature extrapolation of
+  measured water isotherms; the claim "not found in the sources searched" stands.

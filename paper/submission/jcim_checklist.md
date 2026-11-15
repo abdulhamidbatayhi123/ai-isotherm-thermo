@@ -59,7 +59,7 @@ a CSV file in the archived repository, and all results are JSON files.
 ☒ **Yes.** It describes how all data and software can be obtained:
 
 - *Data.* Code, run records, results, the frozen pre-registration and its SHA-256 manifest are public at
-  github.com/abdulhamidbatayhi123/ai-isotherm-thermo and archived at doi:10.5281/zenodo.24243511 (version 1.1.2).
+  github.com/abdulhamidbatayhi123/ai-isotherm-thermo and archived at doi:10.5281/zenodo.24260611 (version 1.1.3).
   The isotherm point lists of the 6 confirmatory and 1 development materials whose sources are CC BY 4.0 are in the
   archive (data/open, with attribution). For 6 further confirmatory and 3 development materials, the archived scripts
   extract the points from freely available sources (NIST/ARPA-E adsorption database records, a CC BY-NC-ND source-data
