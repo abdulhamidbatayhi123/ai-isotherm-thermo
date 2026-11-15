@@ -96,7 +96,7 @@ def isotherms(ax, title, dip, note):
     ax.set_yticks([])
     ax.set_xlabel(r"$p/p_\mathrm{sat}$", fontsize=PT, labelpad=1.5)
     ax.set_title(title, fontsize=PT, loc="center", pad=2.5)
-    ax.text(0.97, 0.05, note, transform=ax.transAxes, ha="right", va="bottom", fontsize=6.5)
+    ax.text(0.97, 0.30, note, transform=ax.transAxes, ha="right", va="bottom", fontsize=6.5, linespacing=1.1)
 
 
 def main():
@@ -109,8 +109,10 @@ def main():
     a2 = fig.add_axes([0.71, 0.27, 0.28, 0.60])
     n = counts()
     sat = float(step(np.array([0.9]), T_OUT)[0])
-    isotherms(a1, "shape built in", 0.0, f"violations: {n['P'][0]} of {n['P'][1]}")
-    isotherms(a2, "shape as penalty", real_dip() * sat, f"violations: {n['V-pen'][0]} of {n['V-pen'][1]}")
+    isotherms(a1, "shape built in", 0.0, f"shape violations
+{n['P'][0]} of {n['P'][1]} fits")
+    isotherms(a2, "shape as penalty", real_dip() * sat, f"shape violations
+{n['V-pen'][0]} of {n['V-pen'][1]} fits")
     a1.set_ylabel("uptake", fontsize=PT, labelpad=1.5)
     from matplotlib.lines import Line2D
     hs = [Line2D([], [], color=fs.temp_colour(T_TRAIN[1]), lw=1.1),
