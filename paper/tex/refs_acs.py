@@ -23,6 +23,10 @@ AMP = BS + "&"
 # Verified live 2026-11-11: proceedings.neurips.cc citation metadata (NeurIPS 33: pp 15427-15438; NeurIPS 32: no
 # pages given) and proceedings.mlr.press/v70/amos17b (PMLR 70, pp 146-155).
 OVERRIDES = {
+    # verified on Crossref 2026-11-15 (posted-content, sole author, posted 2026-10-13)
+    "batayhi2026": "Batayhi, A. The coefficient map, not the basis, limits how machine-learning surrogates of "
+                   "metal--organic framework water-adsorption beds transfer to unseen materials. " + BS + "textit{ChemRxiv} "
+                   + BS + "textbf{2026}. DOI: 10.26434/chemrxiv.15010365/v1.",
     # verified live 2026-11-12: papers.nips.cc citation metadata (21 authors, no pages), Crossref for the others
     "paszke2019": "Paszke, A.; Gross, S.; Massa, F.; Lerer, A.; Bradbury, J.; Chanan, G.; Killeen, T.; Lin, Z.; "
                   "Gimelshein, N.; Antiga, L.; Desmaison, A.; Kopf, A.; Yang, E.; DeVito, Z.; Raison, M.; Tejani, A.; "
@@ -53,8 +57,8 @@ OVERRIDES = {
                          "Information Processing Systems 34}, " + BS + "textbf{2021}; pp 26548--26560. arXiv:2109.01050.",
     # this study's archive (scripts/zenodo_draft_p3a.py), published on Zenodo 2026-11-11
     "zenodo_p3a": "Batayhi, A. Code, results and pre-registration for: Hard constraints or penalties? Temperature "
-                  "extrapolation of MOF and COF water isotherms, version 1.1.1. Zenodo, " + BS + "textbf{2026}. "
-                  "DOI: 10.5281/zenodo.24167591.",
+                  "extrapolation of MOF and COF water isotherms, version 1.1.2. Zenodo, " + BS + "textbf{2026}. "
+                  "DOI: 10.5281/zenodo.24243511.",
     "isodb": "Siderius, D. W.; Shen, V. K.; Johnson, R. D., III; van Zee, R. D., Eds. " + BS + "textit{NIST/ARPA-E "
              "Database of Novel and Emerging Adsorbent Materials}; National Institute of Standards and Technology: "
              "Gaithersburg, MD, " + BS + "textbf{2020}; version 1.0.4. DOI: 10.18434/T43882 "

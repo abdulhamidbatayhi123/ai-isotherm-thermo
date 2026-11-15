@@ -7758,5 +7758,50 @@
   "published-print": null,
   "published-online": null,
   "type": "posted-content"
+ },
+ "batayhi2026": {
+  "DOI": "10.26434/chemrxiv.15010365/v1",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0009-0007-0374-6755",
+    "authenticated-orcid": true,
+    "given": "Abdulhamid",
+    "family": "Batayhi",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Faculty of Mechanical Engineering, Yıldız Technical University, Yıldız Campus, Barbaros Bulvarı, Beşiktaş, Istanbul, 34349"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "editor": null,
+  "title": [
+   "The coefficient map, not the basis, limits how machine-learning surrogates of metal–organic framework water-adsorption beds transfer to unseen materials"
+  ],
+  "container-title": [],
+  "short-container-title": [],
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "article-number": null,
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     13
+    ]
+   ]
+  },
+  "published-print": null,
+  "published-online": null,
+  "type": "posted-content"
  }
 }

@@ -7,9 +7,9 @@ pasting.
 1. Manuscript: `paper/tex/main.pdf` (the LaTeX source `paper/tex/main.tex` with figures, if the system asks for source)
 2. Supporting Information: `paper/tex/si.pdf`
 3. TOC graphic: `paper/submission/toc_graphic.tif` (3.25 x 1.75 in, 600 dpi, RGB)
-4. Cover letter: JCIM's "Submission Cover Letter and Author Checklist" form, filled in
-   (https://pubsapp.acs.org/paragonplus/submission/jcisd8/jcisd8_checklist.pdf; the guidelines ask for it in lieu of
-   a cover letter), with `paper/submission/cover_letter_jcim.pdf` attached if the system also accepts a letter
+4. Cover letter: `paper/submission/jcim_checklist.pdf`, JCIM's "Submission Cover Letter and Author Checklist"
+   completed in the form's structure (the guidelines require it in lieu of a cover letter; source
+   `jcim_checklist.md`); attach `paper/submission/cover_letter_jcim.pdf` too if the system accepts a second file
 
 ## Form fields
 - Journal: Journal of Chemical Information and Modeling
@@ -40,7 +40,7 @@ Learned models of water isotherms in metal-organic and covalent organic framewor
 
 ## Data and software availability
 Code, run records, results, pre-registration and freeze manifest: https://github.com/abdulhamidbatayhi123/ai-isotherm-thermo,
-archived at https://doi.org/10.5281/zenodo.24167591 (v1.1.1). Isotherm point lists: 6 confirmatory and 1 development
+archived at https://doi.org/10.5281/zenodo.24243511 (v1.1.2). Isotherm point lists: 6 confirmatory and 1 development
 materials with CC BY 4.0 sources are public in data/open; 6 confirmatory and 3 development materials are extracted by
 the repository's scripts from free sources (NIST/ARPA-E database, open-access source data and supporting information);
 COF-432 comes from a subscription article (list available to the editor and reviewers in confidence).

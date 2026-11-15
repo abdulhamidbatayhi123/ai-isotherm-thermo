@@ -68,3 +68,9 @@ pre-registration did not specify, written after the confirmatory verdicts were k
   read that file. (b) `tests/test_freeze.py::test_this_script_hashes_with_its_manifest_value_blanked` had failed since
   the freeze (it replaced the first blank `MANIFEST_SHA256` pattern in the source, which after the freeze is inside
   the code, not the assignment); rewritten to test the same property; the full suite passes.
+- 2026-11-15: Claude Science's pre-submission patch (review of 502f5a1: AI disclosure names Claude Science, which wrote
+  the second scorer; causal wording on the heats replaced by the post hoc refit that removed the worst error; median
+  convention stated; stray comma) applied after verification (identical to its tested branch 5a40232); JCIM's
+  "Submission Cover Letter and Author Checklist" completed (paper/submission/jcim_checklist.md/.pdf); the author's
+  Paper 1 preprint cited where bed models need temperature-dependent isotherms; SI page size Letter like the
+  manuscript. No result changes.

@@ -3,7 +3,7 @@ those against the results files); the X-7/X-8 numbers are in results/vpen_weight
 and results/isostere_baseline.json. Editor-in-Chief and address as given in the live JCIM author guidelines
 (researcher-resources.acs.org, read 2026-11-11). Re-check the numbers against the final build before submitting. -->
 
-12 November 2026
+15 November 2026
 
 Prof. Kenneth M. Merz, Jr.\
 Editor-in-Chief, Journal of Chemical Information and Modeling
@@ -45,7 +45,7 @@ for learned isotherm models in the Discussion. The work also matches the journal
 frozen pre-registration and its hash manifest, a public ledger of every deviation and every analysis added after the
 verdicts, a separately written second scorer, all run records, and a manuscript build that checks every number in
 the text against its source file are public (github.com/abdulhamidbatayhi123/ai-isotherm-thermo; archived at
-doi:10.5281/zenodo.24167591). Following the journal's 2020 editorial on data sharing, the isotherm point lists
+doi:10.5281/zenodo.24243511). Following the journal's 2020 editorial on data sharing, the isotherm point lists
 from openly licensed sources are public, the repository's scripts extract those of all but one other material from
 freely available sources, and the remaining list, from a subscription article, is available to the editor and
 reviewers in confidence.
