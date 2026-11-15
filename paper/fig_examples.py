@@ -27,7 +27,15 @@ import figstyle as fs  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
 
 CELLS = ("P", "V-pen", "A-hard", "C1", "F-none")
-PSIGN = dict(color=fs.OI["black"], ls="--", marker="", label="P-sign (exploratory)")
+PSIGN = dict(color=fs.OI["black"], ls=(0, (1.5, 1.2)), marker="o", label="P-sign (exploratory)")
+# sparse markers on every curve, so that no two models differ by colour alone (JCIM figure rule)
+MK = dict(ms=3.0, mew=0.6)
+
+
+def mark(n, k=6, phase=0):
+    """markevery for about k markers on a curve of n points, offset per model so markers do not coincide."""
+    step = max(1, n // k)
+    return (min(phase * step // 5, step - 1), step)
 
 
 def load(pattern):
@@ -49,9 +57,12 @@ def panel(ax, recs, mat, task, title, psign=None, ymax=None):
         if cell in rs:
             st = fs.CELL[cell]
             c = rs[cell]["curve"]
-            ax.plot(c["x"], c["q"], color=st["color"], ls=st["ls"], lw=1.0, label=f"{cell} (E {rs[cell]['E_refit']:#.2g})")
+            ax.plot(c["x"], c["q"], color=st["color"], ls=st["ls"], lw=1.0, marker=st["marker"],
+                    markevery=mark(len(c["x"]), phase=CELLS.index(cell)), **MK,
+                    label=f"{cell} (E {rs[cell]['E_refit']:#.2g})")
     if psign is not None:
-        ax.plot(psign["x"], psign["q"], color=PSIGN["color"], ls=PSIGN["ls"], lw=1.0,
+        ax.plot(psign["x"], psign["q"], color=PSIGN["color"], ls=PSIGN["ls"], lw=1.0, marker=PSIGN["marker"],
+                mfc="white", markevery=mark(len(psign["x"]), phase=5), **MK,
                 label=f"P-sign (E {psign['E']:#.2g})")
     ax.set_xlim(0, 0.90)  # the measured range (p/p_sat <= 0.90)
     top = ymax if ymax else 1.25 * max(c0["q_obs"])
@@ -98,8 +109,11 @@ def panel_heat(ax, mat, task):
         q = np.array(r["curve"]["q"], float)
         h = np.array([np.nan if v is None else v for v in r["curve"]["qst_kJ"]], float)
         keep = (q > 0.02 * qref) & (q < 1.05 * qref)
-        ax.plot(q[keep], h[keep], color=st["color"], ls=st["ls"], lw=1.0,
-                label="P-sign (exploratory)" if r["cell"] == "P-sign" else r["cell"])
+        ps = r["cell"] == "P-sign"
+        ax.plot(q[keep], h[keep], color=st["color"], ls=st["ls"], lw=1.0, marker=st["marker"],
+                mfc="white" if ps else st["color"],
+                markevery=mark(int(keep.sum()), phase=5 if ps else CELLS.index(r["cell"])), **MK,
+                label="P-sign (exploratory)" if ps else r["cell"])
     ax.set_xlim(0, 1.05 * qref)
     ax.set_ylim(-150, 250)
     ax.axhline(0.0, color=fs.ROLE["muted"], lw=0.5, zorder=1)
