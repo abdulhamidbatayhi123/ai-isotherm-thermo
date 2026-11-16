@@ -76,8 +76,8 @@ characteristic curve when added sorbate contributes purely energetically, and a 
 when sorbate number correlates with entropy\cite{shimizu2021}. The other common route, Langmuir or Sips sites with
 temperature-dependent parameters (for Langmuir, an Arrhenius affinity) fitted to isotherms at several temperatures\cite{lenzen2019,siperstein2021}, has its own
 defects. Sips and Freundlich terms do not reduce to Henry's law at zero pressure (their slope there is zero or
-infinite), in their usual forms with temperature-dependent exponents their heats diverge at low coverage,
-dual-site Langmuir heats can show an unphysical maximum, and models that all fit the isotherms well disagree on the heat
+infinite), and in their usual forms, with temperature-dependent exponents, their heats diverge at low coverage;
+dual-site Langmuir heats can show an unphysical maximum; and models that all fit the isotherms well disagree on the heat
 wherever they extrapolate beyond the measured loadings\cite{siperstein2021}. A physics-based alternative, classical density functional theory with PC-SAFT, extrapolated isotherms of N$_2$, CH$_4$ and CO$_2$ in MOFs to other temperatures, from a single isotherm, better than Langmuir or T\'{o}th models did\cite{mayer2024}.
 
 Machine-learned isotherm models add flexibility but little thermodynamics. In several recent examples temperature is a
@@ -327,12 +327,14 @@ by domain and sign post hoc: \V{h3q_p_in}{13} inside the H3 domain):
 \V{h3q_p_neg}{10} with negative heats (\V{h3q_p_negin}{9} of them inside the H3 domain) and \V{h3q_p_high}{6}
 with heats above \V{qst_hi}{150}~kJ\,mol$^{-1}$. The negative heats are the diagnostic part of this count. A heat
 above \V{qst_hi}{150}~kJ\,mol$^{-1}$ is not by itself unphysical near saturation: a term whose capacity falls with
-temperature adds $RT^{2}\alpha_k q_k/(\partial q/\partial s)$ to $\Qst$, which grows without bound as the isotherm
+temperature adds $RT^{2}\alpha_k q_k/(\partial q/\partial s)$ to $\Qst$, with $q_k = c_k\sigma(g_k(s-\theta_k))$ the uptake of
+that term (Methods), which grows without bound as the isotherm
 flattens, as the pre-registration anticipated. The exact heat of the capacity-loss truth of the synthetic heat test, a
 Sips isotherm whose capacity falls by \V{tc_rate}{0.2}\% per kelvin, exceeded \V{qst_hi}{150}~kJ\,mol$^{-1}$
 on the grid for \V{x10_tc_n}{8} of the \V{n_conf}{13} materials (\V{x10_tc_in}{8} of them inside the H3 domain), always at loadings of at least
-\V{x10_tc_qrel}{0.73}~$\qref$ and on up to \V{x10_tc_frac}{13}\% of the grid points, while the two truths without
-capacity loss stayed in range for every material (\W{x10_ks_hs}{zero} exceedances; post hoc). In
+\V{x10_tc_qrel}{0.73}~$\qref$ and on up to \V{x10_tc_frac}{13}\% of the grid points, while the two other truths of van't Hoff
+type (KS and HS), which have no capacity loss, stayed in range for every material (\W{x10_ks_hs}{zero} exceedances;
+the Dubinin--Astakhov and Fowler--Guggenheim truths were not evaluated, Methods X-10; post hoc). In
 \W{x9_p_hi_sat}{four} of P's \W{x9_p_hi_n}{six} fits with heats above \V{qst_hi}{150}~kJ\,mol$^{-1}$, those heats
 occurred only above \V{x9_p_hi_satq}{0.81}~$\qref$; in the other \W{x9_p_hi_low_n}{two} they began at
 \V{x9_p_hi_low_a}{0.055} and \V{x9_p_hi_low_b}{0.085}~$\qref$ (post hoc refits). The free temperature network F-hard, which shares P's shape
@@ -561,7 +563,8 @@ seed; post hoc, Methods), the COF-SO\ID{\textsubscript{3}}H extrapolation fell f
 \V{ps_so3h}{0.056}, with all five seeds between \V{ps_so3h_lo}{0.056} and \V{ps_so3h_hi}{0.17}. P-sign was not better
 everywhere: on COF-482-hydrazide in E-high its error was \V{ps_482}{0.60} against \V{p_482}{0.093} for P, and
 \V{ps_high}{8} of its \V{ps_fits}{26} extrapolations still had heats above \V{qst_hi}{150}~kJ\,mol$^{-1}$ somewhere on
-the grid, as a capacity that falls with temperature can produce near saturation. Its error relative to P (P-sign's error over P's, the inverse of the ratio in Table~\ref{tab:cells}) was
+the grid; where on the grid was not analysed (a capacity that falls with temperature can produce such heats near
+saturation, as X-10 shows for the synthetic truths). Its error relative to P (P-sign's error over P's, the inverse of the ratio in Table~\ref{tab:cells}) was
 \V{ps_vs_p}{0.81} (\V{ps_vs_p_lo}{0.54} to \V{ps_vs_p_hi}{1.05}), and relative to the other models
 \V{ps_vs_vp}{0.96} (\V{ps_vs_vp_lo}{0.77} to \V{ps_vs_vp_hi}{1.16}) against V-pen, \V{ps_vs_c1}{0.98}
 (\V{ps_vs_c1_lo}{0.81} to \V{ps_vs_c1_hi}{1.09}) against C1 and \V{ps_vs_ah}{1.16} (\V{ps_vs_ah_lo}{0.70} to
@@ -733,9 +736,9 @@ first's code) and the package versions; the
 confirmatory scripts refuse to run if any of them differs. Every defect found in the design, code or data, before or
 after the freeze, is listed with its cause and fix in a public ledger: \V{n_ledger_pre}{25} numbered entries before the
 freeze; after the verdicts, \V{n_ledger_post}{10} numbered analyses added once the verdicts were known (listed below)
-and dated entries on data availability and curation, among them a frozen file changed after the freeze and then
+and dated entries on data availability, data curation and text against code, among them a frozen file changed after the freeze and then
 restored (no run read it), a freeze test that had failed since the freeze, the missed MOF-801 data, and a
-mismatch between the frozen text and code in where the penalties' collocation points lie.
+deviation of the code from the frozen text in where the penalties' collocation points lie.
 % CORRECTIONS_P3A.md: P3A-1 to P3A-25 before the freeze, X-1 to X-10 after the verdicts
 
 \subsection*{Data curation}
@@ -838,8 +841,8 @@ all measured temperatures and up to \V{col_top}{0.9}~$p_{\mathrm{sat}}$; violati
 the two extrapolation tasks. The pre-registered text placed the collocation points of the penalties in the same
 domain, but the frozen code placed them within \V{col_dt}{15}~K of the training temperatures (Models), so on the
 held-out side the H3 domain extends past the penalized range by the distance of the held-out temperature from the
-nearest training temperature. The ledger records this mismatch, and a post hoc analysis (X-9 below) locates the
-violations. Because no material here has a calorimetric water heat, the heat was tested on
+nearest training temperature. The ledger records this deviation from the pre-registration, and a post hoc analysis
+(X-9 below) locates the violations. Because no material here has a calorimetric water heat, the heat was tested on
 synthetic isotherms with exact heats, built on every material's own temperatures and pressures from
 \W{n_truth_word}{five} truth families, with noise of \V{sigma_pct}{0.4}\% of $\qref$.
 
@@ -910,7 +913,8 @@ added at an internal review;
 fits, a classical isostere extrapolation (Note~S\snote{4}), the heat at the held-out temperature inside the window of
 the synthetic heat test, and the summary of every model in Table~\ref{tab:cells}, added at a further internal
 review;
-\item X-9: exact refits of the reported seeds of the penalty models, their unpenalized twins, F-none and P, to
+\item X-9: exact refits of the reported seeds of V-pen, F-pen and A-pen, of V-none and F-none, and of P
+(\V{x9_n}{156} fits), to
 locate each violation inside or beyond the range where the penalties acted, and the loadings at which P's heats left
 the range, added at a pre-submission review;
 \item X-10: the heat range of the exact synthetic truths of van't Hoff type on the evaluation grid, added at the

@@ -139,9 +139,9 @@ concern stated in the main text (Limitations) is not refuted either (scripts/sen
 results/sensitivity\_aq\_spread.json). \emph{Subgroup with at least three training temperatures.} With only
 Mg-SU-102 and Zn\ID{\textsubscript{2}}(bptc), the Hodges--Lehmann estimates of H1b to H1e are the midpoints of these two
 materials' log ratios in Table~S2: $R = \V{sub3_h1b}{1.13}$, \V{sub3_h1c}{0.49}, \V{sub3_h1d}{0.40} and
-\V{sub3_h1e}{1.61}. \emph{Two sensitivity variants that did not run.} The inclusion log records no confirmatory
-sample as water-unstable or losing capacity, so the variant without unstable samples had nothing to remove; the
-sources were not re-read for stability statements after the verdicts. The variant with a source's own saturation
+\V{sub3_h1e}{1.61}. \emph{Two sensitivity variants not run in full.} The inclusion log has no stability flag (none was
+implemented, although the pre-registration provides for one), so no sample was marked for removal and the variant
+without unstable samples was not run; the sources were not re-read for stability statements after the verdicts. The variant with a source's own saturation
 pressure was run for Co\ID{\textsubscript{2}}Cl\ID{\textsubscript{2}}(BTDD), the case named in the pre-registration (Table~S6);
 the other sources were converted with the IAPWS value (Methods), and no source-specific saturation pressure was
 sought for them. The correction ledger records both points.
@@ -298,8 +298,8 @@ penalty is the mean of $\max(\C{0}, -\partial q/\partial s)^2$ divided by the sq
 at \V{col_plow}{0.01}~Pa, is the mean of $[(\partial q/\partial s - q)/(|\partial q/\partial s| + |q|)]^2$ plus the
 same relative measure of negative uptake; it is zero only for an isotherm linear in $p$. The characteristic-curve
 models have no Henry penalty. For the \W{n_supercool}{eleven} materials whose lowest temperature is
-\V{supercool_lo}{283} to \V{supercool_hi}{288}~K, the lowest collocation and grid temperatures lie below the triple
-point of water (\V{t_triple}{273.16}~K); there $p_{\mathrm{sat}}$ is the IAPWS liquid--vapor equation extrapolated
+\V{supercool_lo}{283} to \V{supercool_hi}{288}~K, the lowest grid temperatures, and the lowest collocation temperatures of the fits trained on the lowest
+temperature, lie below the triple point of water (\V{t_triple}{273.16}~K); there $p_{\mathrm{sat}}$ is the IAPWS liquid--vapor equation extrapolated
 to supercooled liquid. These points enter only the penalty terms of the penalty-trained models and the counts on the grid, not
 the data or the held-out temperatures.
 

@@ -28,7 +28,7 @@ pasting.
 - Funding: none (this research received no specific funding)
 - Competing interests: none
 - Preprint: not posted on a preprint server, but the full text (main.pdf, si.pdf) is public in the code and data
-  repository (github.com/abdulhamidbatayhi123/ai-isotherm-thermo) and its Zenodo archive (doi:10.5281/zenodo.24265911
+  repository (github.com/abdulhamidbatayhi123/ai-isotherm-thermo) and its Zenodo archive (doi:10.5281/zenodo.24276291
   and later versions). If the form asks about prior posting, answer "yes" and give these two locations; the cover
   letter says the same.
 - Previously submitted to JCIM: no
@@ -45,7 +45,7 @@ Learned models of water isotherms in metal-organic and covalent organic framewor
 
 ## Data and software availability
 Code, run records, results, pre-registration and freeze manifest: https://github.com/abdulhamidbatayhi123/ai-isotherm-thermo,
-archived at https://doi.org/10.5281/zenodo.24265911 (v1.1.5). Isotherm point lists: 6 confirmatory and 1 development
+archived at https://doi.org/10.5281/zenodo.24276291 (v1.1.6). Isotherm point lists: 6 confirmatory and 1 development
 materials with CC BY 4.0 sources are public in data/open; 6 confirmatory and 3 development materials are extracted by
 the repository's scripts from free sources (NIST/ARPA-E database, open-access source data and supporting information);
 COF-432 comes from a subscription article (list available to the editor and reviewers in confidence).

@@ -53,7 +53,7 @@ in the submission system (optional).
 ## Data Requirements
 
 The Supporting Information is a single PDF (figures, tables and notes). The property data are in machine-readable
-form in the archived repository (doi:10.5281/zenodo.24265911): the open isotherm point lists are a CSV file
+form in the archived repository (doi:10.5281/zenodo.24276291): the open isotherm point lists are a CSV file
 (data/open/isotherms_open.csv), scripts regenerate the lists that cannot be redistributed, and all results are JSON
 files.
 
@@ -62,7 +62,7 @@ files.
 ☒ **Yes.** It describes how all data and software can be obtained:
 
 - *Data.* Code, run records, results, the frozen pre-registration and its SHA-256 manifest are public at
-  github.com/abdulhamidbatayhi123/ai-isotherm-thermo and archived at doi:10.5281/zenodo.24265911 (version 1.1.5).
+  github.com/abdulhamidbatayhi123/ai-isotherm-thermo and archived at doi:10.5281/zenodo.24276291 (version 1.1.6).
   The isotherm point lists of the 6 confirmatory and 1 development materials whose sources are CC BY 4.0 are in the
   archive (data/open, with attribution). For 6 further confirmatory and 3 development materials, the archived scripts
   extract the points from freely available sources (NIST/ARPA-E adsorption database records, a CC BY-NC-ND source-data
