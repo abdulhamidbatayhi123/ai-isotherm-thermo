@@ -47,6 +47,10 @@ OVERRIDES = {
                 "pp 146--155. arXiv:1609.07152.",
     "wehenkel2019": "Wehenkel, A.; Louppe, G. Unconstrained monotonic neural networks. In " + BS + "textit{Advances "
                     "in Neural Information Processing Systems 32}; Curran Associates, 2019. arXiv:1908.05164.",
+    # verified live 2026-11-16: proceedings.neurips.cc citation metadata (NeurIPS 30, 5 authors, no pages) and arXiv
+    "you2017": "You, S.; Ding, D.; Canini, K.; Pfeifer, J.; Gupta, M. Deep lattice networks and partial monotonic "
+               "functions. In " + BS + "textit{Advances in Neural Information Processing Systems 30}; Curran Associates, "
+               "2017. arXiv:1709.06680.",
     "cheng2026": "Cheng, B. Equivariant learning of a transferable three-dimensional classical density functional. "
                  + BS + "textit{arXiv} " + BS + "textbf{2026}, arXiv:2608.13506. DOI: 10.48550/arXiv.2608.13506.",
     # verified live 2026-11-11: arXiv API (1706.02025, 2109.01050) and proceedings.neurips.cc (NeurIPS 34, pp 26548-26560)

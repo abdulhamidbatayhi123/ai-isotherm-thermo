@@ -68,7 +68,9 @@ F-rel) are descriptive comparisons.}
 \centering
 \caption*{Table~S3: Violating fits per model over the \V{h3_fits}{26} fits of E-high and E-low.
 Shape violations: In domain, the pre-registered H3 count, a fall of more than \V{viol_pct}{2}\% of $\qref$ below
-the running maximum or an uptake below $-\V{viol_pct}{2}$\% of $\qref$, inside the penalty domain; Wilson
+the running maximum or an uptake below $-\V{viol_pct}{2}$\% of $\qref$, inside the H3 domain (within
+\V{col_dt}{15}~K of all measured temperatures and up to \V{col_top}{0.9}~$p_{\mathrm{sat}}$; the penalties acted
+within \V{col_dt}{15}~K of the training temperatures, Note~S\snote{4}); Wilson
 \V{ci_main}{95}\% interval of its rate; Band, the same rule on the rest of the grid only (counted separately, so a fit can violate in one region and not
 the other), up to \V{band_K}{20}~K beyond
 the measured temperatures and to \V{grid_top}{0.95}~$p_{\mathrm{sat}}$; Strict, any decrease of uptake with
@@ -90,15 +92,21 @@ the lowest training loss, the one reported, had the best (worst) held-out error 
 \input{tab_seeds.tex}
 \end{table}
 
+\begin{landscape}
 \begin{table}[h]
 \centering
 \caption*{Table~S5: The \W{n_h2_word}{fifteen} isosteric-heat tests on the synthetic truths
-(Note~S\snote{2}). $R$: Hodges--Lehmann ratio of the root-mean-square error of $\Qst$ at matched
-loading, P over $X$, over the \V{n_conf}{13} materials, with its exact \V{ci_main}{95}\% interval; Holm $p$ over
-the \W{n_h2_word}{fifteen} tests; Failed: materials on which a task failed (an undefined or non-finite heat, too few
-states in the loading window), ranked worst.}
+(Note~S\snote{2}). $R$: Hodges--Lehmann ratio of the root-mean-square error of $\Qst$, P over $X$, over the
+\V{n_conf}{13} materials, with its exact \V{ci_main}{95}\% interval; Holm $p$ over the \W{n_h2_word}{fifteen} tests;
+Failed: materials on which a task failed (an undefined or non-finite heat, too few states in the loading window, or a
+loading the truth cannot reach), ranked worst. Loading-matched (the primary metric): the model's heat against the
+truth's at the model's own loading. State-matched (the pre-registered secondary metric): the two heats at the same
+held-out state, pressure and temperature. The verdict words agree in \V{h2s_agree}{13} of the
+\W{n_h2_word}{fifteen} tests. On the Dubinin--Astakhov truth A-hard's state-matched heat equals the truth's to
+rounding error, because both are $L(T) + A$ at the same $A$ (Note~S\snote{4}), hence the very large ratio.}
 \input{tab_h2.tex}
 \end{table}
+\end{landscape}
 
 \begin{landscape}
 \begin{table}[h]
@@ -119,6 +127,24 @@ sizes), and, as an exploratory check of the dependence between materials from on
 differences averaged within each source paper (ledger X-4).}
 \input{tab_class.tex}
 \end{table}
+
+\paragraph{Further pre-registered descriptive outputs.} \emph{Invariance of the characteristic curve.} Over the
+\V{n_conf}{13} confirmatory materials, the spread of $A(q)$ across temperatures was \V{aq_lo}{0.025} to
+\V{aq_hi}{0.36}~kJ\,mol$^{-1}$ (median \V{aq_med_inc}{0.083}), in every material larger than the error in $A$ that the
+digitization error implies (\V{aq_err_lo}{0.007} to \V{aq_err_hi}{0.088}~kJ\,mol$^{-1}$), so no curve was invariant
+within the precision of its data. The selection check, computed before the freeze, gave a median spread of
+\V{aq_med_exc}{0.137}~kJ\,mol$^{-1}$ over the \V{aq_n_exc}{10} materials excluded by the coverage rule: the excluded
+materials are not shown to be more invariant, but because occlusion hides points where the curves coincide, the
+concern stated in the main text (Limitations) is not refuted either (scripts/sensitivity.py,
+results/sensitivity\_aq\_spread.json). \emph{Subgroup with at least three training temperatures.} With only
+Mg-SU-102 and Zn\ID{\textsubscript{2}}(bptc), the Hodges--Lehmann estimates of H1b to H1e are the midpoints of these two
+materials' log ratios in Table~S2: $R = \V{sub3_h1b}{1.13}$, \V{sub3_h1c}{0.49}, \V{sub3_h1d}{0.40} and
+\V{sub3_h1e}{1.61}. \emph{Two sensitivity variants that did not run.} The inclusion log records no confirmatory
+sample as water-unstable or losing capacity, so the variant without unstable samples had nothing to remove; the
+sources were not re-read for stability statements after the verdicts. The variant with a source's own saturation
+pressure was run for Co\ID{\textsubscript{2}}Cl\ID{\textsubscript{2}}(BTDD), the case named in the pre-registration (Table~S6);
+the other sources were converted with the IAPWS value (Methods), and no source-specific saturation pressure was
+sought for them. The correction ledger records both points.
 \clearpage
 
 \section*{Note~S\snote{1}: Can each verdict fail? Synthetic worlds and power}
@@ -229,7 +255,8 @@ with each $\theta_k$ kept within a bounded range around the data.
 $W(A) = \sum_k c_k\,\sigma(-g_k(A/A_{\mathrm{s}} - A_k))$, $A_{\mathrm{s}} = \V{a_scale}{2}$~kJ\,mol$^{-1}$. In
 A-hard, $c_k > \C{0}$ and $g_k > \C{0}$, so $W$ decreases with $A$ and $q$ increases with $p$ at every temperature;
 the model is temperature-invariant in $A$ by construction, has no Henry limit, and its heat is exactly
-$\Delta_{\mathrm{vap}}H(T) + A$. A-none has $c_k$ free in sign and free $g_k$; A-pen adds the monotonicity penalty.
+$L(T) + A$, with $L(T) = RT^{2}\,\mathrm{d}\ln p_{\mathrm{sat}}/\mathrm{d}T$ the vaporization enthalpy in the ideal-gas
+Clausius--Clapeyron approximation used for every model's heat. A-none has $c_k$ free in sign and free $g_k$; A-pen adds the monotonicity penalty.
 
 \paragraph{F-none, F-pen, F-rel.} A fully connected tanh network with inputs
 $((s - s_{\mathrm{c}})/s_{\mathrm{w}}, \hat\tau)$ and one linear output scaled by the largest training uptake
@@ -264,17 +291,40 @@ IAPWS equation\cite{wagner1993}. Uptakes were converted to mol\,kg$^{-1}$ with $
 temperatures, the lower of the two middle temperatures is held out.
 
 \paragraph{Penalties.} On a collocation grid of \V{col_ns}{60} pressures (\V{col_plo}{1}~Pa to \V{col_top}{0.9}~$p_{\mathrm{sat}}$)
-at \V{col_nt}{9} temperatures from $T_{\min} - \V{col_dt}{15}$~K to $T_{\max} + \V{col_dt}{15}$~K, the monotonicity
+at \V{col_nt}{9} temperatures from $T_{\min} - \V{col_dt}{15}$~K to $T_{\max} + \V{col_dt}{15}$~K, with $T_{\min}$ and
+$T_{\max}$ the lowest and highest training temperatures (the pre-registered text had placed this range around all
+measured temperatures; ledger, entry of \ID{2026-11-16}, and X-9), the monotonicity
 penalty is the mean of $\max(\C{0}, -\partial q/\partial s)^2$ divided by the squared uptake scale. The Henry penalty,
 at \V{col_plow}{0.01}~Pa, is the mean of $[(\partial q/\partial s - q)/(|\partial q/\partial s| + |q|)]^2$ plus the
 same relative measure of negative uptake; it is zero only for an isotherm linear in $p$. The characteristic-curve
-models have no Henry penalty.
+models have no Henry penalty. For the \W{n_supercool}{eleven} materials whose lowest temperature is
+\V{supercool_lo}{283} to \V{supercool_hi}{288}~K, the lowest collocation and grid temperatures lie below the triple
+point of water (\V{t_triple}{273.16}~K); there $p_{\mathrm{sat}}$ is the IAPWS liquid--vapor equation extrapolated
+to supercooled liquid. These points enter only the penalty terms of the penalty-trained models and the counts on the grid, not
+the data or the held-out temperatures.
 
 \paragraph{Fitting.} The loss is the mean squared error of $q$ divided by the largest training uptake, plus
 $\lambda$ times the penalty and an optional $\ell_2$ term; Adam (learning rate $\V{lr}{10^{-2}}$) for the number of
 steps in Table~S8, then L-BFGS for \V{lbfgs}{300} iterations, in double precision from \V{n_seeds}{5} seeds, keeping
 the seed with the lowest training loss. Inputs are centered on the training mean of $s$ and scaled by its standard
 deviation (at least \V{s_scale_min}{0.5}).
+
+\paragraph{Tuning.} Hyperparameters were chosen on the development materials alone, in two stages fixed in the
+pre-registration (section \ID{5.4}). The models that own a structure searched these grids: P, $n_{\mathrm{H}} \in
+\{\V{tg_1}{1}, \V{tg_2}{2}\}$, $n_{\mathrm{c}} \in \{\V{tg_2}{2}, \V{tg_4}{4}, \V{tg_6}{6}\}$ and
+$\{\V{tg_a1}{2000}, \V{tg_a2}{4000}\}$ Adam steps; A-hard, $n \in \{\V{tg_3}{3}, \V{tg_4}{4}, \V{tg_6}{6}\}$ and the
+Adam steps; F-hard, width $\in \{\V{tg_8}{8}, \V{tg_16}{16}\}$, $n_{\mathrm{H}}$, $n_{\mathrm{c}}$ and the Adam steps;
+F-none and F-rel, width $\in \{\V{tg_16}{16}, \V{tg_32}{32}, \V{tg_64}{64}\}$, depth $\in \{\V{tg_2}{2},
+\V{tg_3}{3}\}$, the Adam steps and $\ell_2 \in \{\V{tg_l0}{0}, \V{tg_l1}{10^{-5}}, \V{tg_l2}{10^{-4}}\}$; C1, the Adam
+steps. Each tried every configuration of its grid, or \V{n_cfg}{12} drawn without replacement (seed \ID{20261013})
+where the grid was larger (F-hard, F-none and F-rel). V-none and P-K took P's configuration and A-none took
+A-hard's; V-pen, A-pen and F-pen took the configuration of P, A-hard and F-none and tuned only the penalty weight,
+$\lambda \in \{\V{lam_lo}{10^{-4}}, \V{tg_lam2}{10^{-3}}, \dots, \V{lam_hi}{100}\}$ (\V{n_lam}{7} values, one per
+decade). Each tuning fit used \V{tg_ns}{3} seeds; a configuration was scored by its mean development $\log_{10} E$
+over E-high and E-low, a failed tuning fit counting as the worst observed $\log_{10} E$ plus one decade, and the
+lowest score was kept. The scores of V-pen's \V{n_lam}{7} weights spanned only \V{lam_span}{0.09} decades, so the
+weight was weakly determined by the development data. Every configuration tried and its score are in
+results/dev\_best\_configs.json.
 
 \begin{landscape}
 \begin{table}[h]

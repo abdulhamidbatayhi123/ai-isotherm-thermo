@@ -100,7 +100,8 @@ no small-molecule compounds are presented.
 ## Prior Publication
 
 No preprint server, patent or dissertation has been used for this manuscript; it has not been published and is not
-under consideration elsewhere.
+under consideration elsewhere. Its full text is part of the public code and data repository
+(github.com/abdulhamidbatayhi123/ai-isotherm-thermo) and of its Zenodo archive, as stated in the cover letter.
 
 The author declares no competing financial interest; the work received no specific funding. The use of a generative
 AI assistant as a tool is disclosed in the Acknowledgment and the Methods.

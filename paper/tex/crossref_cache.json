@@ -9866,5 +9866,153 @@
    ]
   },
   "type": "journal-article"
+ },
+ "beucler2021": {
+  "DOI": "10.1103/physrevlett.126.098302",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-5731-1040",
+    "authenticated-orcid": true,
+    "given": "Tom",
+    "family": "Beucler",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Earth System Science, University of California, Irvine, California 92697-3100, USA"
+     },
+     {
+      "name": "Department of Earth and Environmental Engineering, Columbia University, New York, New York 10027, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0340-6327",
+    "authenticated-orcid": true,
+    "given": "Michael",
+    "family": "Pritchard",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Earth System Science, University of California, Irvine, California 92697-3100, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8676-2687",
+    "authenticated-orcid": true,
+    "given": "Stephan",
+    "family": "Rasp",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Technical University of Munich, Boltzmannstr. 3 85748 Garching, Munich, Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jordan",
+    "family": "Ott",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Computer Science, University of California, Irvine, California 92697, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8752-4664",
+    "authenticated-orcid": true,
+    "given": "Pierre",
+    "family": "Baldi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Computer Science, University of California, Irvine, California 92697, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0845-8345",
+    "authenticated-orcid": true,
+    "given": "Pierre",
+    "family": "Gentine",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Earth and Environmental Engineering, Columbia University, New York, New York 10027, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "editor": null,
+  "title": [
+   "Enforcing Analytic Constraints in Neural Networks Emulating Physical Systems"
+  ],
+  "container-title": [
+   "Physical Review Letters"
+  ],
+  "short-container-title": [
+   "Phys. Rev. Lett."
+  ],
+  "volume": "126",
+  "issue": "9",
+  "page": null,
+  "article-number": "098302",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     3,
+     4
+    ]
+   ]
+  },
+  "published-print": null,
+  "published-online": {
+   "date-parts": [
+    [
+     2021,
+     3,
+     4
+    ]
+   ]
+  },
+  "type": "journal-article"
  }
 }

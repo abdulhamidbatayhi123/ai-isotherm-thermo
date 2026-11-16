@@ -133,21 +133,39 @@ CLASS_WORD = {"P_better": "P better", "X_better": "X better", "equivalent": "equ
               "inconclusive": "inconclusive"}
 
 
+def _g3(x):
+    """Three significant digits; powers of ten above 1e4 (the state-matched DA/A-hard ratio)."""
+    if x >= 1e4:
+        m, e = f"{x:.1e}".split("e")
+        return f"${m}" + "\\times10^{" + str(int(e)) + "}$"
+    return f"{x:#.3g}".rstrip(".")
+
+
 def table_h2():
-    """The 15 isosteric-heat tests (results/verdicts.json, H2)."""
-    h2 = json.loads((ROOT / "results/verdicts.json").read_text(encoding="utf-8"))["H2"]
+    """The 15 isosteric-heat tests (results/verdicts.json, H2): the primary, loading-matched metric and the
+    pre-registered secondary, state-matched one (PREREG 6.3a; reported since the 2026-11-16 review)."""
+    vd = json.loads((ROOT / "results/verdicts.json").read_text(encoding="utf-8"))
+    h2, h2s = vd["H2"], vd["H2_secondary_state_matched"]
     rows = []
     for fam in ("KS", "DA", "FG", "HS", "TC"):
         for X in ("V-pen", "A-hard", "F-none"):
-            r = h2[f"H2-{fam}-{X}"]
-            lo, hi = r["R_ci95"]
-            word = f"{X} better" if r["class"] == "X_better" else CLASS_WORD[r["class"]]
-            rows.append(" & ".join([fam if X == "V-pen" else "", X, f"{r['R']:#.3g}".rstrip("."), f"{lo:#.3g}".rstrip(".") + "--" + f"{hi:#.3g}".rstrip("."),
-                                    f"{r['p_adj']:.3f}", f"{r['failures']['P']}/{r['failures']['X']}", word]) + r" \\")
-    head = (r"\begin{tabular}{llrlrll}" "\n" r"\toprule" "\n"
-            r"Truth & Comparator $X$ & $R$ & 95\% interval & Holm $p$ & Failed P/$X$ & Verdict \\" "\n" r"\midrule")
+            cols = [fam if X == "V-pen" else "", X]
+            for src, with_fail in ((h2, True), (h2s, False)):
+                r = src[f"H2-{fam}-{X}"]
+                lo, hi = r["R_ci95"]
+                word = f"{X} better" if r["class"] == "X_better" else CLASS_WORD[r["class"]]
+                cols += [_g3(r["R"]), _g3(lo) + "--" + _g3(hi), f"{r['p_adj']:.3f}"]
+                if with_fail:
+                    cols.append(f"{r['failures']['P']}/{r['failures']['X']}")
+                cols.append(word)
+            rows.append(" & ".join(cols) + r" \\")
+    head = (r"\begin{tabular}{llrlrllrlrl}" "\n" r"\toprule" "\n"
+            r" & & \multicolumn{5}{c}{Loading-matched (primary)} & \multicolumn{4}{c}{State-matched (secondary)} \\"
+            "\n" r"\cmidrule(lr){3-7}\cmidrule(lr){8-11}" "\n"
+            r"Truth & $X$ & $R$ & 95\% interval & Holm $p$ & Failed P/$X$ & Verdict & $R$ & 95\% interval & Holm $p$"
+            r" & Verdict \\" "\n" r"\midrule")
     return ("% written by paper/tex/make_tables.py from results/verdicts.json; do not edit\n"
-            + r"{\small" + "\n" + head + "\n" + "\n".join(rows) + "\n" + r"\bottomrule" + "\n"
+            + r"{\footnotesize\setlength{\tabcolsep}{4pt}" + "\n" + head + "\n" + "\n".join(rows) + "\n" + r"\bottomrule" + "\n"
             + r"\end{tabular}}" + "\n")
 
 

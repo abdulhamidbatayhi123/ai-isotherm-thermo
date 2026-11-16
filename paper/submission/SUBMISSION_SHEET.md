@@ -27,7 +27,10 @@ pasting.
   monotonicity; pre-registration
 - Funding: none (this research received no specific funding)
 - Competing interests: none
-- Preprint: none posted
+- Preprint: not posted on a preprint server, but the full text (main.pdf, si.pdf) is public in the code and data
+  repository (github.com/abdulhamidbatayhi123/ai-isotherm-thermo) and its Zenodo archive (doi:10.5281/zenodo.24265911
+  and later versions). If the form asks about prior posting, answer "yes" and give these two locations; the cover
+  letter says the same.
 - Previously submitted to JCIM: no
 - Open access: subscription route (free). Optional: if open access is wanted, ask the YTU library whether the
   ACS-ANKOS read-and-publish agreement covers a student corresponding author (CC BY APC covered for affiliated
@@ -38,7 +41,7 @@ pasting.
   and language editing, code, bibliographic checks; the author designed the study and made every decision)
 
 ## Abstract (200 words, 4 sentences, as rendered)
-Learned models of water isotherms in metal-organic and covalent organic frameworks (MOFs and COFs) can predict uptake that falls as pressure rises, and monotonicity can be built into the model or added as a training penalty. In a pre-registered benchmark on 13 frameworks, a potential-based model (P), monotone with a finite Henry slope by construction, was compared with a penalty-trained relaxation of it, neural networks and classical models in predicting the isotherm at the highest or lowest measured temperature, 5 to 25 K beyond the nearest training temperature. None of the four accuracy comparisons separated P from its comparator (against the penalty model, error ratio 1.10, 95% confidence interval 0.93 to 1.65; non-inferiority within 25% not established), characteristic-curve models had the lowest median errors (descriptive), and the penalty model predicted falling or negative uptake in 9 of 26 extrapolations at its accuracy-tuned weight and in 4 at a post hoc weight chosen on development materials. P’s shape constraints guarantee monotone isotherms without tuning a weight, but not heats of physical sign or size: its isosteric heat left the range 0 to 150 kJ mol⁻¹ in 14 extrapolations (10 negative, post hoc), so the temperature dependence needs constraints of its own.
+Learned models of water isotherms in metal-organic and covalent organic frameworks (MOFs and COFs) can predict uptake that falls as pressure rises, and monotonicity can be built into the model or added as a training penalty. In a pre-registered benchmark on 13 frameworks, a potential-based model (P), monotone with a finite Henry slope by construction, was compared with a penalty-trained relaxation of it, neural networks and classical models in predicting the isotherm at the highest or lowest measured temperature, 5 to 25 K beyond the nearest training temperature. None of the four accuracy comparisons separated P from its comparator (against the penalty model, error ratio 1.10, 95% confidence interval 0.93 to 1.65; non-inferiority within 25% not established), characteristic-curve models had the lowest median errors (descriptive), and the penalty model predicted falling or negative uptake in 9 of 26 extrapolations at its accuracy-tuned weight and in 4 at a post hoc weight chosen on development materials. P’s shape constraints guarantee monotone isotherms without tuning a weight, but not heats of physical sign: its isosteric heat left the range 0 to 150 kJ mol⁻¹ in 14 extrapolations, 10 with negative values (post hoc), so the temperature dependence needs constraints of its own.
 
 ## Data and software availability
 Code, run records, results, pre-registration and freeze manifest: https://github.com/abdulhamidbatayhi123/ai-isotherm-thermo,

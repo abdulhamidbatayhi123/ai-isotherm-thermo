@@ -1,0 +1,60 @@
+V-pen Al-fumarate | hanikel2019_alfum E-high E rel 0.0e+00 False False none 58.7s
+V-pen Al-fumarate | hanikel2019_alfum E-low E rel 0.0e+00 False False none 41.2s
+V-none Al-fumarate | hanikel2019_alfum E-high E rel 0.0e+00 True True colloc 17.3s
+V-none Al-fumarate | hanikel2019_alfum E-low E rel 0.0e+00 False False none 16.1s
+F-pen Al-fumarate | hanikel2019_alfum E-high E rel 0.0e+00 True True colloc 107.4s
+F-pen Al-fumarate | hanikel2019_alfum E-low E rel 0.0e+00 True True colloc 112.8s
+A-pen Al-fumarate | hanikel2019_alfum E-high E rel 0.0e+00 True True colloc 48.3s
+A-pen Al-fumarate | hanikel2019_alfum E-low E rel 0.0e+00 True True colloc 48.6s
+F-none Al-fumarate | hanikel2019_alfum E-high E rel 0.0e+00 True True colloc 40.4s
+F-none Al-fumarate | hanikel2019_alfum E-low E rel 0.0e+00 True True colloc 39.4s
+P Al-fumarate | hanikel2019_alfum E-high E rel 0.0e+00 False False none 19.2s
+P Al-fumarate | hanikel2019_alfum E-low E rel 0.0e+00 False False none 17.7s
+V-pen COF-482-hydrazide | nguyen2022_hcof_S46 E-high E rel 0.0e+00 False False none 40.2s
+V-pen COF-482-hydrazide | nguyen2022_hcof_S46 E-low E rel 0.0e+00 False False none 40.8s
+V-none COF-482-hydrazide | nguyen2022_hcof_S46 E-high E rel 0.0e+00 False False none 18.1s
+V-none COF-482-hydrazide | nguyen2022_hcof_S46 E-low E rel 0.0e+00 False False none 15.8s
+F-pen COF-482-hydrazide | nguyen2022_hcof_S46 E-high E rel 0.0e+00 True True colloc 108.3s
+F-pen COF-482-hydrazide | nguyen2022_hcof_S46 E-low E rel 0.0e+00 False False none 97.7s
+A-pen COF-482-hydrazide | nguyen2022_hcof_S46 E-high E rel 0.0e+00 False False none 47.7s
+A-pen COF-482-hydrazide | nguyen2022_hcof_S46 E-low E rel 0.0e+00 False False none 47.7s
+F-none COF-482-hydrazide | nguyen2022_hcof_S46 E-high E rel 0.0e+00 True True colloc 38.5s
+F-none COF-482-hydrazide | nguyen2022_hcof_S46 E-low E rel 0.0e+00 True True colloc 37.7s
+P COF-482-hydrazide | nguyen2022_hcof_S46 E-high E rel 0.0e+00 False False none 18.4s
+P COF-482-hydrazide | nguyen2022_hcof_S46 E-low E rel 0.0e+00 False False none 17.0s
+V-pen HFPTP-DMePDA-COF | tan2021_fig3 E-high E rel 0.0e+00 True True colloc 39.5s
+V-pen HFPTP-DMePDA-COF | tan2021_fig3 E-low E rel 0.0e+00 True True colloc 39.8s
+V-none HFPTP-DMePDA-COF | tan2021_fig3 E-high E rel 0.0e+00 True True colloc 14.7s
+V-none HFPTP-DMePDA-COF | tan2021_fig3 E-low E rel 0.0e+00 True True colloc 14.8s
+F-pen HFPTP-DMePDA-COF | tan2021_fig3 E-high E rel 0.0e+00 False False none 102.0s
+F-pen HFPTP-DMePDA-COF | tan2021_fig3 E-low E rel 0.0e+00 False False none 99.4s
+A-pen HFPTP-DMePDA-COF | tan2021_fig3 E-high E rel 0.0e+00 True True colloc 46.6s
+A-pen HFPTP-DMePDA-COF | tan2021_fig3 E-low E rel 0.0e+00 True True colloc 46.3s
+F-none HFPTP-DMePDA-COF | tan2021_fig3 E-high E rel 0.0e+00 True True colloc 37.0s
+F-none HFPTP-DMePDA-COF | tan2021_fig3 E-low E rel 0.0e+00 True True colloc 34.9s
+P HFPTP-DMePDA-COF | tan2021_fig3 E-high E rel 0.0e+00 False False none 17.5s
+P HFPTP-DMePDA-COF | tan2021_fig3 E-low E rel 0.0e+00 False False none 16.8s
+V-pen NO-PI-3-COF | grunenberg2023_NO-PI-3-COF E-high E rel 0.0e+00 False False none 46.5s
+V-pen NO-PI-3-COF | grunenberg2023_NO-PI-3-COF E-low E rel 0.0e+00 False False none 42.9s
+V-none NO-PI-3-COF | grunenberg2023_NO-PI-3-COF E-high E rel 0.0e+00 False False none 14.2s
+V-none NO-PI-3-COF | grunenberg2023_NO-PI-3-COF E-low E rel 0.0e+00 False False none 15.4s
+F-pen NO-PI-3-COF | grunenberg2023_NO-PI-3-COF E-high E rel 0.0e+00 True True colloc 113.7s
+F-pen NO-PI-3-COF | grunenberg2023_NO-PI-3-COF E-low E rel 0.0e+00 False False none 98.7s
+A-pen NO-PI-3-COF | grunenberg2023_NO-PI-3-COF E-high E rel 0.0e+00 True True colloc 47.9s
+A-pen NO-PI-3-COF | grunenberg2023_NO-PI-3-COF E-low E rel 0.0e+00 True True colloc 47.6s
+F-none NO-PI-3-COF | grunenberg2023_NO-PI-3-COF E-high E rel 0.0e+00 True True colloc 37.9s
+F-none NO-PI-3-COF | grunenberg2023_NO-PI-3-COF E-low E rel 0.0e+00 True True colloc 40.1s
+P NO-PI-3-COF | grunenberg2023_NO-PI-3-COF E-high E rel 0.0e+00 False False none 19.0s
+P NO-PI-3-COF | grunenberg2023_NO-PI-3-COF E-low E rel 0.0e+00 False False none 19.4s
+V-pen Zn2(bptc) (Lin 2006) | lin2006_znbptc E-high E rel 0.0e+00 True True colloc 45.6s
+V-pen Zn2(bptc) (Lin 2006) | lin2006_znbptc E-low E rel 0.0e+00 False False none 41.1s
+V-none Zn2(bptc) (Lin 2006) | lin2006_znbptc E-high E rel 0.0e+00 False False none 15.8s
+V-none Zn2(bptc) (Lin 2006) | lin2006_znbptc E-low E rel 0.0e+00 False False none 15.7s
+F-pen Zn2(bptc) (Lin 2006) | lin2006_znbptc E-high E rel 0.0e+00 True True colloc 107.2s
+F-pen Zn2(bptc) (Lin 2006) | lin2006_znbptc E-low E rel 0.0e+00 False False none 132.1s
+A-pen Zn2(bptc) (Lin 2006) | lin2006_znbptc E-high E rel 0.0e+00 False False none 71.7s
+A-pen Zn2(bptc) (Lin 2006) | lin2006_znbptc E-low E rel 0.0e+00 False False none 68.7s
+F-none Zn2(bptc) (Lin 2006) | lin2006_znbptc E-high E rel 0.0e+00 True True colloc 43.1s
+F-none Zn2(bptc) (Lin 2006) | lin2006_znbptc E-low E rel 0.0e+00 True True strip_only 40.7s
+P Zn2(bptc) (Lin 2006) | lin2006_znbptc E-high E rel 0.0e+00 False False none 19.9s
+P Zn2(bptc) (Lin 2006) | lin2006_znbptc E-low E rel 0.0e+00 False False none 20.1s

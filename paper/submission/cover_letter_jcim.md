@@ -51,8 +51,9 @@ from openly licensed sources are public, the repository's scripts extract those 
 freely available sources, and the remaining list, from a subscription article, is available to the editor and
 reviewers in confidence.
 
-The manuscript has not been published and is not under consideration elsewhere, and it has not been posted as a
-preprint. I have no competing interests. The use of a generative AI assistant as a tool is disclosed in the
+The manuscript has not been published and is not under consideration elsewhere. It has not been posted on a preprint
+server, but its full text is part of the public repository above and of its Zenodo archive. I have no competing
+interests. The use of a generative AI assistant as a tool is disclosed in the
 Acknowledgment and the Methods.
 
 Sincerely,

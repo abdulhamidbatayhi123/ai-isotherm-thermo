@@ -1,0 +1,65 @@
+KS Al-fumarate | hanikel2019_alfum 0 0 0 None
+HS Al-fumarate | hanikel2019_alfum 0 0 0 None
+TC Al-fumarate | hanikel2019_alfum 0 0 1409 0.8767381026881508
+KS CALF-25 | taylor2012_calf25 0 0 0 None
+HS CALF-25 | taylor2012_calf25 0 0 0 None
+TC CALF-25 | taylor2012_calf25 0 0 0 None
+KS COF-432 | nguyen2020_cof432 0 0 0 None
+HS COF-432 | nguyen2020_cof432 0 0 0 None
+TC COF-432 | nguyen2020_cof432 0 0 1042 0.8455152159499784
+KS COF-482-hydrazide | nguyen2022_hcof_S46 0 0 0 None
+HS COF-482-hydrazide | nguyen2022_hcof_S46 0 0 0 None
+TC COF-482-hydrazide | nguyen2022_hcof_S46 0 0 394 0.7591503208423291
+KS COF-SO3H | schweng2024_sulfoCOF 0 0 0 None
+HS COF-SO3H | schweng2024_sulfoCOF 0 0 0 None
+TC COF-SO3H | schweng2024_sulfoCOF 0 0 0 None
+KS Co2Cl2(BTDD) | rieth2017_co2cl2btdd_s9 0 0 0 None
+HS Co2Cl2(BTDD) | rieth2017_co2cl2btdd_s9 0 0 0 None
+TC Co2Cl2(BTDD) | rieth2017_co2cl2btdd_s9 0 0 1190 0.9131799146169154
+KS HFPTP-DMePDA-COF | tan2021_fig3 0 0 0 None
+HS HFPTP-DMePDA-COF | tan2021_fig3 0 0 0 None
+TC HFPTP-DMePDA-COF | tan2021_fig3 0 0 0 None
+KS HFPTP-PDA-COF | tan2021_fig3 0 0 0 None
+HS HFPTP-PDA-COF | tan2021_fig3 0 0 0 None
+TC HFPTP-PDA-COF | tan2021_fig3 0 0 560 0.7990764869541701
+KS Mg-SU-102 | mgsu102_2025_natcommun 0 0 0 None
+HS Mg-SU-102 | mgsu102_2025_natcommun 0 0 0 None
+TC Mg-SU-102 | mgsu102_2025_natcommun 0 0 1742 0.733054739092593
+KS NO-PI-3-COF | grunenberg2023_NO-PI-3-COF 0 0 0 None
+HS NO-PI-3-COF | grunenberg2023_NO-PI-3-COF 0 0 0 None
+TC NO-PI-3-COF | grunenberg2023_NO-PI-3-COF 0 0 0 None
+KS PI-3-COF | grunenberg2023_PI-3-COF 0 0 0 None
+HS PI-3-COF | grunenberg2023_PI-3-COF 0 0 0 None
+TC PI-3-COF | grunenberg2023_PI-3-COF 0 0 443 0.7526787040625681
+KS TFBCz-PDA-COF | tan2021_fig4 0 0 0 None
+HS TFBCz-PDA-COF | tan2021_fig4 0 0 0 None
+TC TFBCz-PDA-COF | tan2021_fig4 0 0 535 0.8961398010084918
+KS Zn2(bptc) (Lin 2006) | lin2006_znbptc 0 0 0 None
+HS Zn2(bptc) (Lin 2006) | lin2006_znbptc 0 0 0 None
+TC Zn2(bptc) (Lin 2006) | lin2006_znbptc 0 0 0 None
+{
+ "KS": {
+  "n_materials": 13,
+  "n_out_of_range": 0,
+  "n_out_of_range_in_domain": 0,
+  "n_negative": 0,
+  "min_qrel_out": null,
+  "max_frac_out": 0.0
+ },
+ "HS": {
+  "n_materials": 13,
+  "n_out_of_range": 0,
+  "n_out_of_range_in_domain": 0,
+  "n_negative": 0,
+  "min_qrel_out": null,
+  "max_frac_out": 0.0
+ },
+ "TC": {
+  "n_materials": 13,
+  "n_out_of_range": 8,
+  "n_out_of_range_in_domain": 8,
+  "n_negative": 0,
+  "min_qrel_out": 0.733054739092593,
+  "max_frac_out": 0.13196969696969696
+ }
+}

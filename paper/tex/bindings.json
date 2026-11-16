@@ -37,7 +37,13 @@
   "VW": "results/vpen_weight_summary.json",
   "CS": "results/cell_summary.json",
   "ISO": "results/isostere_baseline.json",
-  "OD": "data/open/summary.json"
+  "OD": "data/open/summary.json",
+  "DBC": "results/dev_best_configs.json",
+  "AQ": "results/sensitivity_aq_spread.json",
+  "TH": "results/truth_heat_range.json",
+  "DSP0": "results/domain_split.shard0.jsonl",
+  "DSP1": "results/domain_split.shard1.jsonl",
+  "DSP2": "results/domain_split.shard2.jsonl"
  },
  "bindings": {
   "c34_ads": {
@@ -1735,6 +1741,226 @@
   "k18_rh_hi": {
    "doc": "research/lit_3a_ml.md",
    "contains": "extends the isotherms at 15, 25, 45 and 65 C to 80 to 90 % RH"
+  },
+  "tg_1": {
+   "doc": "PREREG_P3A.md",
+   "contains": "P: n_henry in {1, 2}, n_coop in {2, 4, 6}, N_adam in {2000, 4000} (12)."
+  },
+  "tg_2": {
+   "doc": "PREREG_P3A.md",
+   "contains": "P: n_henry in {1, 2}, n_coop in {2, 4, 6}, N_adam in {2000, 4000} (12)."
+  },
+  "tg_4": {
+   "doc": "PREREG_P3A.md",
+   "contains": "P: n_henry in {1, 2}, n_coop in {2, 4, 6}, N_adam in {2000, 4000} (12)."
+  },
+  "tg_6": {
+   "doc": "PREREG_P3A.md",
+   "contains": "P: n_henry in {1, 2}, n_coop in {2, 4, 6}, N_adam in {2000, 4000} (12)."
+  },
+  "tg_a1": {
+   "doc": "PREREG_P3A.md",
+   "contains": "P: n_henry in {1, 2}, n_coop in {2, 4, 6}, N_adam in {2000, 4000} (12)."
+  },
+  "tg_a2": {
+   "doc": "PREREG_P3A.md",
+   "contains": "P: n_henry in {1, 2}, n_coop in {2, 4, 6}, N_adam in {2000, 4000} (12)."
+  },
+  "tg_3": {
+   "doc": "PREREG_P3A.md",
+   "contains": "A-hard: n_terms in {3, 4, 6}, N_adam (6)."
+  },
+  "tg_8": {
+   "doc": "PREREG_P3A.md",
+   "contains": "F-hard: hidden in {8, 16}, n_henry, n_coop, N_adam (24)."
+  },
+  "tg_16": {
+   "doc": "PREREG_P3A.md",
+   "contains": "F-hard: hidden in {8, 16}, n_henry, n_coop, N_adam (24)."
+  },
+  "tg_32": {
+   "doc": "PREREG_P3A.md",
+   "contains": "F-none and F-rel: hidden in {16, 32, 64}, depth in {2, 3}, N_adam, l2 in {0, 1e-5, 1e-4} (36)."
+  },
+  "tg_64": {
+   "doc": "PREREG_P3A.md",
+   "contains": "F-none and F-rel: hidden in {16, 32, 64}, depth in {2, 3}, N_adam, l2 in {0, 1e-5, 1e-4} (36)."
+  },
+  "tg_l0": {
+   "doc": "PREREG_P3A.md",
+   "contains": "F-none and F-rel: hidden in {16, 32, 64}, depth in {2, 3}, N_adam, l2 in {0, 1e-5, 1e-4} (36)."
+  },
+  "tg_l1": {
+   "doc": "PREREG_P3A.md",
+   "contains": "F-none and F-rel: hidden in {16, 32, 64}, depth in {2, 3}, N_adam, l2 in {0, 1e-5, 1e-4} (36)."
+  },
+  "tg_l2": {
+   "doc": "PREREG_P3A.md",
+   "contains": "F-none and F-rel: hidden in {16, 32, 64}, depth in {2, 3}, N_adam, l2 in {0, 1e-5, 1e-4} (36)."
+  },
+  "tg_lam2": {
+   "doc": "PREREG_P3A.md",
+   "contains": "tune only lambda in {1e-4, 1e-3, 0.01, 0.1, 1, 10, 100}"
+  },
+  "tg_ns": {
+   "doc": "PREREG_P3A.md",
+   "contains": "tuning fits use 3 seeds (0 to 2)"
+  },
+  "n_lam": {
+   "expr": "len(DBC['V-pen']['all'])",
+   "fmt": "d"
+  },
+  "lam_span": {
+   "expr": "max(DBC['V-pen']['all'].values()) - min(DBC['V-pen']['all'].values())",
+   "fmt": "f2"
+  },
+  "n_supercool": {
+   "expr": "len([k for k in DS if DS[k]['set'] == 'confirmatory' and min(DS[k]['temperatures_K']) - 15 < 273.16])",
+   "fmt": "word"
+  },
+  "supercool_lo": {
+   "expr": "min(min(DS[k]['temperatures_K']) for k in DS if DS[k]['set'] == 'confirmatory' and min(DS[k]['temperatures_K']) - 15 < 273.16)",
+   "fmt": "f0"
+  },
+  "supercool_hi": {
+   "expr": "max(min(DS[k]['temperatures_K']) for k in DS if DS[k]['set'] == 'confirmatory' and min(DS[k]['temperatures_K']) - 15 < 273.16)",
+   "fmt": "f0"
+  },
+  "t_triple": {
+   "doc": "src/p3a/water.py",
+   "contains": "for 273.16 K <= T <= T_C."
+  },
+  "grid_ns": {
+   "doc": "src/p3a/study.py",
+   "contains": "def dense_grid(m: Material, n_s=400, dT=2.5):"
+  },
+  "grid_pmin": {
+   "doc": "src/p3a/study.py",
+   "contains": "Grid G (PREREG 6.2): s from ln(1 Pa) to ln(0.95 p_sat(T));"
+  },
+  "grid_dT": {
+   "doc": "PREREG_P3A.md",
+   "contains": "T_min - 20 K to T_max + 20 K in 2.5 K steps."
+  },
+  "h2s_agree": {
+   "expr": "sum(1 for k in VD['H2'] if VD['H2'][k]['class'] == VD['H2_secondary_state_matched'][k]['class'])",
+   "fmt": "d"
+  },
+  "aq_lo": {
+   "expr": "min(v['A_spread_kJmol'] for v in AQ['per_material'].values() if v['decision'] == 'include')",
+   "fmt": "f3"
+  },
+  "aq_hi": {
+   "expr": "max(v['A_spread_kJmol'] for v in AQ['per_material'].values() if v['decision'] == 'include')",
+   "fmt": "f2"
+  },
+  "aq_med_inc": {
+   "expr": "AQ['median_included']",
+   "fmt": "f3"
+  },
+  "aq_err_lo": {
+   "expr": "min(v['A_error_from_digitisation_kJmol'] for v in AQ['per_material'].values() if v['decision'] == 'include')",
+   "fmt": "f3"
+  },
+  "aq_err_hi": {
+   "expr": "max(v['A_error_from_digitisation_kJmol'] for v in AQ['per_material'].values() if v['decision'] == 'include')",
+   "fmt": "f3"
+  },
+  "aq_med_exc": {
+   "expr": "AQ['median_excluded']",
+   "fmt": "f3"
+  },
+  "aq_n_exc": {
+   "expr": "AQ['n_excluded']",
+   "fmt": "d"
+  },
+  "sub3_h1b": {
+   "expr": "10 ** VD['H1']['H1b']['descriptive']['subgroup_3plus_training_T']['HL_d']",
+   "fmt": "f2"
+  },
+  "sub3_h1c": {
+   "expr": "10 ** VD['H1']['H1c']['descriptive']['subgroup_3plus_training_T']['HL_d']",
+   "fmt": "f2"
+  },
+  "sub3_h1d": {
+   "expr": "10 ** VD['H1']['H1d']['descriptive']['subgroup_3plus_training_T']['HL_d']",
+   "fmt": "f2"
+  },
+  "sub3_h1e": {
+   "expr": "10 ** VD['H1']['H1e']['descriptive']['subgroup_3plus_training_T']['HL_d']",
+   "fmt": "f2"
+  },
+  "x9_vp_col": {
+   "expr": "len([r for r in DSP0+DSP1+DSP2 if r['cell'] == 'V-pen' and r['class'] == 'colloc'])",
+   "fmt": "d"
+  },
+  "x9_vn_col": {
+   "expr": "len([r for r in DSP0+DSP1+DSP2 if r['cell'] == 'V-none' and r['class'] == 'colloc'])",
+   "fmt": "d"
+  },
+  "x9_vp_strip": {
+   "expr": "len([r for r in DSP0+DSP1+DSP2 if r['cell'] in ('V-pen', 'V-none') and r['class'] == 'strip_only'])",
+   "fmt": "word"
+  },
+  "x9_fp_strip": {
+   "expr": "len([r for r in DSP0+DSP1+DSP2 if r['cell'] == 'F-pen' and r['class'] == 'strip_only'])",
+   "fmt": "word"
+  },
+  "x9_ap_strip": {
+   "expr": "len([r for r in DSP0+DSP1+DSP2 if r['cell'] == 'A-pen' and r['class'] == 'strip_only'])",
+   "fmt": "word"
+  },
+  "x9_fn_strip": {
+   "expr": "len([r for r in DSP0+DSP1+DSP2 if r['cell'] == 'F-none' and r['class'] == 'strip_only'])",
+   "fmt": "word"
+  },
+  "x9_n": {
+   "expr": "len(DSP0+DSP1+DSP2)",
+   "fmt": "d"
+  },
+  "x9_p_hi_n": {
+   "expr": "len([r for r in DSP0+DSP1+DSP2 if r['cell'] == 'P' and r['heat_high'] > 0])",
+   "fmt": "word"
+  },
+  "x9_p_hi_sat": {
+   "expr": "len([r for r in DSP0+DSP1+DSP2 if r['cell'] == 'P' and r['heat_high'] > 0 and r['min_qrel_high'] >= 0.5])",
+   "fmt": "word"
+  },
+  "x9_p_hi_satq": {
+   "expr": "min(r['min_qrel_high'] for r in DSP0+DSP1+DSP2 if r['cell'] == 'P' and r['heat_high'] > 0 and r['min_qrel_high'] >= 0.5)",
+   "fmt": "f2"
+  },
+  "x9_p_hi_low_n": {
+   "expr": "len([r for r in DSP0+DSP1+DSP2 if r['cell'] == 'P' and r['heat_high'] > 0 and r['min_qrel_high'] < 0.5])",
+   "fmt": "word"
+  },
+  "x9_p_hi_low_a": {
+   "expr": "min(r['min_qrel_high'] for r in DSP0+DSP1+DSP2 if r['cell'] == 'P' and r['heat_high'] > 0 and r['min_qrel_high'] < 0.5)",
+   "fmt": "f3"
+  },
+  "x9_p_hi_low_b": {
+   "expr": "max(r['min_qrel_high'] for r in DSP0+DSP1+DSP2 if r['cell'] == 'P' and r['heat_high'] > 0 and r['min_qrel_high'] < 0.5)",
+   "fmt": "f3"
+  },
+  "x10_tc_n": {
+   "expr": "TH['summary']['TC']['n_out_of_range']",
+   "fmt": "d"
+  },
+  "x10_tc_in": {
+   "expr": "TH['summary']['TC']['n_out_of_range_in_domain']",
+   "fmt": "d"
+  },
+  "x10_tc_qrel": {
+   "expr": "TH['summary']['TC']['min_qrel_out']",
+   "fmt": "f2"
+  },
+  "x10_tc_frac": {
+   "expr": "100 * TH['summary']['TC']['max_frac_out']",
+   "fmt": "f0"
+  },
+  "x10_ks_hs": {
+   "expr": "TH['summary']['KS']['n_out_of_range'] + TH['summary']['HS']['n_out_of_range']",
+   "fmt": "word"
   }
  }
 }
