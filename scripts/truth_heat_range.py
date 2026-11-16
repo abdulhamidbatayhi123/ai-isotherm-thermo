@@ -3,9 +3,9 @@ after the verdicts, in answer to the referee-panel review; correction ledger X-1
 
 PREREG 6.2 notes that the strict count of heats outside 0..150 kJ/mol "can be non-zero for P (near
 saturation dq/ds becomes small)". For a term whose capacity falls with temperature, Qst = Q + R T^2 chi q /
-(dq/ds) grows without bound as the isotherm saturates. This script fits the five synthetic truths of the
-H2 benchmark (scripts/run_synthetic_h2.py, frozen shapes and thermodynamic parameters) to each confirmatory
-material, exactly as the H2 run does, and counts on grid G (and in the H3 domain) the points where the
+(dq/ds) grows without bound as the isotherm saturates. This script fits the three synthetic truths of the
+H2 benchmark that are of van't Hoff type (KS, HS, TC; scripts/run_synthetic_h2.py, frozen shapes and
+parameters) to each confirmatory material, exactly as the H2 run does, and counts on grid G (and in the H3 domain) the points where the
 truth's exact heat (automatic differentiation of the closed form) is undefined, negative or above
 150 kJ/mol, with the smallest loading q / q_ref at which an out-of-range point occurs.
 No model is fitted; it runs in about a minute.
@@ -24,7 +24,12 @@ sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "scripts"))
 from p3a import study, thermo, water  # noqa: E402
 from run_dev import load_materials  # noqa: E402
-from run_synthetic_h2 import FAMILIES, fit_truth, make_truth  # noqa: E402
+from run_synthetic_h2 import fit_truth, make_truth  # noqa: E402
+
+# The van't Hoff-type truths (heat set by Q and, for TC, the capacity loss). DA and FG are left out: the DA
+# closed form saturates exactly (dq/ds = 0 underflows far from the step) and the FG truth is defined only
+# for w < 4 R T, which the grid's temperatures below T_min break.
+FAMILIES = ("KS", "HS", "TC")
 
 
 def main():

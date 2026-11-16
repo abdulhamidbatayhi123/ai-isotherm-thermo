@@ -12,7 +12,9 @@ refitted with the frozen code and configuration; the refit must reproduce the re
 H3 flag. Each in-domain grid isotherm (fixed T of grid G) is then labelled "colloc" if T lies within 15 K
 of the training temperatures and "strip" otherwise, and a violating fit is classified by whether any
 "colloc" isotherm violates (drop above 0.02 q_ref, or a point below -0.02 q_ref, the H3 rule) or only
-"strip" isotherms do.
+"strip" isotherms do. For the review's second point (heats above 150 kJ/mol near saturation) every fit also
+records, over grid G, the number of points with an undefined, negative or above-150 kJ/mol heat and the
+smallest loading q / q_ref at which a negative and an above-150 point occur (compare X-10).
 
     python scripts/domain_split.py [--shard k/K]   -> results/domain_split[.shard<k>].jsonl
 """
@@ -46,10 +48,20 @@ def records():
     return out
 
 
+def heat_loc(q, q_s, q_T, Tn, q_ref):
+    with np.errstate(divide="ignore", invalid="ignore"):
+        qst = -thermo.R * Tn**2 * q_T / q_s / 1e3
+    undef = ~(np.isfinite(qst) & (q_s > 0))
+    neg, high = ~undef & (qst < 0), ~undef & (qst > 150)
+    lo = (lambda mask: float(np.min(q[mask]) / q_ref) if mask.any() else None)
+    return {"heat_undef": int(undef.sum()), "heat_neg": int(neg.sum()), "heat_high": int(high.sum()),
+            "min_qrel_neg": lo(neg), "min_qrel_high": lo(high)}
+
+
 def split(model, m, train_T, tol=study.VIOL_TOL):
     s, T = study.dense_grid(m)
-    with torch.no_grad():
-        q = model(s, T).numpy()
+    q, q_s, q_T = thermo._derivatives(model, s, T)
+    q, q_s, q_T = q.numpy(), q_s.detach().numpy(), q_T.detach().numpy()
     Tn, sn = T.numpy(), s.numpy()
     thr = tol * m.q_ref
     T_lo, T_hi = m.temps.min() - 15.0, m.temps.max() + 15.0
@@ -68,7 +80,7 @@ def split(model, m, train_T, tol=study.VIOL_TOL):
         zone = "colloc" if (c_lo - 1e-9 <= Tv <= c_hi + 1e-9) else "strip"
         if bad:
             viol[zone].append(float(Tv))
-    return {"colloc_range_K": [c_lo, c_hi], "h3_range_K": [float(T_lo), float(T_hi)],
+    return {**heat_loc(q, q_s, q_T, Tn, m.q_ref), "colloc_range_K": [c_lo, c_hi], "h3_range_K": [float(T_lo), float(T_hi)],
             "viol_T_colloc": viol["colloc"], "viol_T_strip": viol["strip"],
             "violates": bool(viol["colloc"] or viol["strip"]),
             "class": ("colloc" if viol["colloc"] else ("strip_only" if viol["strip"] else "none"))}
