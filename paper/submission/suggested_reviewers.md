@@ -3,7 +3,7 @@
 Manuscript: "Hard Constraints or Penalties? Temperature Extrapolation of MOF and COF Water Isotherms" (A. Batayhi).
 Checked on 2026-11-11. Names, positions and affiliations come from the profile pages linked below, all opened that day. Papers were checked on the Crossref API (`api.crossref.org/works/<DOI>`, no mailto) for title, journal, year and authors. E-mail addresses are left out on purpose; the author adds them.
 
-Conflict check, done for every candidate: OpenAlex lists the author as A5141219960 (18 works). His only co-authors are U. Karagüzel, H. Cankurt, M. Arıcı, M. Özgölet, O. Sağdıç and A. Yılmaz, all based in Türkiye. A Crossref author search for "Batayhi" found the same works. None of the people below appear on them, so for each: no shared papers found. None are at Yildiz Technical University, and none are Omar Yaghi or a current member of his group.
+Conflict check, done for every candidate: OpenAlex lists the author as A5141219960 (18 works). His only co-authors are U. Karagüzel, H. Cankurt, M. Arıcı, M. Özgölet, O. Sağdıç and A. Yılmaz, all based in Türkiye. A Crossref author search for "Batayhi" found the same works. None of the people below appear on them, so for each: no shared papers found. None are at Yildiz Technical University, and none are Omar Yaghi or a current member of his group. Rechecked on 2026-11-23 for the co-author H. Cankurt: his OpenAlex author records (searched by name, 79 distinct co-author names) include none of the six candidates (the only Kim among them is Jong-Deog Kim, not Jihan Kim).
 
 ## Suggested reviewers
 

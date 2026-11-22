@@ -154,3 +154,7 @@ pre-registration did not specify, written after the confirmatory verdicts were k
   letter, sheet and checklist disclose that the full text is public in the repository and its Zenodo archive. A fresh
   check of these changes (workflow wf_97b39da6-57c; 13 of 19 points confirmed) tightened wording that said more than
   X-9 and X-10 show. No confirmatory result changes.
+- 2026-11-22 (v1.1.7): byline. Hasan Cankurt (Yildiz Technical University, Food Engineering), who supervised the
+  work and read and approved the manuscript, is added as second and corresponding author (CRediT: supervision);
+  Author Contributions paragraph added; the AI-use statement says the first author designed the study and made every
+  decision. The cover letter, checklist and sheet follow. No text of the results changes.

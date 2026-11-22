@@ -14,10 +14,12 @@ JCIM editorial (J. Chem. Inf. Model. 2015, 55, 719; doi:10.1021/acs.jcim.5b00180
 
 **Manuscript type:** Article
 
-**Corresponding Author Name:** Abdulhamid Batayhi (Department of Mechatronics Engineering, Faculty of Mechanical
-Engineering, Yildiz Technical University, 34220 Istanbul, Türkiye)
+**Corresponding Author Name:** Hasan Cankurt (Department of Food Engineering, Faculty of Chemical and Metallurgical
+Engineering, Yildiz Technical University, 34220 Istanbul, Türkiye). Authors: Abdulhamid Batayhi (first author;
+Department of Mechatronics Engineering, Faculty of Mechanical Engineering, Yildiz Technical University) and Hasan
+Cankurt.
 
-**Corresponding Author Email:** abdulhamid.batayhi@std.yildiz.edu.tr
+**Corresponding Author Email:** hasan.cankurt@yildiz.edu.tr
 
 **Reason for submission to the Journal of Chemical Information and Modeling (explain importance to field and major
 findings):**
@@ -53,7 +55,7 @@ in the submission system (optional).
 ## Data Requirements
 
 The Supporting Information is a single PDF (figures, tables and notes). The property data are in machine-readable
-form in the archived repository (doi:10.5281/zenodo.24276291): the open isotherm point lists are a CSV file
+form in the archived repository (doi:10.5281/zenodo.24448979): the open isotherm point lists are a CSV file
 (data/open/isotherms_open.csv), scripts regenerate the lists that cannot be redistributed, and all results are JSON
 files.
 
@@ -62,7 +64,7 @@ files.
 ☒ **Yes.** It describes how all data and software can be obtained:
 
 - *Data.* Code, run records, results, the frozen pre-registration and its SHA-256 manifest are public at
-  github.com/abdulhamidbatayhi123/ai-isotherm-thermo and archived at doi:10.5281/zenodo.24276291 (version 1.1.6).
+  github.com/abdulhamidbatayhi123/ai-isotherm-thermo and archived at doi:10.5281/zenodo.24448979 (version 1.1.7).
   The isotherm point lists of the 6 confirmatory and 1 development materials whose sources are CC BY 4.0 are in the
   archive (data/open, with attribution). For 6 further confirmatory and 3 development materials, the archived scripts
   extract the points from freely available sources (NIST/ARPA-E adsorption database records, a CC BY-NC-ND source-data
@@ -92,7 +94,7 @@ titles.
 
 ☒ The "previous submissions" custom question will be answered accurately (no previous submission).
 
-☒ All authors (one) are included in Step 2 with at least as much information as on the manuscript.
+☒ All authors (two) are included in Step 2 with at least as much information as on the manuscript.
 
 ☐ SMILES: not applicable. The work models measured water adsorption isotherms of framework materials (MOFs and COFs);
 no small-molecule compounds are presented.
@@ -103,7 +105,7 @@ No preprint server, patent or dissertation has been used for this manuscript; it
 under consideration elsewhere. Its full text is part of the public code and data repository
 (github.com/abdulhamidbatayhi123/ai-isotherm-thermo) and of its Zenodo archive, as stated in the cover letter.
 
-The author declares no competing financial interest; the work received no specific funding. The use of a generative
+The authors declare no competing financial interest; the work received no specific funding. The use of a generative
 AI assistant as a tool is disclosed in the Acknowledgment and the Methods.
 
-Abdulhamid Batayhi, 16 November 2026
+Hasan Cankurt (corresponding author), on behalf of both authors, 22 November 2026

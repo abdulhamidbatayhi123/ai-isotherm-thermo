@@ -3,14 +3,14 @@ those against the results files); the X-7/X-8 numbers are in results/vpen_weight
 and results/isostere_baseline.json. Editor-in-Chief and address as given in the live JCIM author guidelines
 (researcher-resources.acs.org, read 2026-11-11). Re-check the numbers against the final build before submitting. -->
 
-16 November 2026
+22 November 2026
 
 Prof. Kenneth M. Merz, Jr.\
 Editor-in-Chief, Journal of Chemical Information and Modeling
 
 Dear Prof. Merz,
 
-I submit the Article "Hard Constraints or Penalties? Temperature Extrapolation of MOF and COF Water Isotherms" for consideration in the Journal of Chemical Information and Modeling.
+On behalf of both authors, I submit the Article "Hard Constraints or Penalties? Temperature Extrapolation of MOF and COF Water Isotherms" for consideration in the Journal of Chemical Information and Modeling.
 
 Machine-learning models of chemical data are increasingly given physical conditions, either built into the
 architecture or added to the training loss as penalties. Which of the two to use is usually argued, not tested. The
@@ -46,19 +46,18 @@ for learned isotherm models in the Discussion. The work also matches the journal
 frozen pre-registration and its hash manifest, a public ledger of every deviation and every analysis added after the
 verdicts, a separately written second scorer, all run records, and a manuscript build that checks every number in
 the text against its source file are public (github.com/abdulhamidbatayhi123/ai-isotherm-thermo; archived at
-doi:10.5281/zenodo.24276291). Following the journal's 2020 editorial on data sharing, the isotherm point lists
+doi:10.5281/zenodo.24448979). Following the journal's 2020 editorial on data sharing, the isotherm point lists
 from openly licensed sources are public, the repository's scripts extract those of all but one other material from
 freely available sources, and the remaining list, from a subscription article, is available to the editor and
 reviewers in confidence.
 
 The manuscript has not been published and is not under consideration elsewhere. It has not been posted on a preprint
-server, but its full text is part of the public repository above and of its Zenodo archive. I have no competing
-interests. The use of a generative AI assistant as a tool is disclosed in the
+server, but its full text is part of the public repository above and of its Zenodo archive. The authors have no
+competing interests. The use of a generative AI assistant as a tool is disclosed in the
 Acknowledgment and the Methods.
 
 Sincerely,
 
-Abdulhamid Batayhi\
-Department of Mechatronics Engineering, Faculty of Mechanical Engineering\
-Yildiz Technical University, 34220 Istanbul, Türkiye\
-abdulhamid.batayhi@std.yildiz.edu.tr
+Assoc. Prof. Dr. Hasan Cankurt (corresponding author), for the authors Abdulhamid Batayhi and Hasan Cankurt\
+Department of Food Engineering, Faculty of Chemical and Metallurgical Engineering, Yildiz Technical University,
+34220 Istanbul, Türkiye; hasan.cankurt@yildiz.edu.tr
