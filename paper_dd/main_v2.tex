@@ -57,7 +57,7 @@ by the publisher].}
 
 \begin{abstract}
 Physical laws can be built into machine-learning models, holding for every parameter value, or added to the
-training loss as penalties. Which to use remains open, and it matters most when a model must extrapolate. Here we
+training loss as penalties. Which to use remains open, and it matters especially when a model must extrapolate. Here we
 compare the two in a pre-registered benchmark with a fixed equivalence margin and frozen analysis code. Learned and
 classical models of water isotherms of \V{n_conf}{13} metal-organic and covalent organic frameworks predicted the
 isotherm at the highest or lowest measured temperature, \V{step_lo}{5}--\V{step_hi}{25}~K outside the training range.
@@ -70,9 +70,9 @@ excluded. Characteristic-curve models had the lowest median errors (descriptive)
 free, and the constrained model's isosteric heat was negative in \V{h3q_p_neg}{10} of \V{h3_fits}{26} extrapolations
 (post hoc split of a pre-registered count of \V{h3q_p_any}{14} outside \V{qst_lo}{0}--\V{qst_hi}{150}~kJ\,mol$^{-1}$).
 With two training temperatures, restarts of nearly equal training loss differed in held-out error by more than two
-orders of magnitude in the worst case. Built-in constraints thus bought guarantees, not detectable accuracy; the
-results point to the temperature dependence and the number of measured temperatures as what to constrain or measure
-next.
+orders of magnitude in the worst case (post hoc). Built-in constraints thus bought guarantees, not detectable accuracy; the
+results point to the temperature dependence as what to constrain next and, untested here, to more measured
+temperatures.
 \end{abstract}
 \noindent\rule{\linewidth}{\C{0.4}pt}\par
 \linenumbers
@@ -86,7 +86,7 @@ no better than soft ones\cite{marquezneila2017}; in neural emulators of convecti
 built into the architecture enforced conservation laws to within machine precision without degrading
 performance\cite{beucler2021}; and networks trained with the residual of a differential equation as a
 penalty\cite{raissi2019} can face an ill-conditioned optimization and fail to learn the physics they are penalized
-for\cite{krishnapriyan2021}. The choice matters most where a model must extrapolate, because there no data correct it.
+for\cite{krishnapriyan2021}. The choice matters especially where a model must extrapolate.
 Water sorbents give a demanding test. Sorbents built from metal-organic frameworks (MOFs) and covalent organic
 frameworks (COFs) are studied for atmospheric water harvesting\cite{solovyeva2021,nguyen2020} and for adsorption heat
 pumps and chillers\cite{henninger2012,delange2015,lenzen2019}, which run between temperatures: a MOF-801 cooling cycle
@@ -95,7 +95,7 @@ C\cite{solovyeva2018}. Designing such a cycle needs the uptake at temperatures w
 isosteric heat, which enters cycle and bed models\cite{lenzen2019,batayhi2026}; both are usually estimated from
 isotherms measured at only a few temperatures.
 
-Few measured temperatures make both estimates fragile. A practical guide asks for isotherms spaced by \V{c06_dT}{20}~K or less for a
+Both estimates depend on how many temperatures were measured. A practical guide asks for isotherms spaced by \V{c06_dT}{20}~K or less for a
 Clausius--Clapeyron heat and advises against extrapolation beyond the measured range\cite{nuhnen2020}, and in an
 interlaboratory comparison on the same material, methodological choices in the Clausius--Clapeyron approach
 contributed to large discrepancies between laboratories\cite{heinselman2026}. Two classical
@@ -106,12 +106,13 @@ vaporization enthalpy plus $A$\cite{lenzen2019}. Invariance is usually shown by 
 quantitative error, and it is not exact: MOF-303 loses a large part of its capacity between \V{c59_lo}{25} and
 \V{c59_hi}{45}~\textdegree C\cite{hastings2024}. The other route, Langmuir or Sips sites with temperature-dependent parameters fitted to
 isotherms at several temperatures\cite{lenzen2019,siperstein2021}, has its own defects: Sips and Freundlich terms do
-not reduce to Henry's law at zero pressure, their heats diverge at low coverage in their usual forms, and models that all fit the isotherms well disagree on the heat wherever they extrapolate
+not reduce to Henry's law at zero pressure, their heats diverge at low coverage in their usual forms, with temperature-dependent exponents, and models that all fit the isotherms well disagree on the heat wherever they extrapolate
 beyond the measured loadings\cite{siperstein2021}. Classical density functional theory with PC-SAFT,
 from a single isotherm, extrapolated gas isotherms in MOFs in temperature better than Langmuir or T\'{o}th
 models\cite{mayer2024}.
 
-Machine-learned isotherm models add flexibility but little thermodynamics. Temperature is usually a plain input: one
+Machine-learned isotherm models add flexibility but little thermodynamics. In several recent examples temperature is
+a plain input: one
 network predicted methane isotherms of \V{l24_n}{17{,}644} MOFs from \V{l24_lo}{278} to \V{l24_hi}{338}~K and was
 extrapolated to \V{l24_x1}{268} and \V{l24_x2}{358}~K\cite{dong2025}; another predicted methane isotherms at other
 temperatures from one at \V{l_kim20_T}{298}~K\cite{kim2020}; water adsorption properties and isotherms have also been
@@ -154,8 +155,9 @@ enthalpy of vaporization, at far higher thermodynamic consistency; an augmented 
 constraint's consistency over a fixed penalty weight\cite{pavsek2026}. In predicting hydrogen crossover in water
 electrolysers, a network built on Henry's, Fick's and Faraday's laws extrapolated in pressure better than a
 network with soft physics constraints\cite{kim2026apen}. Without constraints, symbolic regression fits stepped water
-isotherms measured at one or more temperatures\cite{haghpanah2023}; with zero uptake at zero pressure, a finite Henry
-slope and monotonicity imposed as hard constraints it stalled, and it could improve when they were soft, depending on
+isotherms measured at one or more temperatures\cite{haghpanah2023}; in another study, on historical adsorption data sets,
+with zero uptake at zero pressure, a finite Henry slope and monotonicity imposed as hard constraints symbolic
+regression stalled, and it could improve when they were soft, depending on
 the data set\cite{fox2024}. For a neural
 interatomic potential, an exact atomization-energy constraint built into the architecture improved some tasks and
 worsened none\cite{zhang2025jcim}. The shape constraint
@@ -196,7 +198,7 @@ the confirmatory materials; the weight a rule chose on the development materials
 \item A pre-registered, inconclusive accuracy comparison of the hard constraints with the penalty (error ratio
 \V{h1b_R}{1.10}, \V{h1b_lo}{0.93} to \V{h1b_hi}{1.65}): no cost was detected, but a cost larger than the margin could
 not be excluded.
-\item Descriptive and exploratory evidence that the temperature dependence is the next thing to constrain: P's heat,
+\item Descriptive and exploratory evidence that points to the temperature dependence as the next thing to constrain: P's heat,
 whose sign is not constrained, was negative in \V{h3q_p_neg}{10} of \V{h3_fits}{26} extrapolations, positive heats
 removed its worst failure (post hoc), and the characteristic curves had the lowest median errors (descriptive).
 \end{enumerate}
@@ -325,9 +327,10 @@ since P's zero is guaranteed by construction; the informative quantity is V-pen'
 of the free network (F-pen \V{h3_fpen}{13} against \V{h3_fnone}{26} for F-none) but did not reduce them for the
 characteristic curve (A-pen \V{h3_apen}{16} against \V{h3_anone}{15} for A-none) or the van't Hoff function, and the
 relative-pressure network F-rel violated in \V{h3_frel}{22}. With no tolerance and over the whole grid, V-pen had
-\V{h3_vpen_strict}{11} violating fits (Table~S3). Exact refits of the reported seeds (post hoc, \V{x9_n}{156} refits) showed that the violations are not an artefact of
-the penalties acting only within \V{col_dt}{15}~K of the training temperatures: every violating fit of V-pen
-(\V{x9_vp_col}{9}) and V-none (\V{x9_vn_col}{8}) violated inside the penalized range (Note~S\snote{6}).
+\V{h3_vpen_strict}{11} violating fits (Table~S3). The penalties acted only within \V{col_dt}{15}~K of the training temperatures, a deviation from the pre-registration
+(Methods). Exact refits of the reported seeds (post hoc, \V{x9_n}{156} refits) located the violations: every violating fit
+of V-pen (\V{x9_vp_col}{9}) and V-none (\V{x9_vn_col}{8}) violated inside the penalized range (Note~S\snote{6});
+whether V-pen fitted with collocation points over the whole H3 domain would violate less was not tested.
 
 Because one weight multiplies both of V-pen's penalties and was chosen for accuracy, its violations might only mean
 that the monotonicity penalty was too weak. Two exploratory refits, specified after the verdicts, tested this
@@ -353,10 +356,11 @@ heats, \V{h3q_p_negin}{9} of them inside the domain, and \V{h3q_p_high}{6} above
 \V{qst_hi}{150}~kJ\,mol$^{-1}$ near saturation is not by itself a defect of the model: for a term whose capacity falls
 with temperature the Clausius--Clapeyron heat contains $RT^{2}\alpha_k q_k/(\partial q/\partial s)$, with
 $q_k = c_k\sigma(g_k(s-\theta_k))$ the uptake of that term (Methods), which grows without bound as the isotherm
-flattens, as the pre-registration anticipated; the exact heat of a synthetic truth with capacity loss does the same
+flattens, as the pre-registration anticipated (in four of P's six such fits the heats left the range only near
+saturation; Note~S\snote{6}); the exact heat of a synthetic truth with capacity loss does the same
 (\V{x10_tc_n}{8} of the \V{n_conf}{13} materials, at loadings of at least \V{x10_tc_qrel}{0.73}~$\qref$; post hoc,
-Note~S\snote{6}). Models with a free temperature structure fared no better: F-hard, which shares P's shape constraints,
-had \V{h3q_fhard_any}{23} fits with heats out of range, and V-pen and V-none \V{h3q_vp_any}{12} and \V{h3q_vn_any}{15},
+Note~S\snote{6}). Other models fared no better: F-hard, which shares P's shape constraints, had \V{h3q_fhard_any}{23} fits with
+heats out of range, and V-pen and V-none, whose heats are as free in sign as P's, \V{h3q_vp_any}{12} and \V{h3q_vn_any}{15},
 with undefined heats besides where their isotherms decreased; C1 had \V{h3q_c1_any}{2} and A-hard none, because its heat
 is the vaporization enthalpy plus a positive adsorption potential (Tables~\ref{tab:cells} and S3). In P's worst fit
 (COF-SO\ID{\textsubscript{3}}H, E-high; Fig.~\ref{fig:examples}b), the reported seed has a term with a negative heat
@@ -398,11 +402,11 @@ Against F-none, P's heat error was smaller in every family, with ratios $R = \V{
 \V{h2_fn_max}{0.056} (failed tasks ranked worst). Against A-hard it was smaller in the four families outside the
 characteristic-curve family ($R = \V{h2_ah_min}{0.023}$ to \V{h2_ah_max}{0.41}); on the Dubinin--Astakhov truth,
 which lies inside A-hard's family and whose heat is exactly $L(T) + A$ (Methods), A-hard was far better
-($R = \V{h2_da_ah_r}{114}$). Against the penalty model the differences were small (verdict words follow
+($R = \V{h2_da_ah_r}{114}$). Against the penalty model the results were mixed (verdict words follow
 Table~\ref{tab:verdicts}): P was better on the strong-site family ($R = \V{h2_hs_vp}{0.66}$, \V{h2_hs_vp_lo}{0.53} to
 \V{h2_hs_vp_hi}{0.84}), differed from it, with the size of the difference uncertain, on the two-site family with a heat
 capacity ($R = \V{h2_ks_vp}{0.83}$, \V{h2_ks_vp_lo}{0.74} to \V{h2_ks_vp_hi}{0.98}), and was equivalent to it on the
-Dubinin--Astakhov family ($R = \V{h2_da_vp}{0.98}$, \V{h2_da_vp_lo}{0.77} to \V{h2_da_vp_hi}{1.21}); on the
+Dubinin--Astakhov family ($R = \V{h2_da_vp}{0.98}$, \V{ci_main}{95}\% interval \V{h2_da_vp_lo}{0.77} to \V{h2_da_vp_hi}{1.21}; equivalence is judged on the \V{ci_aux}{90}\% interval); on the
 Fowler--Guggenheim and capacity-loss families the comparison was inconclusive, and V-pen's heat failed on
 \W{h2_vp_fg_fail}{three} materials of the Fowler--Guggenheim family.
 
@@ -416,7 +420,7 @@ loading, P over the comparator (log scale; below one, P is closer to the exact h
 worst); ``failed: $n$'', the number of materials with at least one failed task; shading and dotted lines,
 \V{sesoi_lo}{0.8} to \V{sesoi_hi}{1.25}. KS, two sites with a heat capacity; DA, Dubinin--Astakhov; FG,
 Fowler--Guggenheim; HS, strong hydrophilic sites; TC, capacity falling with temperature (Note~S\snote{2}). Families
-inside or next to a model's class favour that model by design: KS, HS and TC lie inside or next to P's class, DA inside
+inside or next to a model's class may favour that model: KS, HS and TC lie inside or next to P's class, DA inside
 A-hard's, FG inside neither. Verdict words are Holm-adjusted over the \W{n_h2_word}{fifteen} tests. \textbf{a}, against
 V-pen; \textbf{b}, against A-hard; \textbf{c}, against F-none.}
 \label{fig:heat}
@@ -424,8 +428,7 @@ V-pen; \textbf{b}, against A-hard; \textbf{c}, against F-none.}
 
 \subsection{Descriptive and exploratory analyses}
 
-Everything in this section is descriptive or was specified after the verdicts; the first sentence of each part says
-which.
+Everything in this section is descriptive or was specified after the verdicts, as labelled in each part.
 
 \subsubsection*{Absolute errors}
 
@@ -453,7 +456,8 @@ the isostere extrapolation (X-8).\par}
 \end{table}
 
 Predicting a middle temperature was easier (P's median error in I-mid \V{medI_p}{4.6}\%); in that task P was
-equivalent within the \V{sesoi_pct}{25}\% margin to V-pen and to C1 (descriptive; Note~S\snote{6}).
+equivalent within the \V{sesoi_pct}{25}\% margin to V-pen and to C1 (descriptive; unadjusted, code written after the
+verdicts; Note~S\snote{6}).
 
 \subsubsection*{Constraints at equal structure}
 
@@ -474,7 +478,7 @@ has a term with a negative heat ($Q_k = \V{so3h_q}{-129}$~kJ\,mol$^{-1}$) and a 
 training range (Fig.~\ref{fig:examples}b). Across P's \V{h3_fits}{26} extrapolation fits the rule selected the seed
 with the best held-out error \V{seed_p_best}{6} times and the worst \V{seed_p_worst}{9} times, no better than chance;
 for P, with two training temperatures, the training loss did not identify the temperature dependence, an instance of
-underspecification, in which fits of equal quality on the training data differ where they are used\cite{damour2022}.
+underspecification, in which predictors that perform equally well in the training domain behave differently outside it\cite{damour2022}.
 
 \subsubsection*{Exploratory checks of the primary comparison}
 
@@ -494,7 +498,7 @@ equivalent in \W{sv_h1b_eq}{two}, and the non-inferiority bound fell below \V{se
 
 \subsubsection*{Calorimetric heat and step position}
 
-For MOF-801, the only material our search found with multi-temperature water isotherms and a calorimetric water heat
+For MOF-801, the only material in our data sets with multi-temperature water isotherms and a calorimetric water heat
 (an integral \V{mof_dsc}{53.3}~kJ\,mol$^{-1}$ at \V{mof_T}{30}~\textdegree C\cite{kim2016}), the five models of the
 pre-registered descriptive check gave \V{mof_lo}{48.5} to \V{mof_hi}{54.1}~kJ\,mol$^{-1}$ (P, \V{mof_p}{51.0}); one
 integral value from another sample cannot rank the models (Note~S\snote{6}). The relative pressure of the uptake step at
@@ -510,13 +514,13 @@ The hard models never produced a decreasing or negative isotherm, as their const
 half of the test is the penalty model. At the weight chosen for accuracy on the development materials
 ($\lambda = \V{lam_vpen}{0.001}$), V-pen violated in \V{h3_vpen}{9} of \V{h3_fits}{26} fits, no fewer than the same
 function without a penalty (\V{h3_vnone}{8}); as pre-registered, this is a statement about V-pen at that weight. The
-post hoc refits show why a penalty is hard to arrange: a weight $\C{10}^{\V{vw_e3}{6}}$ times heavier removed every
+post hoc refits show what a penalty needed here: a weight $\C{10}^{\V{vw_e3}{6}}$ times heavier removed every
 counted violation without a clear change in the error ratio, but only a weight found on the confirmatory materials did
 so, and the weight chosen on the development materials, where it removed all violations, left \V{vw_sel_in}{4} of
 \V{h3_fits}{26}. A weight that is clean on the tuning materials need not be clean on new ones; in surrogates of MOF
-water-adsorption beds, a physics-residual penalty likewise helped transfer at a small weight and hurt at larger
-ones\cite{batayhi2026}. A penalty also acts only at its collocation points, so even the heaviest weight left
-sub-tolerance decreases. A hard constraint makes the property independent of these choices. Here it raised the training
+water-adsorption beds, a physics-residual penalty improved transfer to unseen materials only at small
+weights\cite{batayhi2026}. A penalty also acts only at its collocation points, and even at the heaviest weight
+decreases below the counting tolerance remained (Table~S9). A hard constraint makes the property independent of these choices. Here it raised the training
 loss by a median factor of \V{trainloss_ratio}{2.3} over the unconstrained function without a clear change in
 extrapolation error, and a cost of up to \V{h1b_cost_pct}{65}\% is not excluded. For a process model that integrates an
 isotherm over a temperature swing, a non-monotone stretch can make an adsorber appear to release water on loading, an
@@ -535,13 +539,13 @@ same sign freedom, but their reported seeds happened to extrapolate well there (
 For water in rigid frameworks, whose adsorption is exothermic, $Q_k > \C{0}$ and $\alpha_k \ge \C{0}$ are natural
 constraints that P lacks; with both, every term's affinity and capacity fall with temperature and the heat is positive by
 construction. A recent sorption model makes the opposite choice, keeping its thermodynamic constraints as penalties and
-bringing the temperature dependence in through input features\cite{nooraiepour2026}; here, the free sign gave the worst
-extrapolation. In an exploratory refit with the two sign constraints added and nothing else changed (P-sign; post hoc,
+bringing the temperature dependence in through input features\cite{nooraiepour2026}. Here, P's worst extrapolation came
+from a term with the wrong sign (post hoc). In an exploratory refit with the two sign constraints added and nothing else changed (P-sign; post hoc,
 Methods), the COF-SO\ID{\textsubscript{3}}H error fell from $E = \V{sulfo_sel_pct}{404}\%$ to \V{ps_so3h_pct}{5.6}\%
 (all five seeds \V{ps_so3h_lo_pct}{5.6}\% to \V{ps_so3h_hi_pct}{17}\%). P-sign was not better everywhere
 (\V{ps_482_pct}{60}\% against \V{p_482_pct}{9.3}\% for P on COF-482-hydrazide in E-high; heats above
 \V{qst_hi}{150}~kJ\,mol$^{-1}$ somewhere on the grid in \V{ps_high}{8} of \V{ps_fits}{26} extrapolations, where on the
-grid not analyzed), and over all materials its error relative to P was \V{ps_vs_p}{0.81} (\V{ps_vs_p_lo}{0.54} to
+grid was not analysed), and over all materials its error relative to P was \V{ps_vs_p}{0.81} (\V{ps_vs_p_lo}{0.54} to
 \V{ps_vs_p_hi}{1.05}; Note~S\snote{6}). Most of its coefficients $\alpha_k$ sat at the bound zero (\V{ps_alpha0}{131} of
 \V{ps_alpha_n}{156}). Designed after the confirmatory results were known, from one failure, P-sign is a hypothesis for a
 future pre-registered test, not a result of this one.
@@ -571,8 +575,8 @@ model, could not be told apart from P ($R = \V{iso_R}{1.10}$, \V{iso_lo}{0.70} t
 its isotherm decreased unless read from its monotone envelope (the running maximum of uptake over pressure). No
 characteristic curve was invariant within the precision of its data (spread of $A(q)$ \V{aq_lo}{0.025} to
 \V{aq_hi}{0.36}~kJ\,mol$^{-1}$ across temperatures; ESI), yet over these short steps the characteristic curves had the
-lowest errors: approximate invariance was enough, and these results give no reason to prefer a van't Hoff mixture over
-this common temperature model for water in MOFs\cite{liu2020}. \W{n_two_train}{Eleven} of the \V{n_conf}{13} materials
+lowest median errors (descriptive), and these results give no reason to prefer a van't Hoff mixture over this common
+temperature model for water in these frameworks\cite{liu2020}. \W{n_two_train}{Eleven} of the \V{n_conf}{13} materials
 offer only two training temperatures in the extrapolation tasks; with two, fits of nearly equal training loss disagreed
 by two orders of magnitude at a third temperature, as P's seeds did on COF-SO\ID{\textsubscript{3}}H. The number of
 temperatures was not varied here, so its effect is an interpretation, not a result. Until it is tested on materials
@@ -616,13 +620,13 @@ data whether each verdict can fail (Note~S\snote{1}).
 
 \begin{enumerate}
 \item \emph{Sample and digitization.} The \V{n_conf}{13} confirmatory materials are all the MOFs and COFs with
-water isotherms at three or more temperatures that passed our inclusion rules, most of them digitized from figures. Repeated isotherm measurements of one MOF are rare even for CO$_2$\cite{park2017}, so
+water isotherms at three or more temperatures that our search found and that passed our inclusion rules, most of them digitized from figures. Repeated isotherm measurements of one MOF are rare even for CO$_2$\cite{park2017}, so
 measurement scatter between laboratories could not be assessed here. The digitization error was measured
 (Note~S\snote{3}); it sets a floor of about \V{e_floor_pct}{0.3}\% of $\qref$ on $E$, well below the smallest observed
 errors (\V{e_min_lo_pct}{0.8}\% or more).
 \item \emph{Exclusions.} Occlusion of markers excluded several data sets; because occlusion happens where isotherms
 coincide in relative pressure, close to where the characteristic curve holds, the exclusion may have removed materials
-favorable to A-hard. The pre-registered check found the excluded materials less, not more, invariant (median spread of
+favorable to A-hard. The pre-registered check did not show the excluded materials to be more invariant (median spread of
 $A(q)$ \V{aq_med_exc}{0.137} against \V{aq_med_inc}{0.083}~kJ\,mol$^{-1}$; ESI), but occlusion hides exactly the
 points where curves coincide, so the check cannot rule the concern out. One data set was missed: a supplementary
 figure of the MOF-801 study\cite{kim2018} extends its isotherms at \V{k18_lo}{15} to \V{k18_hi}{65}~\textdegree C to
@@ -671,8 +675,8 @@ model at its accuracy-tuned weight violated in \V{h3_vpen}{9} of \V{h3_fits}{26}
 \item The accuracy comparison of the hard constraints with the penalty was inconclusive ($R = \V{h1b_R}{1.10}$,
 \V{h1b_lo}{0.93} to \V{h1b_hi}{1.65}): no cost was detected, and a cost larger than the \V{sesoi_pct}{25}\% margin
 was not excluded (pre-registered).
-\item A penalty weight that removed the violations had
-to be found on the confirmatory materials; chosen on the development materials, it left \V{vw_sel_in}{4} of
+\item In post hoc refits, the only penalty weight that removed the violations was found on the confirmatory
+materials; chosen on the development materials, it left \V{vw_sel_in}{4} of
 \V{h3_fits}{26} (post hoc). The hard constraints give the guarantee without that choice.
 \item The characteristic curves had the lowest median errors (descriptive).
 \item The shape constraints left the temperature dependence free in sign: P's heat
@@ -681,10 +685,10 @@ outside \V{qst_lo}{0} to \V{qst_hi}{150}~kJ\,mol$^{-1}$), and positive heats rem
 future pre-registered test.
 \end{enumerate}
 These conclusions rest on \V{n_conf}{13} mostly digitized data sets, short temperature steps from two training
-temperatures for most materials and no calorimetric heat for the confirmatory set; isotherms measured at
+temperatures for most materials and no calorimetric heat found for the confirmatory set; isotherms measured at
 more temperatures would test whether extrapolation improves with them. Beyond water sorbents, the study shows how to test a constraint strategy so that a null result can be
-told apart from an inconclusive one, and it suggests that when a model is fitted to few conditions, a guarantee by
-construction is worth adopting for the guarantee alone.
+told apart from an inconclusive one, and it suggests that where a guarantee is wanted, building it into the model need not cost
+detectable accuracy, although a cost larger than the margin was not excluded here.
 
 \section{Methods}
 
@@ -763,7 +767,7 @@ F-pen are fully connected networks of $(s, \C{1}/T)$; F-hard has P's potential a
 and positions given by a network of $\C{1}/T$. In the V and A columns, the unconstrained and penalized models use
 the function of P or of A-hard without its constraints, with the same initial function and the same tuned structure. Any penalty comparator must relax the function class,
 because a monotonicity penalty is identically zero on the constrained class; the comparison of P with V-pen therefore
-compares two routes to the same admissible set, a constraint built into the class and a relaxed class with a penalty,
+compares two routes to admissible isotherms, a constraint built into the class and a relaxed class with a penalty,
 and cannot separate the penalty from the relaxation (Limitations).
 The penalty models add a monotonicity penalty and, except for the characteristic curve, a scale-free Henry-limit
 penalty, both evaluated on collocation points (unlabeled points of pressure and temperature) within
@@ -811,12 +815,12 @@ loading and temperature, found by inverting the monotone truth, and the root-mea
 kJ\,mol$^{-1}$. A task fails, and is ranked worst, if any compared heat is undefined or not finite, if fewer than
 \V{h2_min_states}{3} states fall in the window, or if the truth cannot reach the model's loading. The
 \W{n_h2_word}{fifteen} comparisons (\W{n_h2_cells_word}{three} models against P in \W{n_truth_word}{five}
-families) are Holm-corrected as one family. For the MOFs in our data set our search
+families) are Holm-corrected as one family. For the MOFs in our data sets (including the seven-point variant) our search
 found one verified calorimetric source, DSC measurements on MOF-801 with an integral heat and, under an assumed internal
 energy of the adsorbed water, heats at \V{k16_T1}{30} and \V{k16_T2}{100}~\textdegree C\cite{kim2016}; for COFs it
 found none. Outside the data set, simultaneous calorimetric
-and uptake measurements of water on MIL-101(Cr) found one of the tested isotherm equations consistent with
-both\cite{khan2025}. The integral heat is used only in a descriptive
+and uptake measurements of water on MIL-101(Cr) were used to test which isotherm equation is consistent
+with both\cite{khan2025}. The integral heat is used only in a descriptive
 check; no claim about the heat of a real material is made.
 
 \subsection{Admissibility}
@@ -871,8 +875,8 @@ Sips). The effect is the Hodges--Lehmann estimate\cite{hodges1963} with exact \V
 intervals from the signed-rank distribution, reported as the error ratio $R = \C{10}^{d}$; these intervals assume that $d_m$ is
 symmetric about its median, so percentile bootstrap intervals are given in Table~S7. A failed fit was ranked worst, never dropped. The words of each verdict follow a table fixed in
 advance (Table~\ref{tab:verdicts}), with a smallest effect of interest of \V{sesoi_pct}{25}\%
-($R = \V{sesoi_lo}{0.8}$ or $\V{sesoi_hi}{1.25}$), fixed in advance, as equivalence testing requires\cite{lakens2017} and method-comparison protocols
-recommend\cite{ash2025}. The one declared primary claim,
+($R = \V{sesoi_lo}{0.8}$ or $\V{sesoi_hi}{1.25}$), fixed in advance, as recommended for equivalence tests\cite{lakens2017} and in line with method-comparison
+protocols\cite{ash2025}. The one declared primary claim,
 that the hard constraints cost no more than \V{sesoi_pct}{25}\% in accuracy against the penalty model, was judged
 by non-inferiority: the upper exact \V{ci_main}{95}\% bound of $R$ below \V{sesoi_hi}{1.25} (one-sided
 \V{ni_alpha}{2.5}\%), with the \V{ci_holm}{98.75}\% bound reported beside it. At \V{n_conf}{13} materials its exact
@@ -927,14 +931,18 @@ the latest, DOI: \ID{10.5281/zenodo.24120764}. All code (Python, MIT
 license) is in the same repository and archive, with the exact versions of the fitting packages in
 requirements-lock.txt, the tuned configuration and parameter count of every model in machine-readable files
 (results/dev\_best\_configs.json, results/model\_configs\_params.json), and a manuscript build
-(paper/tex/build\_ms.py and make\_tables.py) that regenerates every table and checks every number in the text against
-its source file from the archived run records, without refitting; a full confirmatory rerun takes about
+(paper/tex/build\_ms.py and paper/tex/make\_tables.py) that regenerates every table from the archived run
+records and checks every number of the earlier version of this text, which is in the same archive, against its source
+file, without refitting (the sources of this article and the script that checks its numbers against the same files
+will be in the version deposited at acceptance); a full confirmatory rerun takes about
 \V{fit_h}{26.4}~h of recorded fit time (median \V{fit_med_s}{143}~s per run record).
 
 \emph{Representative open dataset.} The isotherm data are third-party data, and their availability follows the
 license of each source (data/open/README.md). The point lists of the \W{open_conf_word}{six} confirmatory materials and
 the \W{open_dev_word}{one} development material whose sources are published under CC BY~\ID{4.0} are in the repository
-and archive (data/open, \V{open_pts}{496} points, copied unchanged from the data set used, with attribution).
+and archive (data/open, \V{open_pts}{496} points, copied unchanged from the data set used, with attribution); every model fit,
+violation count and heat test of this article can be run on them with the archived code. With the scripts described
+below, all but one of the \V{n_conf}{13} confirmatory materials can be reproduced without a subscription.
 
 \emph{Restricted data.} For \W{free_conf_word}{six} further confirmatory and \W{free_dev_word}{three} development
 materials the repository's scripts extract the points from freely available sources: records of the NIST/ARPA-E
@@ -953,10 +961,9 @@ This work received no specific funding.
 Opus~\ID{5} and Claude Opus~\ID{5.5}) and Claude Science (Anthropic; model Claude Opus~\ID{5.5}) as tools (i) to draft and
 language-edit the manuscript, the ESI and the cover letter (all sections); (ii) to write, run and check the code of the
 analysis and the figures, including the second scorer used to cross-check the analysis; (iii) to check bibliographic
-records; and (iv) to review the pre-registration, the code and the manuscript before submission (the analyses added at
-these internal reviews are X-7 to X-10, Note~S\snote{5}). No generative image model was used. The first author designed
-the study, directed all work, made or approved every scientific decision, and reviewed, verified and edited all content
-produced with these tools; the numbers in the text are checked against their source files by the repository's
+records; and (iv) to review the pre-registration, the code and the manuscript before submission (analyses added after the verdicts, including those
+prompted by these internal reviews, are listed in Note~S\snote{5}). No generative image model was used. The first author designed
+the study, made every scientific decision, and reviewed and edited all content produced with these tools; the numbers in the text are checked against their source files by the repository's
 manuscript build. The AI tools are not authors; both authors take full responsibility for the content of the article.
 
 {\raggedright

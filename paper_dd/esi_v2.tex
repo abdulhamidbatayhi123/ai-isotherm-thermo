@@ -1,5 +1,5 @@
 % Paper 3A Electronic Supplementary Information (ESI), Digital Discovery (RSC) draft, converted by tools/make_dd.py
-% from the JCIM v1.1.7 si.tex (sha256 ce15ba37d16bb055b70675e1bcf887f268041bd9b17743cb1b41558a61ea9fa7). Text and numbers as submitted; A4; RSC-style references.
+% from the JCIM v1.1.7 si.tex (sha256 ce15ba37d16bb055b70675e1bcf887f268041bd9b17743cb1b41558a61ea9fa7). Numbers as in v1.1.7; text revised for Digital Discovery (tools/edits_v2_log.txt); A4; RSC-style references.
 \documentclass[11pt]{article}
 \usepackage[a4paper,margin=20mm]{geometry}
 \usepackage[T1]{fontenc}
@@ -86,7 +86,7 @@ the other), up to \V{band_K}{20}~K beyond
 the measured temperatures and to \V{grid_top}{0.95}~$p_{\mathrm{sat}}$; Strict, any decrease of uptake with
 pressure or any negative uptake anywhere on the grid, with no tolerance; All tasks, the in-domain count adding I-mid;
 Class, the pre-registered word (often, some, none; Methods, Admissibility). Isosteric heat (pre-registered strict
-counts): fits with any grid point where the heat is undefined, or outside \V{qst_lo}{0} to \V{qst_hi}{150}~kJ\,mol$^{-1}$, from the
+counts, reported after ledger X-5): fits with any grid point where the heat is undefined, or outside \V{qst_lo}{0} to \V{qst_hi}{150}~kJ\,mol$^{-1}$, from the
 run records; that count split into negative heats and heats above \V{qst_hi}{150}~kJ\,mol$^{-1}$ from exact refits
 of the reported seeds (ledger X-4; computed for the models in the H1 comparisons and V-none, -- otherwise). A fit can
 count in both the $<\C{0}$ and the $>\V{qst_hi}{150}$ column.}
@@ -175,7 +175,7 @@ A-hard better in DA ($R = \V{da_h1c}{1.26}$, \V{da_h1c_lo}{1.07} to \V{da_h1c_hi
 expectations were missed. In FW the comparison of P with the free-temperature network F-hard still read ``P
 better'' ($R = \V{fw_h1a}{0.33}$): with two training temperatures the free network cannot extrapolate, so this
 comparison cannot fail and is reported descriptively. In FLAT the unconstrained network F-none violated the shape
-conditions in at least \V{h3_thr_pct}{20}\% of fits (``often''). In SUB, built for V-pen to win, P was slightly better ($R = \V{sub_h1b}{0.96}$,
+conditions ``often'' (lower Wilson bound of the rate at least \V{h3_thr_pct}{20}\%). In SUB, built for V-pen to win, P was slightly better ($R = \V{sub_h1b}{0.96}$,
 \V{sub_h1b_lo}{0.94} to \V{sub_h1b_hi}{0.99}); the mixture of Langmuir terms in P approximates a sub-linear isotherm
 over the measured range. The failure direction of the accuracy comparison of hard constraints with penalties (penalty better) therefore
 could not be produced synthetically, and it is tested as non-inferiority. The rival claim, that penalties suffice for accuracy,
@@ -373,7 +373,7 @@ at the reported seed was non-zero on its collocation points (not recorded in the
 \section*{Note~S\snote{5}: Analyses added after the verdicts}
 
 The following were specified only after the confirmatory verdicts were known and are listed in the correction ledger
-(the main text labels each as post hoc where it is reported):
+(each is labelled post hoc where it is reported, in the main text or in Note~S\snote{6}):
 \begin{itemize}
 \item X-1: the form of the seed-spread report and two exploratory checks of the primary comparison;
 \item X-2: the code of the declared interpolation comparisons and of the step-position error;
@@ -381,7 +381,7 @@ The following were specified only after the confirmatory verdicts were known and
 \item X-4: refits of the reported seeds to split the heat-range count by sign and domain, record P's fitted heats
 and save the predicted isotherms, the class split of every comparison, a same-source check and the heat comparison
 without imputed failures;
-\item X-5: the reporting of the pre-registered heat-range count;
+\item X-5: the reporting of the pre-registered heat-range count, which an earlier internal draft left out;
 \item X-6: an exploratory variant of P with positive heats and non-negative capacity temperature coefficients, P-sign,
 designed after a failure seen in X-4 and defined in Note~S\snote{4};
 \item X-7: the refit of V-pen with the monotonicity penalty on its own, heavier weight, the heat-range count
@@ -389,8 +389,8 @@ restricted to the H3 domain and the distance of each extrapolation from the near
 added at an internal review;
 \item X-8: the choice of that weight on the development materials by a rule written in the ledger before those
 fits, a classical isostere extrapolation (Note~S\snote{4}), the heat at the held-out temperature inside the window of
-the synthetic heat test, and the summary of every model in the main text's model table, added at a further internal
-review;
+the synthetic heat test, and the summary of every model over the extrapolation fits (Table~\ID{2} of the main text), added at a further
+internal review;
 \item X-9: exact refits of the reported seeds of V-pen, F-pen and A-pen, of V-none and F-none, and of P
 (\V{x9_n}{156} fits), to locate each violation inside or beyond the range where the penalties acted, and the loadings
 at which P's heats left the range, added at a pre-submission review;
@@ -440,9 +440,9 @@ P, the characteristic curve was more accurate on the COFs ($R = \V{cls_h1c_cof}{
 (\V{cls_h1c_mof}{0.69}), and the generic network and C1 were also relatively more accurate on the COFs (Table~S7);
 these subgroup estimates have no intervals, and class is confounded with source paper.
 
-\paragraph{Where the violations lie (post hoc, X-9).} Of the violating fits, \W{x9_vp_strip}{zero} of V-pen's violated
-only beyond the penalized range, and only \W{x9_fp_strip}{one} fit of F-pen, \W{x9_ap_strip}{one} of A-pen and
-\W{x9_fn_strip}{one} of F-none.
+\paragraph{Where the violations lie (post hoc, X-9).} Of the violating fits, \W{x9_vp_strip}{zero} of V-pen's and none of V-none's violated
+only beyond the penalized range; only \W{x9_fp_strip}{one} fit of F-pen, \W{x9_ap_strip}{one} of A-pen and
+\W{x9_fn_strip}{one} of F-none did.
 
 \paragraph{Interpolation and further descriptive comparisons.} In I-mid (descriptive and unadjusted, with code written
 after the verdicts) P and V-pen were equivalent within the \V{sesoi_pct}{25}\% margin ($R = \V{im_h1b_R}{1.02}$,
@@ -453,8 +453,8 @@ after the verdicts) P and V-pen were equivalent within the \V{sesoi_pct}{25}\% m
 variant, P's error was \V{pk_R}{0.74} times that of P-K. The per-material differences showed no clear trend with the
 distance of the held-out temperature from the training temperatures (Spearman correlations \V{rho_lo}{-0.16} to
 \V{rho_hi}{0.26} across the four comparisons, $n = \V{n_conf}{13}$). The median seed range was \V{seed_vh_lo}{0.01} to
-\V{seed_vh_hi}{0.13} decades for the van't Hoff and characteristic-curve models other than P and from
-\V{seed_f_lo}{0.18} decades for the free networks (Table~S4).
+\V{seed_vh_hi}{0.13} decades for the other models with a van't Hoff or characteristic-curve structure fitted to every material
+(P-K, fitted to Mg-SU-102 alone, is in Table~S4) and \V{seed_f_lo}{0.18} to \V{seed_f_hi}{0.67} decades for the free networks (Table~S4).
 
 \paragraph{P-sign against the other models (exploratory, X-6).} P-sign's error relative to V-pen was
 \V{ps_vs_vp}{0.96} (\V{ps_vs_vp_lo}{0.77} to \V{ps_vs_vp_hi}{1.16}), to C1 \V{ps_vs_c1}{0.98} (\V{ps_vs_c1_lo}{0.81} to
