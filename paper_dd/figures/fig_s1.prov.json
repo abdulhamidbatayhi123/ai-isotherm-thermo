@@ -1,0 +1,25 @@
+{
+ "figure": "fig_s1",
+ "size_mm": [
+  171.0,
+  150.0
+ ],
+ "font_pt": [
+  7.0,
+  7.0
+ ],
+ "made": "2026-11-29 15:15:30",
+ "hash": "sha256, text files LF-normalised",
+ "style": "figure_scripts/figstyle.py",
+ "style_sha256": "89704f9b24776265f69cdc80f3ee3d064dec605b5c4942d92cc0c4091fff9283",
+ "script": "figure_scripts/fig_data_overview.py",
+ "script_sha256": "53c0f40c6f9db686f55e4867669c438ea029aa21a03d6bc68282539b603a85fc",
+ "inputs": {
+  "../data/raw/dataset/isotherms.csv": "193ba8543a0787862df500e97a1b41f330c6620d8fbcb5becfe4fab90065f0be",
+  "../data/dataset_summary.json": "32f245523651b68fdef83b640ef89ebcb1decb3dfb6ad9d7771114f19af6c842"
+ },
+ "git_dirty_files": [
+  "paper_dd/figure_scripts/fig_data_overview.py",
+  "paper_dd/figure_scripts/figstyle.py"
+ ]
+}

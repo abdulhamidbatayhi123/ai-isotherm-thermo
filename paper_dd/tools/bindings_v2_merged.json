@@ -1,0 +1,1919 @@
+{
+ "about": "Number bindings of paper/tex/main.tex and si.tex, checked by paper/tex/build_ms.py gate G1. Each key is written in the text as \\V{key}{value} (or \\W{key}{word}). expr: a Python expression over the files below (JSON loaded; .jsonl as a list of objects), formatted by fmt and compared with the written value. doc: a phrase that must occur verbatim in a committed file (the frozen pre-registration, a frozen code constant, a literature journal in research/) and contain the written value (scale converts a percent in the text to a fraction in the phrase; from_phrase derives the value from the phrase's numbers n[0], n[1], ...).",
+ "files": {
+  "DS": "data/dataset_summary.json",
+  "M": "FREEZE_MANIFEST.json",
+  "DE": "logs/digitisation_error.json",
+  "DV": "logs/digitisation_validation.json",
+  "WC": "results/worlds_check.json",
+  "MDE": "results/mde.json",
+  "VD": "results/verdicts.json",
+  "CR0": "results/confirmatory_runs.shard0.jsonl",
+  "CR1": "results/confirmatory_runs.shard1.jsonl",
+  "CR2": "results/confirmatory_runs.shard2.jsonl",
+  "CR3": "results/confirmatory_runs.shard3.jsonl",
+  "DSD": "results/descriptive_seeds.json",
+  "H20": "results/synthetic_h2.shard0.jsonl",
+  "H21": "results/synthetic_h2.shard1.jsonl",
+  "SV_rule5_v1": "results/sensitivity_rule5_v1.json",
+  "SV_rule5_v2": "results/sensitivity_rule5_v2.json",
+  "SV_rule5_none": "results/sensitivity_rule5_none.json",
+  "SV_minpoints7": "results/sensitivity_minpoints7.json",
+  "SV_co2cl2_s8": "results/sensitivity_co2cl2_s8.json",
+  "SV_perturb_s1": "results/sensitivity_perturb_s1.json",
+  "SV_perturb_s2": "results/sensitivity_perturb_s2.json",
+  "VSN": "results/verdicts_sensitivity_rule5_none_combined.json",
+  "MOF": "results/sensitivity_mof801.json",
+  "STS": "results/step_position_summary.json",
+  "MC": "results/model_configs_params.json",
+  "DX": "results/descriptive_extra.json",
+  "DG": "results/diag_summary.json",
+  "PS0": "results/explore_p_signs.shard0.jsonl",
+  "PS1": "results/explore_p_signs.shard1.jsonl",
+  "XS": "results/extrap_steps.json",
+  "RD0": "results/refit_diagnostics.shard0.jsonl",
+  "RD1": "results/refit_diagnostics.shard1.jsonl",
+  "RD2": "results/refit_diagnostics.shard2.jsonl",
+  "VW": "results/vpen_weight_summary.json",
+  "CS": "results/cell_summary.json",
+  "ISO": "results/isostere_baseline.json",
+  "OD": "data/open/summary.json",
+  "DBC": "results/dev_best_configs.json",
+  "AQ": "results/sensitivity_aq_spread.json",
+  "TH": "results/truth_heat_range.json",
+  "DSP0": "results/domain_split.shard0.jsonl",
+  "DSP1": "results/domain_split.shard1.jsonl",
+  "DSP2": "results/domain_split.shard2.jsonl"
+ },
+ "bindings": {
+  "c34_ads": {
+   "doc": "research/lit_3a_classical.md",
+   "contains": "cooling at evaporator 5 C with adsorption at 30 C; regeneration 80-85 C"
+  },
+  "c34_reg_lo": {
+   "doc": "research/lit_3a_classical.md",
+   "contains": "cooling at evaporator 5 C with adsorption at 30 C; regeneration 80-85 C"
+  },
+  "c34_reg_hi": {
+   "doc": "research/lit_3a_classical.md",
+   "contains": "cooling at evaporator 5 C with adsorption at 30 C; regeneration 80-85 C"
+  },
+  "c06_dT": {
+   "doc": "research/lit_3a_classical.md",
+   "contains": "spacing larger than 20 K \"will artificially introduce errors\""
+  },
+  "c59_lo": {
+   "doc": "research/lit_3a_classical.md",
+   "contains": "\"significant decrease in the adsorption capacity from 25 C to 45 C\""
+  },
+  "c59_hi": {
+   "doc": "research/lit_3a_classical.md",
+   "contains": "\"significant decrease in the adsorption capacity from 25 C to 45 C\""
+  },
+  "l24_n": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "17,644 MOFs at 278-338 K (cDFT data); extrapolation to 268 and 358"
+  },
+  "l24_lo": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "17,644 MOFs at 278-338 K (cDFT data); extrapolation to 268 and 358"
+  },
+  "l24_hi": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "17,644 MOFs at 278-338 K (cDFT data); extrapolation to 268 and 358"
+  },
+  "l24_x1": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "17,644 MOFs at 278-338 K (cDFT data); extrapolation to 268 and 358"
+  },
+  "l24_x2": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "17,644 MOFs at 278-338 K (cDFT data); extrapolation to 268 and 358"
+  },
+  "l04_T": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "predict loading at 300 K and the loading-dependent heat Qst(q)"
+  },
+  "l02_sat": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "Reports \"98.6% monotonicity satisfaction\", i.e. 1.4% of held-out cases"
+  },
+  "l02_viol": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "Reports \"98.6% monotonicity satisfaction\", i.e. 1.4% of held-out cases"
+  },
+  "l47_err": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "the hard constraint raised sublimation RMSE and MAE by more than 10 kJ/mol"
+  },
+  "n_conf": {
+   "expr": "len([k for k in DS if DS[k]['set'] == 'confirmatory'])",
+   "fmt": "d"
+  },
+  "n_mof": {
+   "expr": "len([k for k in DS if DS[k]['set'] == 'confirmatory' and DS[k]['class'] == 'MOF'])",
+   "fmt": "d"
+  },
+  "n_cof": {
+   "expr": "len([k for k in DS if DS[k]['set'] == 'confirmatory' and DS[k]['class'] == 'COF'])",
+   "fmt": "d"
+  },
+  "n_dev_word": {
+   "expr": "len([k for k in DS if DS[k]['set'] == 'development'])",
+   "fmt": "Word"
+  },
+  "n_dev_word_l": {
+   "expr": "len([k for k in DS if DS[k]['set'] == 'development'])",
+   "fmt": "word"
+  },
+  "min_T_word": {
+   "expr": "min([len(DS[k]['temperatures_K']) for k in DS if DS[k]['set'] == 'confirmatory'])",
+   "fmt": "word"
+  },
+  "rule1_word": {
+   "doc": "PREREG_P3A.md",
+   "contains": "There are adsorption-branch isotherms at 3 or more temperatures on the same sample.",
+   "from_phrase": "n[0]",
+   "fmt": "word"
+  },
+  "rule2_n": {
+   "doc": "PREREG_P3A.md",
+   "contains": "Each isotherm has at least 8 points with 0 < p/p_sat <= 0.90."
+  },
+  "rule2_cut": {
+   "doc": "PREREG_P3A.md",
+   "contains": "Each isotherm has at least 8 points with 0 < p/p_sat <= 0.90."
+  },
+  "rule5_gap": {
+   "doc": "PREREG_P3A.md",
+   "contains": "no gap between consecutive points larger than 0.25 in p/p_sat"
+  },
+  "rule5_start": {
+   "doc": "PREREG_P3A.md",
+   "contains": "first point at p/p_sat <= 0.10 or at an uptake of at most 0.10 q_ref"
+  },
+  "rule5_q": {
+   "doc": "PREREG_P3A.md",
+   "contains": "first point at p/p_sat <= 0.10 or at an uptake of at most 0.10 q_ref"
+  },
+  "n_frozen": {
+   "expr": "len(M['files'])",
+   "fmt": "d"
+  },
+  "dig_vec_n": {
+   "expr": "DE['vector']['n_matched']",
+   "fmt": "d"
+  },
+  "dig_vec_truth": {
+   "expr": "sum([v['n_truth'] for v in DE['vector']['per_T'].values()])",
+   "fmt": "d"
+  },
+  "dig_vec_rms": {
+   "expr": "DE['vector']['rms_dq_g_per_g']",
+   "fmt": "sci0"
+  },
+  "dig_ras_lo": {
+   "expr": "min([s['rms_y_pct_span'] for f in ('hkust1_si21a', 'hkust1_fig1a') for s in DV['figures'][f]['series'].values()])",
+   "fmt": "f2"
+  },
+  "dig_ras_hi": {
+   "expr": "max([s['rms_y_pct_span'] for f in ('hkust1_si21a', 'hkust1_fig1a') for s in DV['figures'][f]['series'].values()])",
+   "fmt": "f2"
+  },
+  "dig_rel_lo": {
+   "expr": "min([s['rms_y_rel_series_max'] for f in ('hkust1_si21a', 'hkust1_fig1a') for s in DV['figures'][f]['series'].values()])",
+   "fmt": "f4"
+  },
+  "dig_rel_hi": {
+   "expr": "max([s['rms_y_rel_series_max'] for f in ('hkust1_si21a', 'hkust1_fig1a') for s in DV['figures'][f]['series'].values()])",
+   "fmt": "f4"
+  },
+  "gcoop": {
+   "doc": "PREREG_P3A.md",
+   "contains": "P is a positive mixture of Langmuir (g = 1) and cooperative Sips terms (g >= 1.5)"
+  },
+  "n_seeds": {
+   "doc": "PREREG_P3A.md",
+   "contains": "Each model, material and task is fitted from 5 seeds."
+  },
+  "n_cfg": {
+   "doc": "PREREG_P3A.md",
+   "contains": "min(12, grid size) configurations"
+  },
+  "lam_lo": {
+   "doc": "PREREG_P3A.md",
+   "contains": "tune only lambda in {1e-4, 1e-3, 0.01, 0.1, 1, 10, 100}"
+  },
+  "lam_hi": {
+   "doc": "PREREG_P3A.md",
+   "contains": "tune only lambda in {1e-4, 1e-3, 0.01, 0.1, 1, 10, 100}"
+  },
+  "viol_pct": {
+   "doc": "PREREG_P3A.md",
+   "contains": "falls by more than 0.02 q_ref below its running maximum",
+   "scale": 0.01
+  },
+  "n_truth_word": {
+   "doc": "PREREG_P3A.md",
+   "contains": "five truth families"
+  },
+  "sigma_pct": {
+   "doc": "scripts/run_synthetic_h2.py",
+   "contains": "SIGMA_REL = 0.004",
+   "scale": 0.01
+  },
+  "n_holm_word": {
+   "doc": "PREREG_P3A.md",
+   "contains": "Holm's strictest step for the four confirmatory H1 tests"
+  },
+  "ci_main": {
+   "doc": "PREREG_P3A.md",
+   "contains": "the Hodges-Lehmann ratio R with its exact 95 % and 90 % intervals"
+  },
+  "ci_aux": {
+   "doc": "PREREG_P3A.md",
+   "contains": "the Hodges-Lehmann ratio R with its exact 95 % and 90 % intervals"
+  },
+  "sesoi_pct": {
+   "doc": "PREREG_P3A.md",
+   "contains": "a 25 % change in error, R = 0.8 or R = 1.25"
+  },
+  "sesoi_lo": {
+   "doc": "PREREG_P3A.md",
+   "contains": "a 25 % change in error, R = 0.8 or R = 1.25"
+  },
+  "sesoi_hi": {
+   "doc": "PREREG_P3A.md",
+   "contains": "a 25 % change in error, R = 0.8 or R = 1.25"
+  },
+  "ni_alpha": {
+   "doc": "PREREG_P3A.md",
+   "contains": "tested on its own at one-sided 2.5 %"
+  },
+  "ci_holm": {
+   "doc": "PREREG_P3A.md",
+   "contains": "the upper exact 98.75 % bound (1 - 0.05/4)"
+  },
+  "size95": {
+   "doc": "PREREG_P3A.md",
+   "contains": "0.0239 for the 95 % bound (C = 17)",
+   "from_phrase": "round(n[0], 3)",
+   "fmt": "f3"
+  },
+  "size9875": {
+   "doc": "PREREG_P3A.md",
+   "contains": "0.0052 for the 98.75 % bound (C = 10)",
+   "from_phrase": "round(n[0], 3)",
+   "fmt": "f3"
+  },
+  "n_worlds_word": {
+   "expr": "len(WC)",
+   "fmt": "word"
+  },
+  "n_missed_word": {
+   "expr": "len([1 for w in WC.values() for c in w.values() if not c['met']])",
+   "fmt": "Word"
+  },
+  "ks0_h1c": {
+   "expr": "WC['KS0']['H1c']['R']",
+   "fmt": "f2"
+  },
+  "ks0_h1c_lo": {
+   "expr": "WC['KS0']['H1c']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "ks0_h1c_hi": {
+   "expr": "WC['KS0']['H1c']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "da_h1c": {
+   "expr": "WC['DA']['H1c']['R']",
+   "fmt": "f2"
+  },
+  "da_h1c_lo": {
+   "expr": "WC['DA']['H1c']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "da_h1c_hi": {
+   "expr": "WC['DA']['H1c']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "fw_h1a": {
+   "expr": "WC['FW']['H1a']['R']",
+   "fmt": "f2"
+  },
+  "sub_h1b": {
+   "expr": "WC['SUB']['H1b']['R']",
+   "fmt": "f2"
+  },
+  "sub_h1b_lo": {
+   "expr": "WC['SUB']['H1b']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "sub_h1b_hi": {
+   "expr": "WC['SUB']['H1b']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "mde_nsim": {
+   "expr": "MDE['n_sim']",
+   "fmt": "d"
+  },
+  "h1b_sigma": {
+   "expr": "MDE['H1b_noninferiority']['sigma']",
+   "fmt": "f3"
+  },
+  "ni_size_sim": {
+   "expr": "MDE['H1b_noninferiority']['P_met_normal_level0.95_R1.25']",
+   "fmt": "f4"
+  },
+  "ni_power_n": {
+   "expr": "MDE['H1b_noninferiority']['P_met_normal_level0.95_R1']",
+   "fmt": "f2"
+  },
+  "ni_power_t": {
+   "expr": "MDE['H1b_noninferiority']['P_met_t3_level0.95_R1']",
+   "fmt": "f2"
+  },
+  "t_df": {
+   "doc": "PREREG_P3A.md",
+   "contains": "normal and Student-t (3 df) shapes"
+  },
+  "h2_win_lo": {
+   "doc": "PREREG_P3A.md",
+   "contains": "where the model's own loading lies in 0.1 to 0.9 q_ref"
+  },
+  "h2_win_hi": {
+   "doc": "PREREG_P3A.md",
+   "contains": "where the model's own loading lies in 0.1 to 0.9 q_ref"
+  },
+  "h2_min_states": {
+   "doc": "PREREG_P3A.md",
+   "contains": "if fewer than 3 states fall in the window"
+  },
+  "n_h2_word": {
+   "doc": "PREREG_P3A.md",
+   "contains": "Holm correction over the fifteen H2 tests"
+  },
+  "n_h2_cells_word": {
+   "expr": "len(['V-pen', 'A-hard', 'F-none'])",
+   "fmt": "word"
+  },
+  "h3_n": {
+   "doc": "PREREG_P3A.md",
+   "contains": "(13 x 2 = 26 per cell, the denominator calibrated in the worlds of 7.4"
+  },
+  "h3_thr_pct": {
+   "doc": "PREREG_P3A.md",
+   "contains": "\"X violates in at least 20 % of fits (k/n).\""
+  },
+  "lam_vpen": {
+   "doc": "PREREG_P3A.md",
+   "contains": "(lambda = 0.001, section 5.4)"
+  },
+  "minpts7": {
+   "doc": "PREREG_P3A.md",
+   "contains": "under a 7-point rule 2"
+  },
+  "var_n1": {
+   "doc": "PREREG_P3A.md",
+   "contains": "Membership under each, computed 2026-11-09 without any model: 6, 9, 23 and 14 materials respectively"
+  },
+  "var_n2": {
+   "doc": "PREREG_P3A.md",
+   "contains": "Membership under each, computed 2026-11-09 without any model: 6, 9, 23 and 14 materials respectively"
+  },
+  "var_n3": {
+   "doc": "PREREG_P3A.md",
+   "contains": "Membership under each, computed 2026-11-09 without any model: 6, 9, 23 and 14 materials respectively"
+  },
+  "var_n4": {
+   "doc": "PREREG_P3A.md",
+   "contains": "Membership under each, computed 2026-11-09 without any model: 6, 9, 23 and 14 materials respectively"
+  },
+  "n_perturb_word": {
+   "doc": "PREREG_P3A.md",
+   "contains": "in two perturbed copies of the dataset (seeds 1 and 2)"
+  },
+  "perturb": {
+   "doc": "PREREG_P3A.md",
+   "contains": "shifted in p/p_sat by a random sign times 0.002"
+  },
+  "ks_q1": {
+   "doc": "PREREG_P3A.md",
+   "contains": "**KS:** a Langmuir site (Q0 = 55 kJ/mol) plus a cooperative Sips site (Q0 = 48 kJ/mol, dc = 40 J/mol/K, exponent at least 1.5)"
+  },
+  "ks_q2": {
+   "doc": "PREREG_P3A.md",
+   "contains": "**KS:** a Langmuir site (Q0 = 55 kJ/mol) plus a cooperative Sips site (Q0 = 48 kJ/mol, dc = 40 J/mol/K, exponent at least 1.5)"
+  },
+  "ks_dc": {
+   "doc": "PREREG_P3A.md",
+   "contains": "**KS:** a Langmuir site (Q0 = 55 kJ/mol) plus a cooperative Sips site (Q0 = 48 kJ/mol, dc = 40 J/mol/K, exponent at least 1.5)"
+  },
+  "da_nlo": {
+   "doc": "PREREG_P3A.md",
+   "contains": "**DA:** Dubinin-Astakhov, q = W0 exp(-(A/E)^n), 1 <= n <= 6"
+  },
+  "da_nhi": {
+   "doc": "PREREG_P3A.md",
+   "contains": "**DA:** Dubinin-Astakhov, q = W0 exp(-(A/E)^n), 1 <= n <= 6"
+  },
+  "fg_q": {
+   "doc": "PREREG_P3A.md",
+   "contains": "**FG:** Fowler-Guggenheim, Q0 = 45 kJ/mol, lateral attraction w between 0 and 3.9 R T_min"
+  },
+  "fg_wlo": {
+   "doc": "PREREG_P3A.md",
+   "contains": "**FG:** Fowler-Guggenheim, Q0 = 45 kJ/mol, lateral attraction w between 0 and 3.9 R T_min"
+  },
+  "fg_whi": {
+   "doc": "PREREG_P3A.md",
+   "contains": "**FG:** Fowler-Guggenheim, Q0 = 45 kJ/mol, lateral attraction w between 0 and 3.9 R T_min"
+  },
+  "hs_q1": {
+   "doc": "PREREG_P3A.md",
+   "contains": "a Langmuir site with Q = 80 kJ/mol holding at most 0.3 q_ref plus a Sips site with Q = 46 kJ/mol"
+  },
+  "hs_frac": {
+   "doc": "PREREG_P3A.md",
+   "contains": "a Langmuir site with Q = 80 kJ/mol holding at most 0.3 q_ref plus a Sips site with Q = 46 kJ/mol"
+  },
+  "hs_q2": {
+   "doc": "PREREG_P3A.md",
+   "contains": "a Langmuir site with Q = 80 kJ/mol holding at most 0.3 q_ref plus a Sips site with Q = 46 kJ/mol"
+  },
+  "tc_q": {
+   "doc": "PREREG_P3A.md",
+   "contains": "a Sips isotherm with Q = 50 kJ/mol whose capacity falls by 0.2 % per K"
+  },
+  "tc_rate": {
+   "doc": "PREREG_P3A.md",
+   "contains": "a Sips isotherm with Q = 50 kJ/mol whose capacity falls by 0.2 % per K"
+  },
+  "dig_vec_max": {
+   "expr": "DE['vector']['max_abs_dq_g_per_g']",
+   "fmt": "sci0"
+  },
+  "dpi1": {
+   "expr": "DE['raster'][0]['dpi']",
+   "fmt": "d"
+  },
+  "dpi2": {
+   "expr": "DE['raster'][1]['dpi']",
+   "fmt": "d"
+  },
+  "dpi3": {
+   "expr": "DE['raster'][2]['dpi']",
+   "fmt": "d"
+  },
+  "ras_rms1": {
+   "expr": "DE['raster'][0]['rms_dq_g_per_g']",
+   "fmt": "sci1"
+  },
+  "ras_rms2": {
+   "expr": "DE['raster'][1]['rms_dq_g_per_g']",
+   "fmt": "sci1"
+  },
+  "ras_rms3": {
+   "expr": "DE['raster'][2]['rms_dq_g_per_g']",
+   "fmt": "sci1"
+  },
+  "hk_recvis_lo": {
+   "expr": "min([s['recall_visible'] for f in ('hkust1_si21a', 'hkust1_fig1a') for s in DV['figures'][f]['series'].values()])",
+   "fmt": "f2"
+  },
+  "hk_recvis_hi": {
+   "expr": "max([s['recall_visible'] for f in ('hkust1_si21a', 'hkust1_fig1a') for s in DV['figures'][f]['series'].values()])",
+   "fmt": "f2"
+  },
+  "vec_leg_lo": {
+   "expr": "min([DV['figures'][f]['pooled']['rms_y_pct_span'] for f in ('emm8_fig3a', 'bnn1_fig3a', 'bnn1_fig3b')])",
+   "fmt": "f2"
+  },
+  "vec_leg_hi": {
+   "expr": "max([DV['figures'][f]['pooled']['rms_y_pct_span'] for f in ('emm8_fig3a', 'bnn1_fig3a', 'bnn1_fig3b')])",
+   "fmt": "f2"
+  },
+  "v_py": {
+   "expr": "M['environment']['python']",
+   "fmt": "str"
+  },
+  "v_torch": {
+   "expr": "M['environment']['torch'].split('+')[0]",
+   "fmt": "str"
+  },
+  "v_np": {
+   "expr": "M['environment']['numpy']",
+   "fmt": "str"
+  },
+  "v_scipy": {
+   "expr": "M['environment']['scipy']",
+   "fmt": "str"
+  },
+  "v_pd": {
+   "expr": "M['environment']['pandas']",
+   "fmt": "str"
+  },
+  "n_records": {
+   "expr": "len((CR0+CR1+CR2+CR3))",
+   "fmt": "d"
+  },
+  "n_failed": {
+   "expr": "sum(VD['failures_per_cell'].values())",
+   "fmt": "word"
+  },
+  "n_cells_full": {
+   "expr": "len(set(r['cell'] for r in (CR0+CR1+CR2+CR3))) - 1",
+   "fmt": "d"
+  },
+  "n_pk_mat_word": {
+   "expr": "len(set(r['material'] for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'P-K'))",
+   "fmt": "word"
+  },
+  "n_seeds_run": {
+   "expr": "min(len(r['E_all_seeds']) for r in (CR0+CR1+CR2+CR3))",
+   "fmt": "d"
+  },
+  "h1b_R": {
+   "expr": "VD['H1']['H1b']['R']",
+   "fmt": "f2"
+  },
+  "h1b_lo": {
+   "expr": "VD['H1']['H1b']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "h1b_hi": {
+   "expr": "VD['H1']['H1b']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "h1b_padj": {
+   "expr": "VD['H1']['H1b']['p_adj']",
+   "fmt": "f2"
+  },
+  "h1b_nneg": {
+   "expr": "len([x for x in VD['H1']['H1b']['d_by_material'].values() if x < 0])",
+   "fmt": "d"
+  },
+  "h1b_sulfo": {
+   "expr": "10 ** VD['H1']['H1b']['d_by_material']['COF-SO3H | schweng2024_sulfoCOF']",
+   "fmt": "f1"
+  },
+  "h1c_R": {
+   "expr": "VD['H1']['H1c']['R']",
+   "fmt": "f2"
+  },
+  "h1c_lo": {
+   "expr": "VD['H1']['H1c']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "h1c_hi": {
+   "expr": "VD['H1']['H1c']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "h1c_nneg": {
+   "expr": "len([x for x in VD['H1']['H1c']['d_by_material'].values() if x < 0])",
+   "fmt": "d"
+  },
+  "h1c_sulfo": {
+   "expr": "10 ** VD['H1']['H1c']['d_by_material']['COF-SO3H | schweng2024_sulfoCOF']",
+   "fmt": "f1"
+  },
+  "h1d_R": {
+   "expr": "VD['H1']['H1d']['R']",
+   "fmt": "f2"
+  },
+  "h1d_lo": {
+   "expr": "VD['H1']['H1d']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "h1d_hi": {
+   "expr": "VD['H1']['H1d']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "h1d_nneg": {
+   "expr": "len([x for x in VD['H1']['H1d']['d_by_material'].values() if x < 0])",
+   "fmt": "d"
+  },
+  "h1d_sulfo": {
+   "expr": "10 ** VD['H1']['H1d']['d_by_material']['COF-SO3H | schweng2024_sulfoCOF']",
+   "fmt": "f1"
+  },
+  "h1e_R": {
+   "expr": "VD['H1']['H1e']['R']",
+   "fmt": "f2"
+  },
+  "h1e_lo": {
+   "expr": "VD['H1']['H1e']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "h1e_hi": {
+   "expr": "VD['H1']['H1e']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "h1e_padj": {
+   "expr": "VD['H1']['H1e']['p_adj']",
+   "fmt": "f2"
+  },
+  "h1e_nneg": {
+   "expr": "len([x for x in VD['H1']['H1e']['d_by_material'].values() if x < 0])",
+   "fmt": "d"
+  },
+  "h1e_sulfo": {
+   "expr": "10 ** VD['H1']['H1e']['d_by_material']['COF-SO3H | schweng2024_sulfoCOF']",
+   "fmt": "f1"
+  },
+  "h1b_R_mof": {
+   "expr": "VD['H1']['H1b']['descriptive']['by_class']['MOF']['R']",
+   "fmt": "f2"
+  },
+  "h1b_R_cof": {
+   "expr": "VD['H1']['H1b']['descriptive']['by_class']['COF']['R']",
+   "fmt": "f2"
+  },
+  "h1a_R": {
+   "expr": "VD['descriptive']['H1a']['R']",
+   "fmt": "f2"
+  },
+  "h1a_lo": {
+   "expr": "VD['descriptive']['H1a']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "h1a_hi": {
+   "expr": "VD['descriptive']['H1a']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "h1a_p": {
+   "expr": "VD['descriptive']['H1a']['p']",
+   "fmt": "f3"
+  },
+  "h1a_nneg": {
+   "expr": "len([x for x in VD['descriptive']['H1a']['d_by_material'].values() if x < 0])",
+   "fmt": "d"
+  },
+  "h3_p": {
+   "expr": "VD['H3']['cells']['P']['violating_in_domain']",
+   "fmt": "d"
+  },
+  "h3_vpen": {
+   "expr": "VD['H3']['cells']['V-pen']['violating_in_domain']",
+   "fmt": "d"
+  },
+  "h3_vnone": {
+   "expr": "VD['H3']['cells']['V-none']['violating_in_domain']",
+   "fmt": "d"
+  },
+  "h3_fnone": {
+   "expr": "VD['H3']['cells']['F-none']['violating_in_domain']",
+   "fmt": "d"
+  },
+  "h3_frel": {
+   "expr": "VD['H3']['cells']['F-rel']['violating_in_domain']",
+   "fmt": "d"
+  },
+  "h3_apen": {
+   "expr": "VD['H3']['cells']['A-pen']['violating_in_domain']",
+   "fmt": "d"
+  },
+  "h3_anone": {
+   "expr": "VD['H3']['cells']['A-none']['violating_in_domain']",
+   "fmt": "d"
+  },
+  "h3_fpen": {
+   "expr": "VD['H3']['cells']['F-pen']['violating_in_domain']",
+   "fmt": "d"
+  },
+  "h3_fits": {
+   "expr": "VD['H3']['cells']['P']['fits']",
+   "fmt": "d"
+  },
+  "h3_none_up": {
+   "expr": "VD['H3']['cells']['P']['wilson95'][1]",
+   "fmt": "f2"
+  },
+  "h3_vpen_wlo": {
+   "expr": "VD['H3']['cells']['V-pen']['wilson95'][0]",
+   "fmt": "f2"
+  },
+  "h3_vpen_whi": {
+   "expr": "VD['H3']['cells']['V-pen']['wilson95'][1]",
+   "fmt": "f2"
+  },
+  "h3_vpen_strict": {
+   "expr": "VD['H3']['cells']['V-pen']['violating_strict']",
+   "fmt": "d"
+  },
+  "h3_hard_strict": {
+   "expr": "sum(VD['H3']['cells'][c]['violating_strict'] for c in ['P', 'F-hard', 'A-hard', 'P-K'])",
+   "fmt": "d"
+  },
+  "seed_p": {
+   "expr": "DSD['seed_spread_E_tasks']['P']['median_range_decades']",
+   "fmt": "f2"
+  },
+  "seed_vh_lo": {
+   "expr": "min(DSD['seed_spread_E_tasks'][c]['median_range_decades'] for c in ['V-pen', 'V-none', 'A-hard', 'A-pen', 'A-none', 'C1'])",
+   "fmt": "f2"
+  },
+  "seed_vh_hi": {
+   "expr": "max(DSD['seed_spread_E_tasks'][c]['median_range_decades'] for c in ['V-pen', 'V-none', 'A-hard', 'A-pen', 'A-none', 'C1'])",
+   "fmt": "f2"
+  },
+  "seed_f_lo": {
+   "expr": "min(DSD['seed_spread_E_tasks'][c]['median_range_decades'] for c in ['F-none', 'F-pen', 'F-hard', 'F-rel'])",
+   "fmt": "f2"
+  },
+  "seed_f_hi": {
+   "expr": "max(DSD['seed_spread_E_tasks'][c]['median_range_decades'] for c in ['F-none', 'F-pen', 'F-hard', 'F-rel'])",
+   "fmt": "f2"
+  },
+  "seed_p_best": {
+   "expr": "DSD['seed_spread_E_tasks']['P']['selected_was_best_heldout']",
+   "fmt": "d"
+  },
+  "seed_p_worst": {
+   "expr": "DSD['seed_spread_E_tasks']['P']['selected_was_worst_heldout']",
+   "fmt": "d"
+  },
+  "xm_h1b_R": {
+   "expr": "DSD['exploratory_median_over_seeds']['H1b']['R']",
+   "fmt": "f2"
+  },
+  "xm_h1b_lo": {
+   "expr": "DSD['exploratory_median_over_seeds']['H1b']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "xm_h1b_hi": {
+   "expr": "DSD['exploratory_median_over_seeds']['H1b']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "xl_h1b_R": {
+   "expr": "DSD['exploratory_leave_one_out']['H1b']['R']",
+   "fmt": "f2"
+  },
+  "xl_h1b_lo": {
+   "expr": "DSD['exploratory_leave_one_out']['H1b']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "xl_h1b_hi": {
+   "expr": "DSD['exploratory_leave_one_out']['H1b']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "im_h1b_R": {
+   "expr": "DSD['imid_descriptive']['H1b']['R']",
+   "fmt": "f2"
+  },
+  "im_h1b_lo": {
+   "expr": "DSD['imid_descriptive']['H1b']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "im_h1b_hi": {
+   "expr": "DSD['imid_descriptive']['H1b']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "im_h1e_R": {
+   "expr": "DSD['imid_descriptive']['H1e']['R']",
+   "fmt": "f2"
+  },
+  "im_h1e_lo": {
+   "expr": "DSD['imid_descriptive']['H1e']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "im_h1e_hi": {
+   "expr": "DSD['imid_descriptive']['H1e']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "im_h1c_R": {
+   "expr": "DSD['imid_descriptive']['H1c']['R']",
+   "fmt": "f2"
+  },
+  "im_h1c_lo": {
+   "expr": "DSD['imid_descriptive']['H1c']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "im_h1c_hi": {
+   "expr": "DSD['imid_descriptive']['H1c']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "medE_p": {
+   "expr": "100 * DSD['E_tasks_median_E']['P']",
+   "fmt": "f1"
+  },
+  "medE_ahard": {
+   "expr": "100 * DSD['E_tasks_median_E']['A-hard']",
+   "fmt": "f1"
+  },
+  "medE_fnone": {
+   "expr": "100 * DSD['E_tasks_median_E']['F-none']",
+   "fmt": "f1"
+  },
+  "medI_p": {
+   "expr": "100 * DSD['imid_median_E']['P']",
+   "fmt": "f1"
+  },
+  "trainloss_ratio": {
+   "expr": "10 ** VD['train_loss_log10_ratio_P_over_Vnone']['median']",
+   "fmt": "f1"
+  },
+  "trainloss_n": {
+   "expr": "VD['train_loss_log10_ratio_P_over_Vnone']['n']",
+   "fmt": "d"
+  },
+  "dvn_R": {
+   "expr": "VD['descriptive']['D-Vnone']['R']",
+   "fmt": "f2"
+  },
+  "dvn_lo": {
+   "expr": "VD['descriptive']['D-Vnone']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "dvn_hi": {
+   "expr": "VD['descriptive']['D-Vnone']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "dfr_R": {
+   "expr": "VD['descriptive']['D-Frel']['R']",
+   "fmt": "f2"
+  },
+  "dfr_lo": {
+   "expr": "VD['descriptive']['D-Frel']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "dfr_hi": {
+   "expr": "VD['descriptive']['D-Frel']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "pk_R": {
+   "expr": "10 ** list(VD['descriptive']['D-PK']['d_by_material'].values())[0]",
+   "fmt": "f2"
+  },
+  "rho_lo": {
+   "expr": "min(VD['H1'][h]['descriptive']['spearman_d_vs_heldout_distance'] for h in VD['H1'])",
+   "fmt": "f2"
+  },
+  "rho_hi": {
+   "expr": "max(VD['H1'][h]['descriptive']['spearman_d_vs_heldout_distance'] for h in VD['H1'])",
+   "fmt": "f2"
+  },
+  "n_two_train": {
+   "expr": "VD['H1']['H1b']['n_materials'] - VD['H1']['H1b']['descriptive']['subgroup_3plus_training_T']['n']",
+   "fmt": "Word"
+  },
+  "span_lo": {
+   "expr": "min(max(DS[k]['temperatures_K']) - min(DS[k]['temperatures_K']) for k in DS if DS[k]['set'] == 'confirmatory')",
+   "fmt": "g"
+  },
+  "span_hi": {
+   "expr": "max(max(DS[k]['temperatures_K']) - min(DS[k]['temperatures_K']) for k in DS if DS[k]['set'] == 'confirmatory')",
+   "fmt": "g"
+  },
+  "band_K": {
+   "doc": "PREREG_P3A.md",
+   "contains": "T_min - 20 K to T_max + 20 K in 2.5 K steps."
+  },
+  "grid_top": {
+   "doc": "PREREG_P3A.md",
+   "contains": "s from ln(1 Pa) to ln(0.95 p_sat(T)), 400 points"
+  },
+  "h2_ks_vp": {
+   "expr": "VD['H2']['H2-KS-V-pen']['R']",
+   "fmt": "f2"
+  },
+  "h2_ks_vp_lo": {
+   "expr": "VD['H2']['H2-KS-V-pen']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "h2_ks_vp_hi": {
+   "expr": "VD['H2']['H2-KS-V-pen']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "h2_da_vp": {
+   "expr": "VD['H2']['H2-DA-V-pen']['R']",
+   "fmt": "f2"
+  },
+  "h2_hs_vp": {
+   "expr": "VD['H2']['H2-HS-V-pen']['R']",
+   "fmt": "f2"
+  },
+  "h2_hs_vp_lo": {
+   "expr": "VD['H2']['H2-HS-V-pen']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "h2_hs_vp_hi": {
+   "expr": "VD['H2']['H2-HS-V-pen']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "h2_fn_min": {
+   "expr": "min(VD['H2']['H2-'+f+'-F-none']['R'] for f in ['KS','DA','FG','HS','TC'])",
+   "fmt": "f3"
+  },
+  "h2_fn_max": {
+   "expr": "max(VD['H2']['H2-'+f+'-F-none']['R'] for f in ['KS','DA','FG','HS','TC'])",
+   "fmt": "f3"
+  },
+  "h2_ah_min": {
+   "expr": "min(VD['H2']['H2-'+f+'-A-hard']['R'] for f in ['KS','FG','HS','TC'])",
+   "fmt": "f3"
+  },
+  "h2_ah_max": {
+   "expr": "max(VD['H2']['H2-'+f+'-A-hard']['R'] for f in ['KS','FG','HS','TC'])",
+   "fmt": "f2"
+  },
+  "h2_da_ah_r": {
+   "expr": "VD['H2']['H2-DA-A-hard']['R']",
+   "fmt": "f0"
+  },
+  "h2_p_fail": {
+   "expr": "sum(v['failures']['P'] for v in VD['H2'].values())",
+   "fmt": "word"
+  },
+  "h2_vp_fg_fail": {
+   "expr": "VD['H2']['H2-FG-V-pen']['failures']['X']",
+   "fmt": "word"
+  },
+  "h2_med_p": {
+   "expr": "median([x['qst_rmse_kJ'] for x in (H20+H21) if x['cell'] == 'P' and math.isfinite(x['qst_rmse_kJ'])])",
+   "fmt": "f2"
+  },
+  "h2_med_vp": {
+   "expr": "median([x['qst_rmse_kJ'] for x in (H20+H21) if x['cell'] == 'V-pen' and math.isfinite(x['qst_rmse_kJ'])])",
+   "fmt": "f2"
+  },
+  "h2_med_fn": {
+   "expr": "median([x['qst_rmse_kJ'] for x in (H20+H21) if x['cell'] == 'F-none' and math.isfinite(x['qst_rmse_kJ'])])",
+   "fmt": "f1"
+  },
+  "h2_fn_rec_fail": {
+   "expr": "len([x for x in (H20+H21) if x['cell'] == 'F-none' and not math.isfinite(x['qst_rmse_kJ'])])",
+   "fmt": "d"
+  },
+  "h2_rec_per_cell": {
+   "expr": "len([x for x in (H20+H21) if x['cell'] == 'P'])",
+   "fmt": "d"
+  },
+  "h2_p_fam_lo": {
+   "expr": "min([median([x['qst_rmse_kJ'] for x in (H20+H21) if x['cell'] == 'P' and x['family'] == f]) for f in ['KS', 'DA', 'FG', 'HS', 'TC']])",
+   "fmt": "f2"
+  },
+  "h2_p_fam_hi": {
+   "expr": "max([median([x['qst_rmse_kJ'] for x in (H20+H21) if x['cell'] == 'P' and x['family'] == f]) for f in ['KS', 'DA', 'FG', 'HS', 'TC']])",
+   "fmt": "f2"
+  },
+  "sv_n": {
+   "expr": "len([SV_rule5_v1, SV_rule5_v2, SV_rule5_none, SV_minpoints7, SV_co2cl2_s8, SV_perturb_s1, SV_perturb_s2])",
+   "fmt": "word"
+  },
+  "sv_h1b_inc": {
+   "expr": "len([s for s in [SV_rule5_v1, SV_rule5_v2, SV_rule5_none, SV_minpoints7, SV_co2cl2_s8, SV_perturb_s1, SV_perturb_s2] if s['H1']['H1b']['class'] == 'inconclusive'])",
+   "fmt": "word"
+  },
+  "sv_h1b_eq": {
+   "expr": "len([s for s in [SV_rule5_v1, SV_rule5_v2, SV_rule5_none, SV_minpoints7, SV_co2cl2_s8, SV_perturb_s1, SV_perturb_s2] if s['H1']['H1b']['class'] == 'equivalent'])",
+   "fmt": "word"
+  },
+  "sv_ni_met": {
+   "expr": "len([s for s in [SV_rule5_v1, SV_rule5_v2, SV_rule5_none, SV_minpoints7, SV_co2cl2_s8, SV_perturb_s1, SV_perturb_s2] if s['H1']['H1b']['R_ci95'][1] < 1.25])",
+   "fmt": "word"
+  },
+  "sv_none_n": {
+   "expr": "SV_rule5_none['n_materials']",
+   "fmt": "d"
+  },
+  "sv_none_h1b": {
+   "expr": "SV_rule5_none['H1']['H1b']['R']",
+   "fmt": "f2"
+  },
+  "sv_none_h1b_lo": {
+   "expr": "SV_rule5_none['H1']['H1b']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "sv_none_h1b_hi": {
+   "expr": "SV_rule5_none['H1']['H1b']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "sv_none_h1c": {
+   "expr": "SV_rule5_none['H1']['H1c']['R']",
+   "fmt": "f2"
+  },
+  "sv_none_h1c_lo": {
+   "expr": "SV_rule5_none['H1']['H1c']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "sv_none_h1c_hi": {
+   "expr": "SV_rule5_none['H1']['H1c']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "sv_none_h1d": {
+   "expr": "SV_rule5_none['H1']['H1d']['R']",
+   "fmt": "f2"
+  },
+  "sv_h1b_rlo": {
+   "expr": "min(s['H1']['H1b']['R'] for s in [SV_rule5_v1, SV_rule5_v2, SV_rule5_none, SV_minpoints7, SV_co2cl2_s8, SV_perturb_s1, SV_perturb_s2])",
+   "fmt": "f2"
+  },
+  "sv_h1b_rhi": {
+   "expr": "max(s['H1']['H1b']['R'] for s in [SV_rule5_v1, SV_rule5_v2, SV_rule5_none, SV_minpoints7, SV_co2cl2_s8, SV_perturb_s1, SV_perturb_s2])",
+   "fmt": "f2"
+  },
+  "sv_none_h1c_p": {
+   "expr": "VSN['H1']['H1c']['p_adj']",
+   "fmt": "f3"
+  },
+  "sv_none_h1d_p": {
+   "expr": "VSN['H1']['H1d']['p_adj']",
+   "fmt": "f3"
+  },
+  "mof_dsc": {
+   "doc": "scripts/sensitivity.py",
+   "contains": "MOF801_DSC_KJ = 53.3"
+  },
+  "mof_T": {
+   "doc": "scripts/sensitivity.py",
+   "contains": "Qst averaged at 303.15 K (30 C, the temperature of the DSC value)"
+  },
+  "mof_nT": {
+   "doc": "scripts/sensitivity.py",
+   "contains": "each model fitted to all five MOF-801 (Kim 2018) temperatures"
+  },
+  "mof_lo": {
+   "expr": "min(c['qst_kJmol'] for c in MOF['cells'].values())",
+   "fmt": "f1"
+  },
+  "mof_hi": {
+   "expr": "max(c['qst_kJmol'] for c in MOF['cells'].values())",
+   "fmt": "f1"
+  },
+  "mof_p": {
+   "expr": "MOF['cells']['P']['qst_kJmol']",
+   "fmt": "f1"
+  },
+  "n_step_cells": {
+   "expr": "len(STS['cells'])",
+   "fmt": "word"
+  },
+  "step_n": {
+   "expr": "STS['n_records'] if STS['max_E_rel_diff'] == 0 else -1",
+   "fmt": "d"
+  },
+  "step_p": {
+   "expr": "STS['cells']['P']['median_abs']",
+   "fmt": "f3"
+  },
+  "step_vp": {
+   "expr": "STS['cells']['V-pen']['median_abs']",
+   "fmt": "f3"
+  },
+  "step_ah": {
+   "expr": "STS['cells']['A-hard']['median_abs']",
+   "fmt": "f3"
+  },
+  "step_fn": {
+   "expr": "STS['cells']['F-none']['median_abs']",
+   "fmt": "f3"
+  },
+  "step_c1": {
+   "expr": "STS['cells']['C1']['median_abs']",
+   "fmt": "f3"
+  },
+  "step_fh": {
+   "expr": "STS['cells']['F-hard']['median_abs']",
+   "fmt": "f3"
+  },
+  "t_ref": {
+   "doc": "src/p3a/models.py",
+   "contains": "T_REF = 300.0"
+  },
+  "a_scale": {
+   "doc": "src/p3a/models.py",
+   "contains": "def __init__(self, n_terms=4, A_scale=2e3, constrained=True",
+   "scale": 1000.0
+  },
+  "col_ns": {
+   "doc": "src/p3a/study.py",
+   "contains": "def collocation(T_lo, T_hi, n_s=60, n_T=9):"
+  },
+  "col_nt": {
+   "doc": "src/p3a/study.py",
+   "contains": "def collocation(T_lo, T_hi, n_s=60, n_T=9):"
+  },
+  "col_top": {
+   "doc": "src/p3a/study.py",
+   "contains": "s from ln(1 Pa) to ln(0.9 p_sat(T)); T from T_lo - 15 K to"
+  },
+  "col_dt": {
+   "doc": "src/p3a/study.py",
+   "contains": "s from ln(1 Pa) to ln(0.9 p_sat(T)); T from T_lo - 15 K to"
+  },
+  "col_plow": {
+   "doc": "src/p3a/study.py",
+   "contains": "s_low = torch.full((n_T,), math.log(0.01))"
+  },
+  "lr": {
+   "doc": "src/p3a/fit.py",
+   "contains": "lbfgs_steps=200, lr=1e-2, penalty=None"
+  },
+  "lbfgs": {
+   "expr": "MC['P']['config']['lbfgs_steps'] if len(set(v['config']['lbfgs_steps'] for v in MC.values())) == 1 else -1",
+   "fmt": "d"
+  },
+  "s_scale_min": {
+   "doc": "PREREG_P3A.md",
+   "contains": "training mean and scaled by its training standard deviation (at least 0.5)"
+  },
+  "col_plo": {
+   "doc": "src/p3a/study.py",
+   "contains": "s from ln(1 Pa) to ln(0.9 p_sat(T)); T from T_lo - 15 K to"
+  },
+  "ci_bonf": {
+   "doc": "PREREG_P3A.md",
+   "contains": "declared primary claim (section 7.1); the 98.75 % bound is reported beside it."
+  },
+  "h1b_hi9875": {
+   "expr": "VD['H1b_prediction']['upper98.75_R']",
+   "fmt": "f2"
+  },
+  "h1b_sd_obs": {
+   "expr": "(sum((x - sum(VD['H1']['H1b']['d_by_material'].values()) / 13) ** 2 for x in VD['H1']['H1b']['d_by_material'].values()) / 12) ** 0.5",
+   "fmt": "f2"
+  },
+  "cls_h1c_cof": {
+   "expr": "DX['by_class']['H1c']['COF']['R']",
+   "fmt": "f2"
+  },
+  "cls_h1c_mof": {
+   "expr": "DX['by_class']['H1c']['MOF']['R']",
+   "fmt": "f2"
+  },
+  "n_3train_word": {
+   "expr": "len(DX['H1a_3plus_training_T'])",
+   "fmt": "word"
+  },
+  "h1a_mg": {
+   "expr": "DX['H1a_3plus_training_T']['Mg-SU-102 | mgsu102_2025_natcommun']",
+   "fmt": "f2"
+  },
+  "h1a_zn": {
+   "expr": "DX['H1a_3plus_training_T']['Zn2(bptc) (Lin 2006) | lin2006_znbptc']",
+   "fmt": "f2"
+  },
+  "p_nh": {
+   "expr": "MC['P']['config']['n_henry']",
+   "fmt": "word"
+  },
+  "p_nc": {
+   "expr": "MC['P']['config']['n_coop']",
+   "fmt": "word"
+  },
+  "p_npar": {
+   "expr": "MC['P']['n_params']",
+   "fmt": "d"
+  },
+  "src_R": {
+   "expr": "DX['H1b_by_source']['R']",
+   "fmt": "f2"
+  },
+  "src_lo": {
+   "expr": "DX['H1b_by_source']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "src_hi": {
+   "expr": "DX['H1b_by_source']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "src_n": {
+   "expr": "DX['H1b_by_source']['n']",
+   "fmt": "d"
+  },
+  "lowp_a": {
+   "expr": "sorted(DS[k]['rh_range'][0] for k in DS if DS[k]['set'] == 'confirmatory')[-2]",
+   "fmt": "f2"
+  },
+  "lowp_b": {
+   "expr": "sorted(DS[k]['rh_range'][0] for k in DS if DS[k]['set'] == 'confirmatory')[-1]",
+   "fmt": "f2"
+  },
+  "qst_hi": {
+   "doc": "PREREG_P3A.md",
+   "contains": "(points with dq/ds < 0, q < 0, an undefined Qst, Qst outside 0 to 150 kJ/mol)"
+  },
+  "qst_lo": {
+   "doc": "PREREG_P3A.md",
+   "contains": "(points with dq/ds < 0, q < 0, an undefined Qst, Qst outside 0 to 150 kJ/mol)"
+  },
+  "h3q_p_any": {
+   "expr": "DG['cells']['P']['any_out_of_range']",
+   "fmt": "d"
+  },
+  "h3q_p_neg": {
+   "expr": "DG['cells']['P']['neg_any']",
+   "fmt": "d"
+  },
+  "h3q_p_negin": {
+   "expr": "DG['cells']['P']['neg_in']",
+   "fmt": "d"
+  },
+  "h3q_p_high": {
+   "expr": "DG['cells']['P']['high_any']",
+   "fmt": "d"
+  },
+  "h3q_vp_any": {
+   "expr": "DG['cells']['V-pen']['any_out_of_range']",
+   "fmt": "d"
+  },
+  "h3q_vn_any": {
+   "expr": "DG['cells']['V-none']['any_out_of_range']",
+   "fmt": "d"
+  },
+  "h3q_c1_any": {
+   "expr": "DG['cells']['C1']['any_out_of_range']",
+   "fmt": "d"
+  },
+  "h3q_p_nega": {
+   "expr": "DG['cells']['P']['fits_with_negative_alpha']",
+   "fmt": "d"
+  },
+  "h3q_p_negq": {
+   "expr": "DG['cells']['P']['fits_with_negative_Q']",
+   "fmt": "d"
+  },
+  "so3h_loss_spread": {
+   "expr": "100 * (max(x['train_loss'] for x in DG['P_COF-SO3H_E-high']['seeds']) / min(x['train_loss'] for x in DG['P_COF-SO3H_E-high']['seeds']) - 1)",
+   "fmt": "f0"
+  },
+  "so3h_q": {
+   "expr": "min([x for x in DG['P_COF-SO3H_E-high']['seeds'] if x['seed'] == DG['P_COF-SO3H_E-high']['selected']][0]['terms']['Q_kJ'])",
+   "fmt": "f0"
+  },
+  "so3h_a": {
+   "expr": "min([x for x in DG['P_COF-SO3H_E-high']['seeds'] if x['seed'] == DG['P_COF-SO3H_E-high']['selected']][0]['terms']['alpha_per_K'])",
+   "fmt": "f3"
+  },
+  "h2b_fac_lo": {
+   "expr": "1 / max(v['R'] for v in DX['H2_F-none_both_defined'].values())",
+   "fmt": "f0"
+  },
+  "h2b_fac_hi": {
+   "expr": "1 / min(v['R'] for v in DX['H2_F-none_both_defined'].values())",
+   "fmt": "f0"
+  },
+  "mof_vp_states": {
+   "expr": "MOF['cells']['V-pen']['n_states']",
+   "fmt": "d"
+  },
+  "n_ledger_pre": {
+   "count_doc": "CORRECTIONS_P3A.md",
+   "regex": "^\\| \\*\\*P3A-\\d+\\*\\*",
+   "fmt": "d"
+  },
+  "n_ledger_post": {
+   "count_doc": "CORRECTIONS_P3A.md",
+   "regex": "^\\| \\*\\*X-\\d+\\*\\*",
+   "fmt": "d"
+  },
+  "ps_fits": {
+   "expr": "DG['P-sign']['fits_E']",
+   "fmt": "d"
+  },
+  "ps_vs_p": {
+   "expr": "DG['P-sign']['vs_P']['R']",
+   "fmt": "f2"
+  },
+  "ps_vs_p_lo": {
+   "expr": "DG['P-sign']['vs_P']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "ps_vs_p_hi": {
+   "expr": "DG['P-sign']['vs_P']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "ps_vs_vp": {
+   "expr": "DG['P-sign']['vs_V-pen']['R']",
+   "fmt": "f2"
+  },
+  "ps_vs_vp_lo": {
+   "expr": "DG['P-sign']['vs_V-pen']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "ps_vs_vp_hi": {
+   "expr": "DG['P-sign']['vs_V-pen']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "ps_high": {
+   "expr": "DG['P-sign']['heat_any_out'] if DG['P-sign']['heat_neg_any'] == 0 else -1",
+   "fmt": "d"
+  },
+  "ps_vs_c1": {
+   "expr": "DG['P-sign']['vs_C1']['R']",
+   "fmt": "f2"
+  },
+  "ps_vs_c1_lo": {
+   "expr": "DG['P-sign']['vs_C1']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "ps_vs_c1_hi": {
+   "expr": "DG['P-sign']['vs_C1']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "ps_vs_ah": {
+   "expr": "DG['P-sign']['vs_A-hard']['R']",
+   "fmt": "f2"
+  },
+  "ps_vs_ah_lo": {
+   "expr": "DG['P-sign']['vs_A-hard']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "ps_vs_ah_hi": {
+   "expr": "DG['P-sign']['vs_A-hard']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "ps_alpha0": {
+   "expr": "len([a for r in (PS0+PS1) for a in r['alpha_per_K'] if a < 1e-6])",
+   "fmt": "d"
+  },
+  "ps_alpha_n": {
+   "expr": "len([a for r in (PS0+PS1) for a in r['alpha_per_K']])",
+   "fmt": "d"
+  },
+  "h1b_sd_wo": {
+   "expr": "(lambda v: (sum((x - sum(v) / len(v)) ** 2 for x in v) / (len(v) - 1)) ** 0.5)([x for k, x in VD['H1']['H1b']['d_by_material'].items() if 'SO3H' not in k])",
+   "fmt": "f2"
+  },
+  "n_conf_less1": {
+   "expr": "len(DS) and len([k for k in DS if DS[k]['set'] == 'confirmatory']) - 1",
+   "fmt": "word"
+  },
+  "q_init": {
+   "doc": "src/p3a/models.py",
+   "contains": "q_scale=20.0, theta_span=6.0, t_mode=\"vanthoff\", Q_init_kJ=50.0,"
+  },
+  "q_jit": {
+   "doc": "src/p3a/models.py",
+   "contains": "self.Q_kJ = nn.Parameter(float(Q_init_kJ) + 5.0 * torch.randn(k))"
+  },
+  "m_w": {
+   "doc": "scripts/build_dataset.py",
+   "contains": "M_W = 0.01801528  # kg/mol",
+   "scale": 0.001
+  },
+  "v_stp": {
+   "doc": "scripts/build_dataset.py",
+   "contains": "V_STP = 22.414  # L/mol (0 C, 1 atm), the cm3(STP) convention"
+  },
+  "step_lo": {
+   "expr": "XS['step_min_K']",
+   "fmt": "g"
+  },
+  "step_hi": {
+   "expr": "XS['step_max_K']",
+   "fmt": "g"
+  },
+  "step_med": {
+   "expr": "XS['step_median_K'][0] if XS['step_median_K'][0]==XS['step_median_K'][1] else None",
+   "fmt": "g"
+  },
+  "h3q_p_in": {
+   "expr": "DG['cells']['P']['any_out_of_range_in']",
+   "fmt": "d"
+  },
+  "h3q_fhard_any": {
+   "expr": "DG['cells']['F-hard']['any_out_of_range']",
+   "fmt": "d"
+  },
+  "n_terms_word": {
+   "expr": "MC['P']['config']['n_terms']",
+   "fmt": "word"
+  },
+  "so3h_p_q09": {
+   "expr": "(lambda c: c['q'][min(enumerate(c['x']), key=lambda t: abs(t[1]-0.9))[0]])([r for r in RD0+RD1+RD2 if r['cell']=='P' and r['material'].startswith('COF-SO3H') and r['task']=='E-high'][0]['curve'])",
+   "fmt": "f0"
+  },
+  "so3h_qobs_max": {
+   "expr": "OD['max_q_at_highest_T_molkg']['COF-SO3H']",
+   "fmt": "f0"
+  },
+  "vw_e1": {
+   "expr": "round(math.log10(VW['rows'][1]['weight']['multiple_of_lambda']))",
+   "fmt": "d"
+  },
+  "vw_in1": {
+   "expr": "VW['rows'][1]['violating_in_domain']",
+   "fmt": "d"
+  },
+  "vw_R1": {
+   "expr": "VW['rows'][1]['R']",
+   "fmt": "f2"
+  },
+  "vw_e2": {
+   "expr": "round(math.log10(VW['rows'][2]['weight']['multiple_of_lambda']))",
+   "fmt": "d"
+  },
+  "vw_in2": {
+   "expr": "VW['rows'][2]['violating_in_domain']",
+   "fmt": "d"
+  },
+  "vw_R2": {
+   "expr": "VW['rows'][2]['R']",
+   "fmt": "f2"
+  },
+  "vw_e3": {
+   "expr": "round(math.log10(VW['rows'][3]['weight']['multiple_of_lambda']))",
+   "fmt": "d"
+  },
+  "vw_in3": {
+   "expr": "VW['rows'][3]['violating_in_domain']",
+   "fmt": "d"
+  },
+  "vw_R3": {
+   "expr": "VW['rows'][3]['R']",
+   "fmt": "f2"
+  },
+  "vw_strict3": {
+   "expr": "VW['rows'][3]['violating_strict']",
+   "fmt": "d"
+  },
+  "vw_zero3": {
+   "expr": "VW['rows'][3]['strict_fits_with_mono_term_zero']",
+   "fmt": "d"
+  },
+  "medE_apen": {
+   "expr": "100 * DSD['E_tasks_median_E']['A-pen']",
+   "fmt": "f1"
+  },
+  "col_miss_word": {
+   "expr": "sum((v['E-high_K'] > 15) + (v['E-low_K'] > 15) for v in XS['per_material'].values())",
+   "fmt": "word"
+  },
+  "h1b_cost_pct": {
+   "expr": "100 * (VD['H1']['H1b']['R_ci95'][1] - 1)",
+   "fmt": "f0"
+  },
+  "cs_fhard": {
+   "expr": "CS['rows']['F-hard']['median_E_pct']",
+   "fmt": "f1"
+  },
+  "cs_fpen": {
+   "expr": "CS['rows']['F-pen']['median_E_pct']",
+   "fmt": "f1"
+  },
+  "iso_R": {
+   "expr": "ISO['R_P_over_ISO']",
+   "fmt": "f2"
+  },
+  "iso_lo": {
+   "expr": "ISO['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "iso_hi": {
+   "expr": "ISO['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "iso_fold": {
+   "expr": "ISO['fits_fold_above_tolerance']",
+   "fmt": "d"
+  },
+  "vw_dev_fits": {
+   "expr": "VW['development']['fits_per_weight']",
+   "fmt": "d"
+  },
+  "cs_anone": {
+   "expr": "CS['rows']['A-none']['median_E_pct']",
+   "fmt": "f1"
+  },
+  "iso_nq": {
+   "doc": "scripts/isostere_baseline.py",
+   "contains": "N_Q = 200"
+  },
+  "alpha_holm": {
+   "doc": "PREREG_P3A.md",
+   "contains": "the upper exact 98.75 % bound (1 - 0.05/4)"
+  },
+  "p_frac_pct": {
+   "expr": "100*CS['P_median_grid_fraction_out_of_range_if_any']",
+   "fmt": "f0"
+  },
+  "hw_p": {
+   "expr": "CS['heat_window_held_out']['cells']['P']['fits_any_out_of_range_or_undefined']",
+   "fmt": "d"
+  },
+  "hw_p_neg": {
+   "expr": "CS['heat_window_held_out']['cells']['P']['fits_negative']",
+   "fmt": "d"
+  },
+  "hw_p_high": {
+   "expr": "CS['heat_window_held_out']['cells']['P']['fits_above_150']",
+   "fmt": "d"
+  },
+  "hw_vp": {
+   "expr": "CS['heat_window_held_out']['cells']['V-pen']['fits_any_out_of_range_or_undefined']",
+   "fmt": "d"
+  },
+  "hw_vp_und": {
+   "expr": "CS['heat_window_held_out']['cells']['V-pen']['fits_undefined']",
+   "fmt": "d"
+  },
+  "hw_ps": {
+   "expr": "CS['heat_window_held_out']['cells']['P-sign']['fits_any_out_of_range_or_undefined']",
+   "fmt": "d"
+  },
+  "vw_sel_e": {
+   "expr": "round(math.log10(VW['selected_on_development']['multiple_of_lambda']))",
+   "fmt": "d"
+  },
+  "vw_sel_in": {
+   "expr": "VW['selected_on_development']['violating_in_domain']",
+   "fmt": "d"
+  },
+  "vw_sel_R": {
+   "expr": "VW['selected_on_development']['R']",
+   "fmt": "f2"
+  },
+  "vw_sel_lo": {
+   "expr": "VW['selected_on_development']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "vw_sel_hi": {
+   "expr": "VW['selected_on_development']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "h2_ah_fac_lo": {
+   "expr": "1/(max(VD['H2']['H2-'+f+'-A-hard']['R'] for f in ['KS','FG','HS','TC']))",
+   "fmt": "f1"
+  },
+  "h2_ah_fac_hi": {
+   "expr": "1/(min(VD['H2']['H2-'+f+'-A-hard']['R'] for f in ['KS','FG','HS','TC']))",
+   "fmt": "f0"
+  },
+  "vw_dev_v0": {
+   "expr": "VW['development_tuned_weight_from_devcheck']['violating_in_domain']",
+   "fmt": "d"
+  },
+  "open_dev_word": {
+   "expr": "OD['routes']['open file']['development']",
+   "fmt": "word"
+  },
+  "open_pts": {
+   "expr": "OD['points_open']",
+   "fmt": "d"
+  },
+  "free_dev_word": {
+   "expr": "OD['routes']['script from a free source']['development']",
+   "fmt": "word"
+  },
+  "v_fitz": {
+   "expr": "M['environment']['pymupdf']",
+   "fmt": "str"
+  },
+  "v_pil": {
+   "expr": "M['environment']['pillow']",
+   "fmt": "str"
+  },
+  "n_two_train_l": {
+   "expr": "VD['H1']['H1b']['n_materials'] - VD['H1']['H1b']['descriptive']['subgroup_3plus_training_T']['n']",
+   "fmt": "word"
+  },
+  "max_train_word": {
+   "expr": "max(len(DS[k]['temperatures_K']) for k in DS if DS[k]['set'] == 'confirmatory') - 1",
+   "fmt": "word"
+  },
+  "open_conf_word": {
+   "expr": "OD['routes']['open file']['confirmatory']",
+   "fmt": "word"
+  },
+  "free_conf_word": {
+   "expr": "OD['routes']['script from a free source']['confirmatory']",
+   "fmt": "word"
+  },
+  "ps_fits_all": {
+   "expr": "len(PS0+PS1)",
+   "fmt": "d"
+  },
+  "l_kim20_T": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "from one isotherm at 298 K"
+  },
+  "k16_T1": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "heats against uptake at 30 and 100 C (Fig. 5c)"
+  },
+  "k16_T2": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "heats against uptake at 30 and 100 C (Fig. 5c)"
+  },
+  "k18_fig_rh": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "at 40 % RH (seven points per temperature in the window)"
+  },
+  "k18_lo": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "extends the isotherms at 15, 25, 45 and 65 C to 80 to 90 % RH"
+  },
+  "k18_hi": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "extends the isotherms at 15, 25, 45 and 65 C to 80 to 90 % RH"
+  },
+  "k18_rh_lo": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "extends the isotherms at 15, 25, 45 and 65 C to 80 to 90 % RH"
+  },
+  "k18_rh_hi": {
+   "doc": "research/lit_3a_ml.md",
+   "contains": "extends the isotherms at 15, 25, 45 and 65 C to 80 to 90 % RH"
+  },
+  "tg_1": {
+   "doc": "PREREG_P3A.md",
+   "contains": "P: n_henry in {1, 2}, n_coop in {2, 4, 6}, N_adam in {2000, 4000} (12)."
+  },
+  "tg_2": {
+   "doc": "PREREG_P3A.md",
+   "contains": "P: n_henry in {1, 2}, n_coop in {2, 4, 6}, N_adam in {2000, 4000} (12)."
+  },
+  "tg_4": {
+   "doc": "PREREG_P3A.md",
+   "contains": "P: n_henry in {1, 2}, n_coop in {2, 4, 6}, N_adam in {2000, 4000} (12)."
+  },
+  "tg_6": {
+   "doc": "PREREG_P3A.md",
+   "contains": "P: n_henry in {1, 2}, n_coop in {2, 4, 6}, N_adam in {2000, 4000} (12)."
+  },
+  "tg_a1": {
+   "doc": "PREREG_P3A.md",
+   "contains": "P: n_henry in {1, 2}, n_coop in {2, 4, 6}, N_adam in {2000, 4000} (12)."
+  },
+  "tg_a2": {
+   "doc": "PREREG_P3A.md",
+   "contains": "P: n_henry in {1, 2}, n_coop in {2, 4, 6}, N_adam in {2000, 4000} (12)."
+  },
+  "tg_3": {
+   "doc": "PREREG_P3A.md",
+   "contains": "A-hard: n_terms in {3, 4, 6}, N_adam (6)."
+  },
+  "tg_8": {
+   "doc": "PREREG_P3A.md",
+   "contains": "F-hard: hidden in {8, 16}, n_henry, n_coop, N_adam (24)."
+  },
+  "tg_16": {
+   "doc": "PREREG_P3A.md",
+   "contains": "F-hard: hidden in {8, 16}, n_henry, n_coop, N_adam (24)."
+  },
+  "tg_32": {
+   "doc": "PREREG_P3A.md",
+   "contains": "F-none and F-rel: hidden in {16, 32, 64}, depth in {2, 3}, N_adam, l2 in {0, 1e-5, 1e-4} (36)."
+  },
+  "tg_64": {
+   "doc": "PREREG_P3A.md",
+   "contains": "F-none and F-rel: hidden in {16, 32, 64}, depth in {2, 3}, N_adam, l2 in {0, 1e-5, 1e-4} (36)."
+  },
+  "tg_l0": {
+   "doc": "PREREG_P3A.md",
+   "contains": "F-none and F-rel: hidden in {16, 32, 64}, depth in {2, 3}, N_adam, l2 in {0, 1e-5, 1e-4} (36)."
+  },
+  "tg_l1": {
+   "doc": "PREREG_P3A.md",
+   "contains": "F-none and F-rel: hidden in {16, 32, 64}, depth in {2, 3}, N_adam, l2 in {0, 1e-5, 1e-4} (36)."
+  },
+  "tg_l2": {
+   "doc": "PREREG_P3A.md",
+   "contains": "F-none and F-rel: hidden in {16, 32, 64}, depth in {2, 3}, N_adam, l2 in {0, 1e-5, 1e-4} (36)."
+  },
+  "tg_lam2": {
+   "doc": "PREREG_P3A.md",
+   "contains": "tune only lambda in {1e-4, 1e-3, 0.01, 0.1, 1, 10, 100}"
+  },
+  "tg_ns": {
+   "doc": "PREREG_P3A.md",
+   "contains": "tuning fits use 3 seeds (0 to 2)"
+  },
+  "n_lam": {
+   "expr": "len(DBC['V-pen']['all'])",
+   "fmt": "d"
+  },
+  "lam_span": {
+   "expr": "max(DBC['V-pen']['all'].values()) - min(DBC['V-pen']['all'].values())",
+   "fmt": "f2"
+  },
+  "n_supercool": {
+   "expr": "len([k for k in DS if DS[k]['set'] == 'confirmatory' and min(DS[k]['temperatures_K']) - 15 < 273.16])",
+   "fmt": "word"
+  },
+  "supercool_lo": {
+   "expr": "min(min(DS[k]['temperatures_K']) for k in DS if DS[k]['set'] == 'confirmatory' and min(DS[k]['temperatures_K']) - 15 < 273.16)",
+   "fmt": "f0"
+  },
+  "supercool_hi": {
+   "expr": "max(min(DS[k]['temperatures_K']) for k in DS if DS[k]['set'] == 'confirmatory' and min(DS[k]['temperatures_K']) - 15 < 273.16)",
+   "fmt": "f0"
+  },
+  "t_triple": {
+   "doc": "src/p3a/water.py",
+   "contains": "for 273.16 K <= T <= T_C."
+  },
+  "grid_ns": {
+   "doc": "src/p3a/study.py",
+   "contains": "def dense_grid(m: Material, n_s=400, dT=2.5):"
+  },
+  "grid_pmin": {
+   "doc": "src/p3a/study.py",
+   "contains": "Grid G (PREREG 6.2): s from ln(1 Pa) to ln(0.95 p_sat(T));"
+  },
+  "grid_dT": {
+   "doc": "PREREG_P3A.md",
+   "contains": "T_min - 20 K to T_max + 20 K in 2.5 K steps."
+  },
+  "h2s_agree": {
+   "expr": "sum(1 for k in VD['H2'] if VD['H2'][k]['class'] == VD['H2_secondary_state_matched'][k]['class'])",
+   "fmt": "d"
+  },
+  "aq_lo": {
+   "expr": "min(v['A_spread_kJmol'] for v in AQ['per_material'].values() if v['decision'] == 'include')",
+   "fmt": "f3"
+  },
+  "aq_hi": {
+   "expr": "max(v['A_spread_kJmol'] for v in AQ['per_material'].values() if v['decision'] == 'include')",
+   "fmt": "f2"
+  },
+  "aq_med_inc": {
+   "expr": "AQ['median_included']",
+   "fmt": "f3"
+  },
+  "aq_err_lo": {
+   "expr": "min(v['A_error_from_digitisation_kJmol'] for v in AQ['per_material'].values() if v['decision'] == 'include')",
+   "fmt": "f3"
+  },
+  "aq_err_hi": {
+   "expr": "max(v['A_error_from_digitisation_kJmol'] for v in AQ['per_material'].values() if v['decision'] == 'include')",
+   "fmt": "f3"
+  },
+  "aq_med_exc": {
+   "expr": "AQ['median_excluded']",
+   "fmt": "f3"
+  },
+  "aq_n_exc": {
+   "expr": "AQ['n_excluded']",
+   "fmt": "d"
+  },
+  "sub3_h1b": {
+   "expr": "10 ** VD['H1']['H1b']['descriptive']['subgroup_3plus_training_T']['HL_d']",
+   "fmt": "f2"
+  },
+  "sub3_h1c": {
+   "expr": "10 ** VD['H1']['H1c']['descriptive']['subgroup_3plus_training_T']['HL_d']",
+   "fmt": "f2"
+  },
+  "sub3_h1d": {
+   "expr": "10 ** VD['H1']['H1d']['descriptive']['subgroup_3plus_training_T']['HL_d']",
+   "fmt": "f2"
+  },
+  "sub3_h1e": {
+   "expr": "10 ** VD['H1']['H1e']['descriptive']['subgroup_3plus_training_T']['HL_d']",
+   "fmt": "f2"
+  },
+  "x9_vp_col": {
+   "expr": "len([r for r in DSP0+DSP1+DSP2 if r['cell'] == 'V-pen' and r['class'] == 'colloc'])",
+   "fmt": "d"
+  },
+  "x9_vn_col": {
+   "expr": "len([r for r in DSP0+DSP1+DSP2 if r['cell'] == 'V-none' and r['class'] == 'colloc'])",
+   "fmt": "d"
+  },
+  "x9_vp_strip": {
+   "expr": "len([r for r in DSP0+DSP1+DSP2 if r['cell'] in ('V-pen', 'V-none') and r['class'] == 'strip_only'])",
+   "fmt": "word"
+  },
+  "x9_fp_strip": {
+   "expr": "len([r for r in DSP0+DSP1+DSP2 if r['cell'] == 'F-pen' and r['class'] == 'strip_only'])",
+   "fmt": "word"
+  },
+  "x9_ap_strip": {
+   "expr": "len([r for r in DSP0+DSP1+DSP2 if r['cell'] == 'A-pen' and r['class'] == 'strip_only'])",
+   "fmt": "word"
+  },
+  "x9_fn_strip": {
+   "expr": "len([r for r in DSP0+DSP1+DSP2 if r['cell'] == 'F-none' and r['class'] == 'strip_only'])",
+   "fmt": "word"
+  },
+  "x9_n": {
+   "expr": "len(DSP0+DSP1+DSP2)",
+   "fmt": "d"
+  },
+  "x9_p_hi_n": {
+   "expr": "len([r for r in DSP0+DSP1+DSP2 if r['cell'] == 'P' and r['heat_high'] > 0])",
+   "fmt": "word"
+  },
+  "x9_p_hi_sat": {
+   "expr": "len([r for r in DSP0+DSP1+DSP2 if r['cell'] == 'P' and r['heat_high'] > 0 and r['min_qrel_high'] >= 0.5])",
+   "fmt": "word"
+  },
+  "x9_p_hi_satq": {
+   "expr": "min(r['min_qrel_high'] for r in DSP0+DSP1+DSP2 if r['cell'] == 'P' and r['heat_high'] > 0 and r['min_qrel_high'] >= 0.5)",
+   "fmt": "f2"
+  },
+  "x9_p_hi_low_n": {
+   "expr": "len([r for r in DSP0+DSP1+DSP2 if r['cell'] == 'P' and r['heat_high'] > 0 and r['min_qrel_high'] < 0.5])",
+   "fmt": "word"
+  },
+  "x9_p_hi_low_a": {
+   "expr": "min(r['min_qrel_high'] for r in DSP0+DSP1+DSP2 if r['cell'] == 'P' and r['heat_high'] > 0 and r['min_qrel_high'] < 0.5)",
+   "fmt": "f3"
+  },
+  "x9_p_hi_low_b": {
+   "expr": "max(r['min_qrel_high'] for r in DSP0+DSP1+DSP2 if r['cell'] == 'P' and r['heat_high'] > 0 and r['min_qrel_high'] < 0.5)",
+   "fmt": "f3"
+  },
+  "x10_tc_n": {
+   "expr": "TH['summary']['TC']['n_out_of_range']",
+   "fmt": "d"
+  },
+  "x10_tc_in": {
+   "expr": "TH['summary']['TC']['n_out_of_range_in_domain']",
+   "fmt": "d"
+  },
+  "x10_tc_qrel": {
+   "expr": "TH['summary']['TC']['min_qrel_out']",
+   "fmt": "f2"
+  },
+  "x10_tc_frac": {
+   "expr": "100 * TH['summary']['TC']['max_frac_out']",
+   "fmt": "f0"
+  },
+  "x10_ks_hs": {
+   "expr": "TH['summary']['KS']['n_out_of_range'] + TH['summary']['HS']['n_out_of_range']",
+   "fmt": "word"
+  },
+  "sulfo_seed_lo_pct": {
+   "expr": "100*min([r for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'P' and r['task'] == 'E-high' and r['material'].startswith('COF-SO3H')][0]['E_all_seeds'].values())",
+   "fmt": "f1"
+  },
+  "sulfo_seed_hi_pct": {
+   "expr": "int(round(100*max([r for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'P' and r['task'] == 'E-high' and r['material'].startswith('COF-SO3H')][0]['E_all_seeds'].values()), -1))",
+   "fmt": "d"
+  },
+  "sulfo_sel_pct": {
+   "expr": "int(round(100*[r for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'P' and r['task'] == 'E-high' and r['material'].startswith('COF-SO3H')][0]['E']))",
+   "fmt": "d"
+  },
+  "vp_so3h_pct": {
+   "expr": "100*[r for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'V-pen' and r['task'] == 'E-high' and r['material'].startswith('COF-SO3H')][0]['E']",
+   "fmt": "f1"
+  },
+  "ps_so3h_pct": {
+   "expr": "100*DG['P-sign']['COF-SO3H_E-high']['E']",
+   "fmt": "f1"
+  },
+  "ps_so3h_lo_pct": {
+   "expr": "100*min(DG['P-sign']['COF-SO3H_E-high']['E_all_seeds'].values())",
+   "fmt": "f1"
+  },
+  "ps_so3h_hi_pct": {
+   "expr": "int(round(100*max(DG['P-sign']['COF-SO3H_E-high']['E_all_seeds'].values())))",
+   "fmt": "d"
+  },
+  "ps_482_pct": {
+   "expr": "int(round(100*[r for r in (PS0+PS1) if r['task'] == 'E-high' and r['material'].startswith('COF-482')][0]['E']))",
+   "fmt": "d"
+  },
+  "p_482_pct": {
+   "expr": "100*[r for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'P' and r['task'] == 'E-high' and r['material'].startswith('COF-482')][0]['E']",
+   "fmt": "f1"
+  },
+  "e_min_lo_pct": {
+   "expr": "100*min(DX['E_min_by_cell'].values())",
+   "fmt": "f1"
+  },
+  "h1_p_lo": {
+   "expr": "min(VD['H1'][h]['p'] for h in ['H1b','H1c','H1d','H1e'])",
+   "fmt": "f2"
+  },
+  "h1_p_hi": {
+   "expr": "max(VD['H1'][h]['p'] for h in ['H1b','H1c','H1d','H1e'])",
+   "fmt": "f2"
+  },
+  "h2_da_vp_lo": {
+   "expr": "VD['H2']['H2-DA-V-pen']['R_ci95'][0]",
+   "fmt": "f2"
+  },
+  "h2_da_vp_hi": {
+   "expr": "VD['H2']['H2-DA-V-pen']['R_ci95'][1]",
+   "fmt": "f2"
+  },
+  "fit_h": {
+   "expr": "sum(r['seconds'] for r in (CR0+CR1+CR2+CR3))/3600",
+   "fmt": "f1"
+  },
+  "fit_med_s": {
+   "expr": "median([r['seconds'] for r in (CR0+CR1+CR2+CR3)])",
+   "fmt": "f0"
+  },
+  "h3q_p_both": {
+   "expr": "sum(1 for r in (RD0+RD1+RD2) if r['cell'] == 'P' and r['task'] in ('E-high', 'E-low') and (r['heat']['neg_in'] + r['heat']['neg_out']) > 0 and (r['heat']['high_in'] + r['heat']['high_out']) > 0)",
+   "fmt": "d"
+  },
+  "h2_med_ah_2sf": {
+   "expr": "median([x['qst_rmse_kJ'] for x in (H20+H21) if x['cell'] == 'A-hard' and math.isfinite(x['qst_rmse_kJ'])])",
+   "fmt": "f1"
+  },
+  "e_floor_pct": {
+   "doc": "PREREG_P3A.md",
+   "contains": "The floor of E set by digitisation is about 0.003 (log10 E about -2.5)",
+   "scale": 0.01
+  }
+ }
+}

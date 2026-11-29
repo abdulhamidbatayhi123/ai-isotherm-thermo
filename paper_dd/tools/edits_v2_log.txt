@@ -1,0 +1,166 @@
+main	header comment	block
+main	D1 M1 T22 (PDF metadata)	sub
+main	D1 M1 T22 (title)	sub
+main	S34 S39 (ESI note lists the new Notes S5-S6)	sub
+main	D2 M2 (abstract = ABSTRACT_REWRITE version A, with a 'Here we' sentence)	block
+main	M3a M3b M3c M3d S1 S2 S40 S48 T1-T8 A1 A2 A3 A9 B1 B4 (Introduction rewritten: general question first)	block
+main	T8 (no 'free in sign' in the front half)	sub
+main	S40 (one name per set: development materials)	sub
+main	M6 D4 (E in % of q_ref everywhere)	sub
+main	S3 (seeds and failed fits)	sub
+main	S3 (label scheme in the Table 1 caption)	sub
+main	S4 (what the Holm p tests)	sub
+main	S5 (what varies in the power range)	sub
+main	S4 (identical Holm values explained)	sub
+main	S6 (one denominator)	sub
+main	S7 (subgroup estimates hedged)	sub
+main	T15 T18 (hyphenation; one term for the temperature structure)	sub
+main	T18	sub
+main	S8 S9 S10 T10 (H3 paragraph tightened)	block
+main	T10 (redundant parenthesis removed)	sub
+main	S40 (confirmatory materials)	sub
+main	S11 T11 (time stamps unpacked; no '0, 0 and 0')	sub
+main	M4 M5 S12 S13 S14 S39 (heat-range paragraph: arithmetic stated, heats above 150 framed as no model defect; X-10, held-out-T window and loading details moved to ESI Note S6)	block
+main	M6 D4 T21 (Fig. 3 caption: E in %, shorter)	block
+main	S15 S16 S17 T12 (H2 paragraphs)	block
+main	T21 (Fig. 4 caption shortened; family abbreviations in words)	block
+main	T9 (one label for the subsection)	sub
+main	S18 (no over-read of a null)	sub
+main	S19 S36 M6 D4 (seed spread: one parse, E in %, underspecification named)	block
+main	S21 S22 (equivalence vs non-inferiority; unadjusted interval vs Holm)	block
+main	S23 S39 (MOF-801 paragraph halved; scope of the search stated)	block
+main	S25 S40 T19 D7 (first Discussion paragraph without repetition; Paper 1 cited where it fits)	block
+main	S14 (capacity temperature coefficient named)	sub
+main	M6 D4 (E in %)	sub
+main	S26 A1 (scope of the sign constraints; the opposite published choice)	sub
+main	M6 D4 S27 (P-sign: E in %; unanalysed explanation removed)	block
+main	S14	sub
+main	S14	sub
+main	S31 B5? no; S41 T20 (characteristic curve reconciled; monotone envelope defined)	block
+main	S28 (one number per comparison for the F-none heat)	block
+main	S29 S38? (six practices; reference-construction sentence moved to the Introduction)	block
+main	M6 D4 B7 S30 S47 (Limitations: E in %, data scarcity, direction of the exclusion check, model scale)	block
+main	S47 (model scale)	sub
+main	S46 (the confound is inherent)	sub
+main	S9 (Conclusions item 1)	sub
+main	S40	sub
+main	S14 (Conclusions)	sub
+main	S38 (a sentence for readers outside water sorbents)	sub
+main	A8 (pre-registration reference)	sub
+main	S42 S34 (ledger sentence split; list moved to ESI Note S5)	block
+main	S43 (development data sources)	sub
+main	S37 S39 (digitization: details to ESI Note S3; literature digitization theme cited)	block
+main	A5 (approximations of the ideal-gas Clausius-Clapeyron heat)	sub
+main	S14 (alpha_k named and defined)	sub
+main	S14	sub
+main	S46 (any penalty comparator relaxes the class)	sub
+main	S32 (H3 domain defined as the pre-registration does)	sub
+main	S20 (truth-family abbreviations defined)	sub
+main	A4 (calorimetric-source sentence restricted to the data set)	sub
+main	A4	sub
+main	S33 (verdict words of H3 as fixed in advance)	sub
+main	S49 (how the model heat was averaged)	sub
+main	S34 (Analyses added after the verdicts: list moved to ESI Note S5)	block
+main	S24 (step definition kept; first sentence moved to ESI)	sub
+main	D5 M7 (Use of generative AI, Methods: tools, models, how prompted, two examples, figures)	block
+main	S35 A6 A7 (statistics wording; method references)	block
+main	D6 M8 (Data availability: both DOIs, representative open dataset, reviewer access, run time)	block
+main	D5 M7 (Acknowledgements: tools, models, uses, responsibility)	block
+main	refs file	sub
+main	gate: layout constants wrapped in \C{}	suball
+main	gate: layout constants wrapped in \C{}	suball
+main	gate: layout constants wrapped in \C{}	sub
+main	S39 S27 (Discussion: sign of the heat, without repetition; P-sign ratios to Note S6)	block
+main	S39 S5 (inconclusive comparison: repetition removed)	block
+main	S39 S31 S41 T20 (temperature structure: repetition removed)	block
+main	S39 S28 (isosteric heat: repetition removed)	block
+main	S39 (data set variants: detail to Note S6)	block
+main	S39 (seed-spread report and step-position method to Note S5)	block
+main	S39 (Tasks and outcomes: deviation stated once)	sub
+main	S39 (Introduction para 2 condensed)	sub
+main	S39 (Introduction para 2 condensed)	sub
+main	S39 (Introduction para 3 condensed)	sub
+main	S39 S1 (contributions condensed; details stay in Results and Methods)	block
+main	S39 (other models' heat counts referred to the tables)	sub
+main	T21 (Fig. 2 caption for the re-rendered figure: margin line, every cell in b)	block
+main	R2 S39 (Results: summary paragraph removed, it repeats the abstract)	block
+main	R2 S39 (design and run tightened)	block
+main	R2 S39 (H1: power detail kept in the Discussion only; COF/MOF split to Note S6)	block
+main	R2 S39 (H3: refit location detail to Note S6)	block
+main	R2 S39 (penalty-weight refits tightened)	block
+main	R2 S39 (heat-range paragraph tightened; figure description to the caption)	block
+main	R2 S39 (figure detail moved into the Fig. 3 caption)	sub
+main	R2 S39 (absolute errors: list left to Table 2; I-mid and equal-structure extras to Note S6)	block
+main	R2 S39	block
+main	R2 S39 (seed spread: per-model ranges in Table S4)	sub
+main	R2 S39 (Discussion: shape constraints tightened)	block
+main	R2 S39 (Discussion: sign of the heat tightened)	block
+main	R2 S39 (Discussion: inconclusive comparison without repeated numbers)	block
+main	R2 S39 (Discussion: temperature structure tightened)	block
+main	R2 S39 (Discussion: isosteric heat tightened)	block
+main	R2 S39 (Limitations: missed MOF-801 data, detail to Note S6)	sub
+main	R2 S14 (consistent name)	sub
+main	R2 S39 (Limitations: penalty comparator tightened)	sub
+main	R2 S39 (pre-registration: dated ledger entries to Note S5)	sub
+main	R2 S39 (absolute-pressure rationale to Note S7)	sub
+main	R2 S39 (factorial restated once, in Table 1)	sub
+main	R2 S39	sub
+main	R2 S39 (synthetic-truth sentence stated once, in the next subsection)	sub
+main	R2 S39 (descriptive and sensitivity list to Note S7)	block
+main	R2 S39 (Introduction tightened)	sub
+main	R2 S39	sub
+main	R2 S39	sub
+main	R2 S39	sub
+main	R2 (ESI footnote lists Note S7)	sub
+main	R2 S39 (Introduction: water-ML examples condensed)	sub
+main	R2 S39 (Introduction: one classical example fewer)	sub
+main	R2 S39 (Introduction: symbolic-regression cost clause dropped)	sub
+main	R2 S39 (Results H2: failure definition left to Methods)	sub
+main	R2 S39 (exploratory checks tightened)	block
+main	R2 S39 (Methods: calorimetric-source sentences condensed)	sub
+main	R2 S39 (Methods admissibility: prediction stated once)	sub
+main	R2 S39 (Methods digitization condensed)	sub
+main	R2 S39 (Conclusions tightened)	sub
+main	R2 S39	sub
+main	R2 S39 (Limitations: applicability tightened)	sub
+main	R2 S39 (two short descriptive checks merged; detail in Note S6)	block
+main	R2 S39 (neighbouring fields condensed)	sub
+main	R2 S39 (manifest parenthesis condensed)	sub
+main	R2 S39 (statistics: synthetic-world summary condensed; detail in Note S1)	sub
+main	R2 S39 (open question condensed)	sub
+main	R2 S39 (recommendations tightened; all six kept)	block
+main	R2 S39 (exclusions tightened)	sub
+main	R2 S39 (contribution 1 tightened)	sub
+main	R2 S39 (template paragraph tightened)	sub
+main	R2 S39 (software sentence tightened)	sub
+main	R2 S39 (curation sources tightened)	sub
+main	R2 S39 (digitization sentence tightened)	sub
+main	R2 S39 (statistics wording tightened)	sub
+main	R2 S39 (interval assumption tightened)	sub
+main	R2 S39 (SESOI sentence tightened)	sub
+main	R2 S39 (collocation deviation sentence tightened)	sub
+main	R2 S39 (conclusions tail tightened)	sub
+main	R2 S39 (conclusion 5 tightened)	sub
+main	R2 S39 (applicability sentence tightened)	sub
+main	R2 S39 (sample sentence tightened)	sub
+main	R2 S39 (few-temperatures sentence tightened)	sub
+main	R2 Fig1 (caption matches the redrawn panel a)	sub
+esi	D1 T17 T22 (ESI title)	sub
+esi	S34 S39 (contents)	sub
+esi	S32 M4 S33 S44 (Table S3 caption)	sub
+esi	S33 S44 M4	sub
+esi	M4	sub
+esi	T15 (hyphenation)	sub
+esi	S44 (what was counted)	sub
+esi	S39 (digitization method details moved here from Methods)	sub
+esi	S14 (ESI naming)	sub
+esi	S14	sub
+esi	S34 S39 (new Notes S5 and S6)	sub
+esi	S39 (moved here: P-sign against the other models; data set variants; seed-spread report and step method)	sub
+esi	S39 (seed-spread report and step method, moved from Methods)	sub
+esi	R2 S39 (moved from the main text: subgroups, refit locations, I-mid, F-rel, P-K, distance trend, seed ranges)	sub
+esi	R2 S39 (dated ledger entries, from Methods)	sub
+esi	R2 S39 (MOF-801 missed data, detail from the Limitations)	sub
+esi	R2 S39 (new Note S7: methods detail moved from the main text)	sub
+esi	R2 (contents line)	sub
+esi	R2 (contents line)	sub

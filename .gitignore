@@ -7,3 +7,6 @@ data/raw/
 
 # achemso writes a control file next to the document
 paper/tex/acs-*.bib
+paper_dd/*.aux
+paper_dd/*.log
+paper_dd/*.out

@@ -1,0 +1,40 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{newtxtext}
+\usepackage{enumitem}\setlist{nosep}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\pagestyle{empty}
+\begin{document}
+28 November 2026
+
+Prof. Alán Aspuru-Guzik, Editor-in-Chief, \textit{Digital Discovery}, Royal Society of Chemistry
+
+Dear Professor Aspuru-Guzik,
+
+On behalf of both authors, I submit the manuscript "Admissible but not necessarily accurate: hard constraints versus penalties for machine-learned water isotherms extrapolated in temperature" for consideration as a Paper in \textit{Digital Discovery}.
+
+Physical laws can be built into machine-learning models, so that they hold for every parameter value, or added to the training loss as penalties, and which to use is usually argued case by case rather than tested. The choice matters most where a model must extrapolate. Here we test it in a pre-registered benchmark with a fixed equivalence margin and frozen analysis code, on a task where it matters for water sorbents in heat pumps and water harvesters: predicting the water isotherm of a metal--organic or covalent organic framework at a temperature where none was measured. On 13 frameworks, in a factorial design that crosses the shape constraint (none, penalty, hard) with the temperature structure:
+
+\begin{itemize}
+\item the hard constraints never produced a falling or negative isotherm, whereas the penalty model at its accuracy-tuned weight did in 9 of 26 extrapolations; a weight chosen post hoc on separate development materials still left 4;
+\item accuracy could not be separated: against the penalty model the error ratio was 1.10 (95\% confidence interval 0.93--1.65), so a cost above the 25\% margin was not excluded, and characteristic-curve models had the lowest median errors;
+\item the temperature dependence, left free in sign, gave negative isosteric heats in 10 of 26 extrapolations, and with two training temperatures restarts of nearly equal training loss differed in held-out error by more than two orders of magnitude.
+\end{itemize}
+Built-in constraints thus bought guarantees, not detectable accuracy. The lessons that transfer beyond isotherms are a benchmark protocol for constraint strategies (margin and verdict words fixed in advance, synthetic worlds that show which verdicts can fail, a second scorer written separately, admissibility counted on a grid finer than the penalty's collocation points) and six practices for learned models fitted to few conditions.
+
+\textbf{Why \textit{Digital Discovery}.} The paper is first of all a test of how physical knowledge should be built into machine-learning models of chemical data, and of how such a claim can be tested reproducibly. This journal published the Gibbs--Duhem-informed neural networks that later work built into the architecture (Rittig et al., \textit{Digital Discovery}, 2023, \textbf{2}, 1752) and the Gibbs--Helmholtz graph neural network (Sanchez Medina et al., \textit{Digital Discovery}, 2023, \textbf{2}, 781), both cited in the manuscript.
+
+\textbf{Data and code for review.} The frozen pre-registration and its hash manifest, a public ledger of every deviation and of every analysis added after the verdicts, a separately written second scorer, all run records, and a manuscript build that checks every number in the text against its source file are public at github.com/abdulhamidbatayhi123/ai-isotherm-thermo (tag v1.1.7) and archived on Zenodo (version DOI 10.5281/zenodo.24448979; all versions 10.5281/zenodo.24120764). The isotherm point lists whose sources are openly licensed are in the archive; the complete point lists, including those that cannot be redistributed, are uploaded with the submission as a confidential file for the editor, referees and data reviewer.
+
+\textbf{Related manuscripts.} Three manuscripts from the same research programme are under consideration: (1) "Machine-learning surrogates of MOF water-adsorption beds: the coefficient map, not the basis, limits accuracy on unseen materials" (A. Batayhi and H. Cankurt), at \textit{Digital Discovery}, with an earlier version on ChemRxiv (doi:10.26434/chemrxiv.15010365/v1); (2) a manuscript at \textit{Nature Chemical Engineering} (NATCHEMENG-26112686); and (3) "No detectable prediction of water-sorption rate constants from isotherm step position: a pre-registered held-out test", at the \textit{AIChE Journal}. They address different questions, share no results with this manuscript and contribute no code to it; the first is cited twice, as a bed model into which the isosteric heat enters and as a related observation on penalty weights. I will gladly provide copies.
+
+\textbf{Use of generative AI.} In line with the Royal Society of Chemistry's policy, we declare that generative AI tools were used in this work: Claude Code (Anthropic; models Claude Opus 5 and Claude Opus 5.5) and Claude Science (Anthropic; model Claude Opus 5.5), to draft and edit the text, to write, run and check the code of the analysis and the figures (including the second scorer), to check bibliographic records, and to review the pre-registration, the code and the manuscript before submission. No generative image model was used. The first author directed the work and reviewed and edited all output, and both authors take full responsibility for the content. The Methods describe how the tools were used and prompted, the Acknowledgements give the tool details, and the session records can be provided on request.
+
+\textbf{Other declarations.} The manuscript has not been published and is not under consideration elsewhere. It has not been posted on a preprint server, but its full text is part of the public repository and its Zenodo archive. The authors have no conflicts of interest, and the work received no specific funding. If the manuscript is accepted, we intend to publish it open access under the TÜBİTAK ULAKBİM EKUAL agreement with the Royal Society of Chemistry; I am a member of the teaching staff of Yildiz Technical University and submit from my institutional address.
+
+Sincerely,
+
+Assoc. Prof. Dr. Hasan Cankurt (corresponding author), on behalf of Abdulhamid Batayhi and Hasan Cankurt\\
+Department of Food Engineering, Faculty of Chemical and Metallurgical Engineering, Yildiz Technical University, 34220 Istanbul, Türkiye; hasan.cankurt@yildiz.edu.tr
+
+\end{document}

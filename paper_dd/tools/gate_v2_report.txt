@@ -1,0 +1,30 @@
+repository HEAD 7b76e15364faed26199779f0563a977170bcceb8
+inputs identical to v1.1.7 (c5ce7e2): True
+bindings: v1.1.7 476, added 19, removed (no longer used) 31, redefined existing keys 0 []
+G1 bound-number uses 737 over 464 keys; unbound tokens main 0, ESI 0
+keys used in v2 464; also in v1.1.7 445; new presentation keys 19; v1.1.7 keys no longer used 31
+CHANGED BOUND NUMBERS (key reused with a value v1.1.7 never wrote): 0
+   new key e_floor_pct = ['0.3']  <- PREREG_P3A.md
+   new key e_min_lo_pct = ['0.8']  <- 100*min(DX['E_min_by_cell'].values())
+   new key fit_h = ['26.4']  <- sum(r['seconds'] for r in (CR0+CR1+CR2+CR3))/3600
+   new key fit_med_s = ['143']  <- median([r['seconds'] for r in (CR0+CR1+CR2+CR3)])
+   new key h1_p_hi = ['0.41']  <- max(VD['H1'][h]['p'] for h in ['H1b','H1c','H1d','H1e'])
+   new key h1_p_lo = ['0.19']  <- min(VD['H1'][h]['p'] for h in ['H1b','H1c','H1d','H1e'])
+   new key h2_da_vp_hi = ['1.21']  <- VD['H2']['H2-DA-V-pen']['R_ci95'][1]
+   new key h2_da_vp_lo = ['0.77']  <- VD['H2']['H2-DA-V-pen']['R_ci95'][0]
+   new key h2_med_ah_2sf = ['3.1']  <- median([x['qst_rmse_kJ'] for x in (H20+H21) if x['cell'] == 'A-hard' and math.isfinite(x['qst_rmse_kJ'])])
+   new key h3q_p_both = ['2']  <- sum(1 for r in (RD0+RD1+RD2) if r['cell'] == 'P' and r['task'] in ('E-high', 'E-low') and (r['heat']['neg_in'] + r['heat']['neg_out']) > 0 and (r['heat']['high_in'] + r['heat']['high_out']) > 0)
+   new key p_482_pct = ['9.3']  <- 100*[r for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'P' and r['task'] == 'E-high' and r['material'].startswith('COF-482')][0]['E']
+   new key ps_482_pct = ['60']  <- int(round(100*[r for r in (PS0+PS1) if r['task'] == 'E-high' and r['material'].startswith('COF-482')][0]['E']))
+   new key ps_so3h_hi_pct = ['17']  <- int(round(100*max(DG['P-sign']['COF-SO3H_E-high']['E_all_seeds'].values())))
+   new key ps_so3h_lo_pct = ['5.6']  <- 100*min(DG['P-sign']['COF-SO3H_E-high']['E_all_seeds'].values())
+   new key ps_so3h_pct = ['5.6']  <- 100*DG['P-sign']['COF-SO3H_E-high']['E']
+   new key sulfo_seed_hi_pct = ['770']  <- int(round(100*max([r for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'P' and r['task'] == 'E-high' and r['material'].startswith('COF-SO3H')][0]['E_all_seeds'].values()), -1))
+   new key sulfo_seed_lo_pct = ['3.5']  <- 100*min([r for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'P' and r['task'] == 'E-high' and r['material'].startswith('COF-SO3H')][0]['E_all_seeds'].values())
+   new key sulfo_sel_pct = ['404']  <- int(round(100*[r for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'P' and r['task'] == 'E-high' and r['material'].startswith('COF-SO3H')][0]['E']))
+   new key vp_so3h_pct = ['3.4']  <- 100*[r for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'V-pen' and r['task'] == 'E-high' and r['material'].startswith('COF-SO3H')][0]['E']
+   v1.1.7 keys not used in v2: c14_hi, c14_lo, c33_heat_hi, c33_heat_lo, c33_hi, c33_lo, c35_hi, c35_lo, cs_psign, e_floor, e_min_lo, h2_med_ah, h3q_vn_und, h3q_vp_und, iso_med, l_kim20_n, medE_c1, medE_vpen, p_482, ps_482, ps_so3h, ps_so3h_hi, ps_so3h_lo, sulfo_seed_hi, sulfo_seed_lo, sulfo_sel, vp_so3h, vw_dev_v1, vw_dev_v2, vw_dev_v3, vw_out3
+ESI defines Tables S[1, 2, 3, 4, 5, 6, 7, 8, 9], Figs S[1], Notes S[1, 2, 3, 4, 5, 6, 7]
+abstract words (build counter) 249
+
+FAILURES 0

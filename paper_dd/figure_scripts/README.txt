@@ -1,0 +1,1 @@
+Figure scripts of the repository (paper/) adapted for v2 (171 mm, 7 pt; see CHANGELOG_v2.md, Figures). Place in <repo>/paper_v2/ and run with the repository at c5ce7e2, e.g. python paper_v2/fig_verdicts.py results/verdicts.json paper_v2/figures/fig_verdicts. fig_examples.py was patched (E in %) but not run (step held). fig_design.py fails its own layout check at 7 pt (not used).
