@@ -1,5 +1,6 @@
 % Digital Discovery (RSC) resubmission of Paper 3A (ai-isotherm-thermo), version 2 (presentation rewrite of the frozen
-% v1.1.7 study, commit c5ce7e2; built by tools/edits_v2.py from the Phase-1 conversion main_dd.tex). No number changed:
+% v1.1.7 study, commit c5ce7e2; built by tools/edits_v2.py from the Phase-1 conversion main_dd.tex, then revised by hand
+% after three claim reviews, see git log). No number changed:
 % every number is bound to a result file at c5ce7e2 (tools/gate_v2.py). RSC-like single-column layout.
 \documentclass[11pt]{article}
 \usepackage[a4paper,left=20mm,right=20mm,top=22mm,bottom=24mm]{geometry}
@@ -71,8 +72,7 @@ free, and the constrained model's isosteric heat was negative in \V{h3q_p_neg}{1
 (post hoc split of a pre-registered count of \V{h3q_p_any}{14} outside \V{qst_lo}{0}--\V{qst_hi}{150}~kJ\,mol$^{-1}$).
 With two training temperatures, restarts of nearly equal training loss differed in held-out error by more than two
 orders of magnitude in the worst case (post hoc). Built-in constraints thus bought guarantees, not detectable accuracy; the
-results point to the temperature dependence as what to constrain next and, untested here, to more measured
-temperatures.
+results point to the temperature dependence as what to constrain next, and to more measured temperatures (untested).
 \end{abstract}
 \noindent\rule{\linewidth}{\C{0.4}pt}\par
 \linenumbers
@@ -106,7 +106,7 @@ vaporization enthalpy plus $A$\cite{lenzen2019}. Invariance is usually shown by 
 quantitative error, and it is not exact: MOF-303 loses a large part of its capacity between \V{c59_lo}{25} and
 \V{c59_hi}{45}~\textdegree C\cite{hastings2024}. The other route, Langmuir or Sips sites with temperature-dependent parameters fitted to
 isotherms at several temperatures\cite{lenzen2019,siperstein2021}, has its own defects: Sips and Freundlich terms do
-not reduce to Henry's law at zero pressure, their heats diverge at low coverage in their usual forms, with temperature-dependent exponents, and models that all fit the isotherms well disagree on the heat wherever they extrapolate
+not reduce to Henry's law at zero pressure, in their usual forms, with temperature-dependent exponents, their heats diverge at low coverage, and models that all fit the isotherms well disagree on the heat wherever they extrapolate
 beyond the measured loadings\cite{siperstein2021}. Classical density functional theory with PC-SAFT,
 from a single isotherm, extrapolated gas isotherms in MOFs in temperature better than Langmuir or T\'{o}th
 models\cite{mayer2024}.
@@ -155,10 +155,9 @@ enthalpy of vaporization, at far higher thermodynamic consistency; an augmented 
 constraint's consistency over a fixed penalty weight\cite{pavsek2026}. In predicting hydrogen crossover in water
 electrolysers, a network built on Henry's, Fick's and Faraday's laws extrapolated in pressure better than a
 network with soft physics constraints\cite{kim2026apen}. Without constraints, symbolic regression fits stepped water
-isotherms measured at one or more temperatures\cite{haghpanah2023}; in another study, on historical adsorption data sets,
-with zero uptake at zero pressure, a finite Henry slope and monotonicity imposed as hard constraints symbolic
-regression stalled, and it could improve when they were soft, depending on
-the data set\cite{fox2024}. For a neural
+isotherms measured at one or more temperatures\cite{haghpanah2023}; in another study, on historical adsorption data sets, symbolic regression stalled when zero uptake at zero pressure, a
+finite Henry slope and monotonicity were imposed as hard constraints, and could improve when they were soft, depending
+on the data set\cite{fox2024}. For a neural
 interatomic potential, an exact atomization-energy constraint built into the architecture improved some tasks and
 worsened none\cite{zhang2025jcim}. The shape constraint
 (monotonicity, Henry limit) and the temperature structure, which decides how the isotherm moves between temperatures,
@@ -182,7 +181,7 @@ model with van't Hoff affinities. The data are \V{n_conf}{13} real sets of water
 material's highest and lowest temperatures from the others, \V{step_lo}{5} to \V{step_hi}{25}~K beyond the nearest
 training temperature, shorter steps than the swings of the cycles above (Limitations). The design, tests and words of
 every verdict were fixed before any confirmatory fit, including words for a classical model that wins and for models
-equivalent within \V{sesoi_pct}{25}\%. None of the \V{n_conf}{13} materials has a calorimetric water heat, so the heat is tested on
+equivalent within \V{sesoi_pct}{25}\%. Our search found no calorimetric water heat for any of the \V{n_conf}{13} materials, so the heat is tested on
 synthetic truths with exact heats, built on each material's own temperatures and pressures.
 
 The study makes four contributions.
@@ -356,8 +355,7 @@ heats, \V{h3q_p_negin}{9} of them inside the domain, and \V{h3q_p_high}{6} above
 \V{qst_hi}{150}~kJ\,mol$^{-1}$ near saturation is not by itself a defect of the model: for a term whose capacity falls
 with temperature the Clausius--Clapeyron heat contains $RT^{2}\alpha_k q_k/(\partial q/\partial s)$, with
 $q_k = c_k\sigma(g_k(s-\theta_k))$ the uptake of that term (Methods), which grows without bound as the isotherm
-flattens, as the pre-registration anticipated (in four of P's six such fits the heats left the range only near
-saturation; Note~S\snote{6}); the exact heat of a synthetic truth with capacity loss does the same
+flattens, as the pre-registration anticipated (in \W{x9_p_hi_sat}{four} of P's \W{x9_p_hi_n}{six} such fits the heats left the range only near saturation; Note~S\snote{6}); the exact heat of a synthetic truth with capacity loss does the same
 (\V{x10_tc_n}{8} of the \V{n_conf}{13} materials, at loadings of at least \V{x10_tc_qrel}{0.73}~$\qref$; post hoc,
 Note~S\snote{6}). Other models fared no better: F-hard, which shares P's shape constraints, had \V{h3q_fhard_any}{23} fits with
 heats out of range, and V-pen and V-none, whose heats are as free in sign as P's, \V{h3q_vp_any}{12} and \V{h3q_vn_any}{15},
@@ -428,7 +426,7 @@ V-pen; \textbf{b}, against A-hard; \textbf{c}, against F-none.}
 
 \subsection{Descriptive and exploratory analyses}
 
-Everything in this section is descriptive or was specified after the verdicts, as labelled in each part.
+Everything in this section is descriptive or was specified after the verdicts.
 
 \subsubsection*{Absolute errors}
 
@@ -539,8 +537,7 @@ same sign freedom, but their reported seeds happened to extrapolate well there (
 For water in rigid frameworks, whose adsorption is exothermic, $Q_k > \C{0}$ and $\alpha_k \ge \C{0}$ are natural
 constraints that P lacks; with both, every term's affinity and capacity fall with temperature and the heat is positive by
 construction. A recent sorption model makes the opposite choice, keeping its thermodynamic constraints as penalties and
-bringing the temperature dependence in through input features\cite{nooraiepour2026}. Here, P's worst extrapolation came
-from a term with the wrong sign (post hoc). In an exploratory refit with the two sign constraints added and nothing else changed (P-sign; post hoc,
+bringing the temperature dependence in through input features\cite{nooraiepour2026}. Here, P's worst extrapolation came from a term with a negative heat and a capacity rising with temperature (post hoc). In an exploratory refit with the two sign constraints added and nothing else changed (P-sign; post hoc,
 Methods), the COF-SO\ID{\textsubscript{3}}H error fell from $E = \V{sulfo_sel_pct}{404}\%$ to \V{ps_so3h_pct}{5.6}\%
 (all five seeds \V{ps_so3h_lo_pct}{5.6}\% to \V{ps_so3h_hi_pct}{17}\%). P-sign was not better everywhere
 (\V{ps_482_pct}{60}\% against \V{p_482_pct}{9.3}\% for P on COF-482-hydrazide in E-high; heats above
@@ -594,7 +591,7 @@ and \V{h2_ah_fac_lo}{2.4} to \V{h2_ah_fac_hi}{43} times worse elsewhere, because
 enthalpy plus the adsorption potential. P's median heat error per family was \V{h2_p_fam_lo}{0.09} to
 \V{h2_p_fam_hi}{1.45}~kJ\,mol$^{-1}$, including the two families outside its function class. The five truths, however,
 all have positive heats and no capacity that rises with temperature, so the synthetic test could not expose the sign
-freedom behind P's out-of-range heats on the real data, and no calorimetric heat exists for the confirmatory materials.
+freedom behind P's out-of-range heats on the real data, and our search found no calorimetric heat for the confirmatory materials.
 
 \subsection{Recommendations for learned isotherm models}
 
@@ -659,7 +656,7 @@ comparison\cite{pavsek2026}, was not tested.
 (Table~S8); whether the results carry over to networks trained across many materials was not tested.
 \item \emph{Tuning.} The hyperparameters were tuned on development materials, one of which comes from the same
 paper as three confirmatory COFs, so a mild transfer of tuning to those materials cannot be excluded.
-\item \emph{Heat and Henry limit.} No confirmatory material has a calorimetric water heat, so no claim is made that
+\item \emph{Heat and Henry limit.} Our search found no calorimetric water heat for any confirmatory material, so no claim is made that
 any model's heat is closer to the true heat of a real material. The Henry limit cannot be tested on these data,
 because no isotherm reaches the Henry regime, so the finite Henry slope of P is a property of the model, not a
 validated prediction.
@@ -675,9 +672,9 @@ model at its accuracy-tuned weight violated in \V{h3_vpen}{9} of \V{h3_fits}{26}
 \item The accuracy comparison of the hard constraints with the penalty was inconclusive ($R = \V{h1b_R}{1.10}$,
 \V{h1b_lo}{0.93} to \V{h1b_hi}{1.65}): no cost was detected, and a cost larger than the \V{sesoi_pct}{25}\% margin
 was not excluded (pre-registered).
-\item In post hoc refits, the only penalty weight that removed the violations was found on the confirmatory
-materials; chosen on the development materials, it left \V{vw_sel_in}{4} of
-\V{h3_fits}{26} (post hoc). The hard constraints give the guarantee without that choice.
+\item In post hoc refits, the only tested penalty weight that removed the violations, $\C{10}^{\V{vw_e3}{6}}$ times the
+tuned one, was found on the confirmatory materials; the weight that a rule chose on the development materials left
+\V{vw_sel_in}{4} of \V{h3_fits}{26}. The hard constraints give the guarantee without that choice.
 \item The characteristic curves had the lowest median errors (descriptive).
 \item The shape constraints left the temperature dependence free in sign: P's heat
 was negative in \V{h3q_p_neg}{10} of \V{h3_fits}{26} extrapolations (within a pre-registered count of \V{h3q_p_any}{14}
@@ -687,8 +684,8 @@ future pre-registered test.
 These conclusions rest on \V{n_conf}{13} mostly digitized data sets, short temperature steps from two training
 temperatures for most materials and no calorimetric heat found for the confirmatory set; isotherms measured at
 more temperatures would test whether extrapolation improves with them. Beyond water sorbents, the study shows how to test a constraint strategy so that a null result can be
-told apart from an inconclusive one, and it suggests that where a guarantee is wanted, building it into the model need not cost
-detectable accuracy, although a cost larger than the margin was not excluded here.
+told apart from an inconclusive one, and it suggests that where a guarantee is wanted, building it into the model cost no detectable accuracy here, although a cost larger than
+the margin was not excluded.
 
 \section{Methods}
 
@@ -815,7 +812,7 @@ loading and temperature, found by inverting the monotone truth, and the root-mea
 kJ\,mol$^{-1}$. A task fails, and is ranked worst, if any compared heat is undefined or not finite, if fewer than
 \V{h2_min_states}{3} states fall in the window, or if the truth cannot reach the model's loading. The
 \W{n_h2_word}{fifteen} comparisons (\W{n_h2_cells_word}{three} models against P in \W{n_truth_word}{five}
-families) are Holm-corrected as one family. For the MOFs in our data sets (including the seven-point variant) our search
+families) are Holm-corrected as one family. For the MOFs in our data sets, including the variant with seven points per isotherm (Table~S6), our search
 found one verified calorimetric source, DSC measurements on MOF-801 with an integral heat and, under an assumed internal
 energy of the adsorbed water, heats at \V{k16_T1}{30} and \V{k16_T2}{100}~\textdegree C\cite{kim2016}; for COFs it
 found none. Outside the data set, simultaneous calorimetric
@@ -853,18 +850,17 @@ pandas~\V{v_pd}{3.0.3}\cite{mckinney2010}; the digitization used PyMuPDF~\V{v_fi
 Pillow~\V{v_pil}{12.2.0}, and the figures matplotlib~\ID{3.10.9}\cite{hunter2007}. Exact versions are in
 requirements-lock.txt, part of the frozen manifest. 
 
-\paragraph*{Use of generative AI.} The first author used two generative AI tools from Anthropic in this work: Claude
-Code, with the models Claude Opus~\ID{5} and Claude Opus~\ID{5.5}, and Claude Science, with the model Claude
-Opus~\ID{5.5}. They were used to write, run and check the code of the analysis and the figures (including the second
-scorer described under Pre-registration), to draft and edit the text, to check bibliographic records, and to review the
-pre-registration, the code and the manuscript. The prompts were plain-language task instructions from the first author
-and, where one agent handed a task to another, written task briefs, with the files of the repository as working
-context. Two examples are a brief to write a second scorer from the frozen pre-registration text alone, without
-importing the analysis code, and a brief to audit the reference list against the bibliographic records. Code and text
-produced with the tools were committed to the public repository, where the test suite, the freeze-manifest check and
-the manuscript build that checks every number against its source file apply to them. No generative image model was
-used: every figure was drawn by the plotting scripts of the repository from its result files. The session records can
-be provided to the editor on request. The Acknowledgements give the tool details.
+\paragraph*{Use of generative AI.} The first author used generative AI assistants from Anthropic as tools:
+Claude Code (models Claude Opus~\ID{5} and Claude Opus~\ID{5.5}) and Claude Science (model Claude
+Opus~\ID{5.5}). They assisted with writing, running and checking the code of the analysis and the figures, with drafting, language
+editing and checking of the text, and with checking bibliographic records. The prompts were task instructions written by the first author in plain language and, where an assistant passed part
+of a task to another under those instructions, written task briefs, with the files of the repository as context; for example, an
+instruction to write a second scorer from the frozen pre-registration text alone, without importing the analysis
+code (Pre-registration), and an instruction to check every entry of the reference list against its bibliographic
+record. The first author reviewed and edited all code and text produced with the tools; they are in the public repository,
+where the test suite, the freeze-manifest check and the manuscript build that checks every number
+against its source file apply to them. No generative image model was used: every figure was drawn by the plotting
+scripts of the repository from its result files. The Acknowledgements give the tool details.
 
 \subsection{Statistics}
 
@@ -924,25 +920,23 @@ There are no conflicts to declare.
 
 The pre-registration, the freeze manifest with the SHA-256 of every frozen file, the correction ledger, the
 digitization provenance of every source (axis calibration, quality gates and point counts), all run records and all
-results are public at \url{https://github.com/abdulhamidbatayhi123/ai-isotherm-thermo} (tag v\ID{1.1.7}, commit
-\ID{c5ce7e2}) and archived on Zenodo: version~\ID{1.1.7}, used for every result in this article, DOI:
-\ID{10.5281/zenodo.24448979}\cite{zenodo_p3a}; all versions, including
-the latest, DOI: \ID{10.5281/zenodo.24120764}. All code (Python, MIT
+results are public at \url{https://github.com/abdulhamidbatayhi123/ai-isotherm-thermo} (tag v\ID{1.2.0}) and archived on Zenodo: version~\ID{1.2.0}, DOI:
+\ID{10.5281/zenodo.24653066}\cite{zenodo_p3a}, which adds the sources of this article, their figure scripts and the script that checks its numbers, with the results,
+data and analysis code identical to version~\ID{1.1.7} (commit \ID{c5ce7e2}, DOI: \ID{10.5281/zenodo.24448979}); all versions,
+including the latest, DOI: \ID{10.5281/zenodo.24120764}. All code (Python, MIT
 license) is in the same repository and archive, with the exact versions of the fitting packages in
 requirements-lock.txt, the tuned configuration and parameter count of every model in machine-readable files
-(results/dev\_best\_configs.json, results/model\_configs\_params.json), and a manuscript build
-(paper/tex/build\_ms.py and paper/tex/make\_tables.py) that regenerates every table from the archived run
-records and checks every number of the earlier version of this text, which is in the same archive, against its source
-file, without refitting (the sources of this article and the script that checks its numbers against the same files
-will be in the version deposited at acceptance); a full confirmatory rerun takes about
+(results/dev\_best\_configs.json, results/model\_configs\_params.json), a table build
+(paper/tex/make\_tables.py) that regenerates every table from the archived run records, and a check
+(paper\_dd/tools/gate\_v\ID{2}.py) of every number in this article against its source file, without refitting; the
+README gives a reviewer path; a full confirmatory rerun takes about
 \V{fit_h}{26.4}~h of recorded fit time (median \V{fit_med_s}{143}~s per run record).
 
 \emph{Representative open dataset.} The isotherm data are third-party data, and their availability follows the
 license of each source (data/open/README.md). The point lists of the \W{open_conf_word}{six} confirmatory materials and
 the \W{open_dev_word}{one} development material whose sources are published under CC BY~\ID{4.0} are in the repository
-and archive (data/open, \V{open_pts}{496} points, copied unchanged from the data set used, with attribution); every model fit,
-violation count and heat test of this article can be run on them with the archived code. With the scripts described
-below, all but one of the \V{n_conf}{13} confirmatory materials can be reproduced without a subscription.
+and archive (data/open, \V{open_pts}{496} points, copied unchanged from the data set used, with attribution); the archived model, fitting and scoring code (src/p3a) applies to them unchanged. With the scripts described below,
+the point lists of all but one of the \V{n_conf}{13} confirmatory materials can be obtained without a subscription.
 
 \emph{Restricted data.} For \W{free_conf_word}{six} further confirmatory and \W{free_dev_word}{three} development
 materials the repository's scripts extract the points from freely available sources: records of the NIST/ARPA-E
@@ -957,14 +951,12 @@ editor, referees and data reviewer as a confidential file uploaded with the subm
 
 This work received no specific funding.
 
-\emph{Use of generative AI tools.} During this work the first author used Claude Code (Anthropic; models Claude
-Opus~\ID{5} and Claude Opus~\ID{5.5}) and Claude Science (Anthropic; model Claude Opus~\ID{5.5}) as tools (i) to draft and
-language-edit the manuscript, the ESI and the cover letter (all sections); (ii) to write, run and check the code of the
-analysis and the figures, including the second scorer used to cross-check the analysis; (iii) to check bibliographic
-records; and (iv) to review the pre-registration, the code and the manuscript before submission (analyses added after the verdicts, including those
-prompted by these internal reviews, are listed in Note~S\snote{5}). No generative image model was used. The first author designed
-the study, made every scientific decision, and reviewed and edited all content produced with these tools; the numbers in the text are checked against their source files by the repository's
-manuscript build. The AI tools are not authors; both authors take full responsibility for the content of the article.
+\emph{Use of generative AI tools.} During the preparation of this work the first author used Claude Code
+(Anthropic; models Claude Opus~\ID{5} and Claude Opus~\ID{5.5}) and Claude Science (Anthropic; model
+Claude Opus~\ID{5.5}) as tools to assist with writing, running and checking code, with drafting, language editing and checking of the
+manuscript, the ESI and the cover letter, and with checking bibliographic records. The first author designed the
+study, made every scientific decision, and reviewed and edited all content. The AI tools are not authors; the
+authors take full responsibility for the content of this publication.
 
 {\raggedright
 \input{refs_main_v2.tex}

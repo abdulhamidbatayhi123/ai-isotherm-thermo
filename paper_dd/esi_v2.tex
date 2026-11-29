@@ -1,5 +1,5 @@
 % Paper 3A Electronic Supplementary Information (ESI), Digital Discovery (RSC) draft, converted by tools/make_dd.py
-% from the JCIM v1.1.7 si.tex (sha256 ce15ba37d16bb055b70675e1bcf887f268041bd9b17743cb1b41558a61ea9fa7). Numbers as in v1.1.7; text revised for Digital Discovery (tools/edits_v2_log.txt); A4; RSC-style references.
+% from the JCIM v1.1.7 si.tex (sha256 ce15ba37d16bb055b70675e1bcf887f268041bd9b17743cb1b41558a61ea9fa7). Numbers as in v1.1.7; text revised for Digital Discovery (tools/edits_v2_log.txt, then by hand after claim reviews, see git log); A4; RSC-style references.
 \documentclass[11pt]{article}
 \usepackage[a4paper,margin=20mm]{geometry}
 \usepackage[T1]{fontenc}
@@ -373,7 +373,8 @@ at the reported seed was non-zero on its collocation points (not recorded in the
 \section*{Note~S\snote{5}: Analyses added after the verdicts}
 
 The following were specified only after the confirmatory verdicts were known and are listed in the correction ledger
-(each is labelled post hoc where it is reported, in the main text or in Note~S\snote{6}):
+(each is marked as post hoc, exploratory or added after the verdicts where it is reported, in the main text or in the
+ESI):
 \begin{itemize}
 \item X-1: the form of the seed-spread report and two exploratory checks of the primary comparison;
 \item X-2: the code of the declared interpolation comparisons and of the step-position error;
@@ -440,8 +441,8 @@ P, the characteristic curve was more accurate on the COFs ($R = \V{cls_h1c_cof}{
 (\V{cls_h1c_mof}{0.69}), and the generic network and C1 were also relatively more accurate on the COFs (Table~S7);
 these subgroup estimates have no intervals, and class is confounded with source paper.
 
-\paragraph{Where the violations lie (post hoc, X-9).} Of the violating fits, \W{x9_vp_strip}{zero} of V-pen's and none of V-none's violated
-only beyond the penalized range; only \W{x9_fp_strip}{one} fit of F-pen, \W{x9_ap_strip}{one} of A-pen and
+\paragraph{Where the violations lie (post hoc, X-9).} Of the violating fits of V-pen and V-none, \W{x9_vp_strip}{zero} violated only beyond the collocation range; of the other
+models, only \W{x9_fp_strip}{one} fit of F-pen, \W{x9_ap_strip}{one} of A-pen and
 \W{x9_fn_strip}{one} of F-none did.
 
 \paragraph{Interpolation and further descriptive comparisons.} In I-mid (descriptive and unadjusted, with code written
@@ -452,8 +453,8 @@ after the verdicts) P and V-pen were equivalent within the \V{sesoi_pct}{25}\% m
 (\V{dfr_lo}{0.70} to \V{dfr_hi}{1.89}); on Mg-SU-102, the one material with enough temperatures for the Kirchhoff
 variant, P's error was \V{pk_R}{0.74} times that of P-K. The per-material differences showed no clear trend with the
 distance of the held-out temperature from the training temperatures (Spearman correlations \V{rho_lo}{-0.16} to
-\V{rho_hi}{0.26} across the four comparisons, $n = \V{n_conf}{13}$). The median seed range was \V{seed_vh_lo}{0.01} to
-\V{seed_vh_hi}{0.13} decades for the other models with a van't Hoff or characteristic-curve structure fitted to every material
+\V{rho_hi}{0.26} across the four comparisons, $n = \V{n_conf}{13}$). The median seed range was \V{seed_p}{0.04} decades for P, \V{seed_vh_lo}{0.01} to \V{seed_vh_hi}{0.13} decades for the other van't Hoff and
+characteristic-curve models fitted to every material
 (P-K, fitted to Mg-SU-102 alone, is in Table~S4) and \V{seed_f_lo}{0.18} to \V{seed_f_hi}{0.67} decades for the free networks (Table~S4).
 
 \paragraph{P-sign against the other models (exploratory, X-6).} P-sign's error relative to V-pen was

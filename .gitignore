@@ -10,5 +10,3 @@ paper/tex/acs-*.bib
 paper_dd/*.aux
 paper_dd/*.log
 paper_dd/*.out
-paper_dd/*.pdf
-paper_dd/cover_letter/*.pdf

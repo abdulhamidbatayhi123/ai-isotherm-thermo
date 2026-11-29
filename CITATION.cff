@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: >-
-  Code, results and pre-registration for: Hard Constraints or Penalties? Temperature Extrapolation of MOF and COF Water Isotherms
+  Code, results and pre-registration for: Admissible but not necessarily accurate: hard constraints versus penalties for machine-learned water isotherms extrapolated in temperature
 message: If you use this software or its results, please cite it.
 type: software
 authors:
@@ -11,8 +11,8 @@ authors:
     affiliation: >-
       Yildiz Technical University, Faculty of Mechanical Engineering,
       Department of Mechatronics Engineering, Istanbul, Türkiye
-version: v1.1.7
-doi: 10.5281/zenodo.24448979
+version: v1.2.0
+doi: 10.5281/zenodo.24653066
 repository-code: "https://github.com/abdulhamidbatayhi123/ai-isotherm-thermo"
 license: MIT
 abstract: >-

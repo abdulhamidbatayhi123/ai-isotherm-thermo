@@ -28,7 +28,7 @@ NEW = {
  "daw2020": "A. Daw, R. Q. Thomas, C. C. Carey, J. S. Read, A. P. Appling and A. Karpatne, Physics-guided architecture (PGA) of neural networks for quantifying uncertainty in lake temperature modeling, in \\textit{Proceedings of the 2020 SIAM International Conference on Data Mining}, SIAM, \\textbf{2020}, pp. 532--540, DOI: 10.1137/1.9781611976236.60.",
  "demsar2006": "J. Dem\\v{s}ar, \\textit{J. Mach. Learn. Res.}, \\textbf{2006}, \\textit{7}, 1--30.",
  "holm1979": "S. Holm, \\textit{Scand. J. Stat.}, \\textbf{1979}, \\textit{6}, 65--70.",
- "damour2022": "A. D'Amour, K. Heller, D. Moldovan, B. Adlam, B. Alipanahi, A. Beutel, C. Chen, J. Deaton, J. Eisenstein, M. D. Hoffman, F. Hormozdiari, N. Houlsby, S. Hou, G. Jerfel, A. Karthikesalingam, M. Lucic, Y. Ma, C. McLean, D. Mincu, A. Mitani, A. Montanari, Z. Nado, V. Natarajan, C. Nielson, T. F. Osborne, R. Raman, K. Ramasamy, R. Sayres, J. Schrouff, M. Seneviratne, S. Sequeira, H. Suresh, V. Veitch, M. Vladymyrov, X. Wang, K. Webster, S. Yadlowsky, T. Yun, X. Zhai and D. Sculley, \\textit{J. Mach. Learn. Res.}, \\textbf{2022}, \\textit{23}, 226, arXiv:2011.03395."
+ "damour2022": "A. D'Amour, K. Heller, D. Moldovan, B. Adlam, B. Alipanahi, A. Beutel, C. Chen, J. Deaton, J. Eisenstein, M. D. Hoffman, F. Hormozdiari, N. Houlsby, S. Hou, G. Jerfel, A. Karthikesalingam, M. Lucic, Y. Ma, C. McLean, D. Mincu, A. Mitani, A. Montanari, Z. Nado, V. Natarajan, C. Nielson, T. F. Osborne, R. Raman, K. Ramasamy, R. Sayres, J. Schrouff, M. Seneviratne, S. Sequeira, H. Suresh, V. Veitch, M. Vladymyrov, X. Wang, K. Webster, S. Yadlowsky, T. Yun, X. Zhai and D. Sculley, \\textit{J. Mach. Learn. Res.}, \\textbf{2022}, \\textit{23}, 1--61, arXiv:2011.03395."
 }
 
 VERIFIED = {

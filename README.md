@@ -1,7 +1,6 @@
-# Hard constraints or penalties? Temperature extrapolation of MOF and COF water isotherms
+# Admissible but not necessarily accurate: hard constraints versus penalties for machine-learned water isotherms extrapolated in temperature
 
-Code, results and pre-registration for the manuscript "Hard Constraints or Penalties? Temperature Extrapolation of MOF and COF Water Isotherms" (A. Batayhi and H. Cankurt, submitted to the Journal of Chemical Information and
-Modeling). Archived at doi:10.5281/zenodo.24448979. Paper 3A of a research program on machine learning and physics
+Code, results and pre-registration for the manuscript "Admissible but not necessarily accurate: hard constraints versus penalties for machine-learned water isotherms extrapolated in temperature" (A. Batayhi and H. Cankurt, submitted to Digital Discovery). An earlier version of the text was titled "Hard Constraints or Penalties? Temperature Extrapolation of MOF and COF Water Isotherms" (v1.1.7); the results are unchanged. Archived at doi:10.5281/zenodo.24653066 (this version) and doi:10.5281/zenodo.24448979 (v1.1.7, same results); all versions: doi:10.5281/zenodo.24120764. Paper 3A of a research program on machine learning and physics
 for water sorption in metal-organic frameworks (MOFs) and covalent organic frameworks (COFs); Paper 1 is at
 github.com/abdulhamidbatayhi123/ai-mof-cof-dynamics, Paper 2 at github.com/abdulhamidbatayhi123/ai-kinetics-discoverability.
 
@@ -25,11 +24,11 @@ Numbers: `results/verdicts.json`, `results/vpen_weight_summary.json` and the fil
 | Path | What it is |
 |---|---|
 | `PREREG_P3A.md`, `FREEZE_MANIFEST.json` | the frozen pre-registration (tag `prereg-p3a-freeze`, commit 53cbc39) and the SHA-256 of every frozen file |
-| `CORRECTIONS_P3A.md` | the public ledger: defects found before the freeze (P3A-1..25) and every analysis added after the verdicts (X-1..X-8) |
+| `CORRECTIONS_P3A.md` | the public ledger: defects found before the freeze (P3A-1..25) and every analysis added after the verdicts (X-1..X-10) |
 | `src/p3a/` | models, fitting, thermodynamic evaluators, scoring |
 | `scripts/run_confirmatory.py`, `scripts/run_synthetic_h2.py` | the frozen confirmatory runs (they refuse to run if a frozen file changed) |
 | `scripts/analyse.py`, `scripts/independent/cs_scorer.py` | the frozen analysis and the separately written second scorer |
-| `scripts/descriptive_*.py`, `refit_diagnostics.py`, `step_position.py`, `explore_p_signs.py`, `explore_vpen_weight.py`, `analyse_vpen_weight.py`, `isostere_baseline.py`, `heat_window_real.py`, `cell_summary.py`, `diag_summary.py`, `sens_verdicts_sharded.py` | post-verdict descriptive and exploratory analyses (ledger X-1..X-8) |
+| `scripts/descriptive_*.py`, `refit_diagnostics.py`, `step_position.py`, `explore_p_signs.py`, `explore_vpen_weight.py`, `analyse_vpen_weight.py`, `domain_split.py`, `truth_heat_range.py`, `isostere_baseline.py`, `heat_window_real.py`, `cell_summary.py`, `diag_summary.py`, `sens_verdicts_sharded.py` | post-verdict descriptive and exploratory analyses (ledger X-1..X-8) |
 | `scripts/launch/` | the command files that started the long runs (see its README) |
 | `results/`, `logs/` | every run record and every result file |
 | `paper/` | figure scripts (`fig_*.py`, provenance in `paper/figures/*.prov.json`), the manuscript and SI sources and their build (`paper/tex/build_ms.py`), submission files |
@@ -48,5 +47,29 @@ Numbers: `results/verdicts.json`, `results/vpen_weight_summary.json` and the fil
   `paper/fig_*.py`; the tables by `paper/tex/make_tables.py`.
 - Manuscript: `python paper/tex/build_ms.py --final` (needs the `tectonic` LaTeX engine on PATH, or `TECTONIC` set to
   it) compiles the article and the SI and checks every number in the text against its source file.
+
+## Reviewer path (Digital Discovery)
+
+All commands from the repository root, Python 3.12 with `requirements-lock.txt`, `PYTHONPATH=src;scripts` (Windows) or
+`src:scripts` (Linux/macOS).
+
+1. Recompute the verdicts from the run records with the frozen analysis code (about 5 min):
+   `python scripts/analyse.py` (reads the sharded run records; `results/verdicts.json` must not change: `git diff results/verdicts.json`).
+2. Regenerate every table from the run records (no refitting): `python paper/tex/make_tables.py --check` (exit 0 means
+   every `tab_*.tex` equals the committed file; the Digital Discovery sources in `paper_dd/` use the same tables).
+3. Check every number in the Digital Discovery text against its source file: `python paper_dd/tools/gate_v2.py .`
+   (0 failures expected; it also confirms that the results, data and analysis code (src/, scripts/) are identical to
+   v1.1.7, commit c5ce7e2; run it in a git clone of the repository, not in the Zenodo zip, because it compares against
+   that commit).
+4. Build the Digital Discovery PDFs: in `paper_dd/`, `tectonic -X compile main_v2.tex` and `esi_v2.tex`; the
+   figures are drawn by `paper_dd/figure_scripts/*.py` from the result files.
+5. Full confirmatory rerun: in a fresh clone, with the full data set in place (step 6; the scripts refuse to run
+   unless `data/raw/dataset/isotherms.csv` matches the freeze manifest), move `results/confirmatory_runs.shard*.jsonl`
+   and `results/synthetic_h2.shard*.jsonl` aside, then run `python scripts/run_confirmatory.py --shard k/4` for
+   k = 0..3 (see `scripts/launch/`) and `python scripts/run_synthetic_h2.py`; the confirmatory fits took about 26 h of
+   recorded fit time on one CPU core (432 run records).
+6. Point lists that cannot be redistributed: rebuilt by the scripts named in `data/open/README.md`; the SHA-256 of
+   the full data set is in `FREEZE_MANIFEST.json`. For peer review they are in the confidential file uploaded with the
+   submission.
 
 Licence: MIT for code. Third-party data keep their own licences (see `data/INVENTORY.md`).

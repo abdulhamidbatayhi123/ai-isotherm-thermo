@@ -1,7 +1,7 @@
-repository HEAD 845919fdf85dbce7b13c4f23909fb99ebd2f4de7
+repository HEAD 8da44add099c8c756ea2e5106160cd7d50533968
 inputs identical to v1.1.7 (c5ce7e2): True
 bindings: v1.1.7 476, added 19, removed (no longer used) 31, redefined existing keys 0 []
-G1 bound-number uses 741 over 464 keys; unbound tokens main 0, ESI 0
+G1 bound-number uses 745 over 464 keys; unbound tokens main 0, ESI 0
 keys used in v2 464; also in v1.1.7 445; new presentation keys 19; v1.1.7 keys no longer used 31
 CHANGED BOUND NUMBERS (key reused with a value v1.1.7 never wrote): 0
    new key e_floor_pct = ['0.3']  <- PREREG_P3A.md
@@ -25,6 +25,6 @@ CHANGED BOUND NUMBERS (key reused with a value v1.1.7 never wrote): 0
    new key vp_so3h_pct = ['3.4']  <- 100*[r for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'V-pen' and r['task'] == 'E-high' and r['material'].startswith('COF-SO3H')][0]['E']
    v1.1.7 keys not used in v2: c14_hi, c14_lo, c33_heat_hi, c33_heat_lo, c33_hi, c33_lo, c35_hi, c35_lo, cs_psign, e_floor, e_min_lo, h2_med_ah, h3q_vn_und, h3q_vp_und, iso_med, l_kim20_n, medE_c1, medE_vpen, p_482, ps_482, ps_so3h, ps_so3h_hi, ps_so3h_lo, sulfo_seed_hi, sulfo_seed_lo, sulfo_sel, vp_so3h, vw_dev_v1, vw_dev_v2, vw_dev_v3, vw_out3
 ESI defines Tables S[1, 2, 3, 4, 5, 6, 7, 8, 9], Figs S[1], Notes S[1, 2, 3, 4, 5, 6, 7]
-abstract words (build counter) 250
+abstract words (build counter) 249
 
 FAILURES 0

@@ -30,7 +30,7 @@ head = subprocess.run(["git", "-C", REPO, "rev-parse", "HEAD"], capture_output=T
 say(f"repository HEAD {head}")
 _d = subprocess.run(["git", "-C", REPO, "diff", "--quiet", "c5ce7e2", "--", "results", "data", "src", "scripts",
                     "PREREG_P3A.md", "paper/tex/bindings.json", "paper/tex/build_ms.py", "paper/tex/main.tex",
-                    "paper/tex/si.tex"]).returncode
+                    "paper/tex/si.tex", ":!scripts/zenodo_draft_p3a.py"]).returncode  # the Zenodo metadata script is not an input
 say(f"inputs identical to v1.1.7 (c5ce7e2): {_d == 0}")
 if _d != 0:
     say("FAIL: results/data/code/v1.1.7 sources differ from c5ce7e2"); sys.exit(1)
