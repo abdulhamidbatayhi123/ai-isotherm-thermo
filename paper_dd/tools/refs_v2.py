@@ -24,6 +24,9 @@ NEW = {
  "park2017": "J. Park, J. D. Howe and D. S. Sholl, \\textit{Chem. Mater.}, \\textbf{2017}, \\textit{29}, 10487--10495, DOI: 10.1021/acs.chemmater.7b04287.",
  "aif2026": "S. Ravichandran, J. D. Evans, D. W. Siderius, S. Kaskel, L. Vanduyfhuys and V. Van Speybroeck, \\textit{Digital Discovery}, \\textbf{2026}, \\textit{5}, 5157--5175, DOI: 10.1039/d6dd00699j.",
  "nooraiepour2026": "M. Nooraiepour, M. Masoudi, Z. Song and H. Hellevang, \\textit{ACS Omega}, \\textbf{2026}, \\textit{11}, 70917--70951, DOI: 10.1021/acsomega.6c08678.",
+ "bering1972": "B. P. Bering, M. M. Dubinin and V. V. Serpinskii, \\textit{Bull. Acad. Sci. USSR, Div. Chem. Sci.}, \\textbf{1972}, \\textit{21}, 384--386, DOI: 10.1007/BF00857806.",
+ "mondello2026": "A. Mondello, G. Barletta, L. Lavagna, M. Fasano, M. Pavese and E. Chiavazzo, High-throughput Bayesian optimization of cement-salt hydrates composites for seasonal thermochemical energy storage, \\textit{arXiv}, \\textbf{2026}, preprint, arXiv:2605.19494, DOI: 10.48550/arXiv.2605.19494.",
+ "nooraiepour2026arxiv": "M. Nooraiepour, M. Masoudi, Z. Song and H. Hellevang, Physics-informed neural networks for predicting hydrogen sorption in geological formations: thermodynamically constrained deep learning integrating classical adsorption theory, \\textit{arXiv}, \\textbf{2026}, preprint, arXiv:2603.28328, DOI: 10.48550/arXiv.2603.28328.",
  "huan2026": "D. Huan, C. Gu, Y. Gu, B. Shen, R. Hou, J. Zhong, Y. Pan and W. Xing, \\textit{AIChE J.}, \\textbf{2026}, e70680, DOI: 10.1002/aic.70680.",
  "daw2020": "A. Daw, R. Q. Thomas, C. C. Carey, J. S. Read, A. P. Appling and A. Karpatne, Physics-guided architecture (PGA) of neural networks for quantifying uncertainty in lake temperature modeling, in \\textit{Proceedings of the 2020 SIAM International Conference on Data Mining}, SIAM, \\textbf{2020}, pp. 532--540, DOI: 10.1137/1.9781611976236.60.",
  "demsar2006": "J. Dem\\v{s}ar, \\textit{J. Mach. Learn. Res.}, \\textbf{2006}, \\textit{7}, 1--30.",
@@ -48,6 +51,9 @@ VERIFIED = {
  "holm1979": "OpenAlex (Scand. J. Stat. 6, 65-70; JSTOR 4615733; no Crossref DOI) + abstract",
  "damour2022": "jmlr.org v23 listing (226):1-61, 2022, 40 authors + abstract page; arXiv 2011.03395 (40 authors)",
  "nooraiepour2026": "Crossref (vol 11, pp 70917-70951) + abstract (metadata fix, REF_AUDIT_DD)",
+ "bering1972": "Crossref + conclusions paragraph on the Springer page (2026-12-26 metadata; conclusions read earlier, research/lit_3a_classical.md C18)",
+ "mondello2026": "arXiv HTML full text, Supplementary Section S4 (2026-12-26)",
+ "nooraiepour2026arxiv": "arXiv HTML full text, passage on soft penalties (2026-12-26)",
  "huan2026": "Crossref (article e70680, no volume) (metadata fix, REF_AUDIT_DD)"
 }
 

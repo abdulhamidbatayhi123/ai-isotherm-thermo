@@ -57,22 +57,22 @@ by the publisher].}
 \noindent\rule{\linewidth}{\C{0.4}pt}
 
 \begin{abstract}
-Physical laws can be built into machine-learning models, holding for every parameter value, or added to the
-training loss as penalties. Which to use remains open, and it matters especially when a model must extrapolate. Here we
-compare the two in a pre-registered benchmark with a fixed equivalence margin and frozen analysis code. Learned and
-classical models of water isotherms of \V{n_conf}{13} metal-organic and covalent organic frameworks predicted the
-isotherm at the highest or lowest measured temperature, \V{step_lo}{5}--\V{step_hi}{25}~K outside the training range.
-A potential-based model, monotone by construction, never predicted falling or negative uptake. Its penalty-trained
-counterpart did in \V{h3_vpen}{9} of \V{h3_fits}{26} extrapolations at its accuracy-tuned weight, and in
-\V{vw_sel_in}{4} at a weight chosen post hoc on separate development materials. Accuracy could not be separated
-from that of the penalty model (error ratio \V{h1b_R}{1.10}, \V{ci_main}{95}\% confidence interval
-\V{h1b_lo}{0.93}--\V{h1b_hi}{1.65}) or of three other comparators; a cost above the \V{sesoi_pct}{25}\% margin was not
-excluded. Characteristic-curve models had the lowest median errors (descriptive). The temperature dependence was left
-free, and the constrained model's isosteric heat was negative in \V{h3q_p_neg}{10} of \V{h3_fits}{26} extrapolations
-(post hoc split of a pre-registered count of \V{h3q_p_any}{14} outside \V{qst_lo}{0}--\V{qst_hi}{150}~kJ\,mol$^{-1}$).
-With two training temperatures, restarts of nearly equal training loss differed in held-out error by more than two
-orders of magnitude in the worst case (post hoc). Built-in constraints thus bought guarantees, not detectable accuracy; the
-results point to the temperature dependence as what to constrain next, and to more measured temperatures (untested).
+Physical laws can be built into machine-learning models or added to the training loss as penalties. Which works better
+when a model must extrapolate remains open. Here we compare the two in a pre-registered benchmark with a fixed
+equivalence margin. Learned and classical models, each fitted to one of \V{n_conf}{13} metal-organic and covalent organic
+frameworks, predicted its water isotherm at the highest or lowest measured temperature,
+\V{step_lo}{5}--\V{step_hi}{25}~K outside the training range. A potential-based mixture model, monotone by construction,
+never predicted falling or negative uptake; its penalty-trained counterpart did in \V{h3_vpen}{9} of \V{h3_fits}{26}
+extrapolations at its accuracy-tuned weight, and in \V{vw_sel_in}{4} at a weight chosen post hoc on separate development
+materials. The guarantee does not need a new model: a classical dual-site Sips model, also monotone by construction, had
+no violation either. Accuracy could not be separated: the error ratio was \V{h1b_R}{1.10} (\V{ci_main}{95}\% confidence
+interval \V{h1b_lo}{0.93}--\V{h1b_hi}{1.65}) against the penalty model and \V{h1e_R}{1.23}
+(\V{h1e_lo}{0.92}--\V{h1e_hi}{1.96}) against Sips, so a cost above the \V{sesoi_pct}{25}\% margin was not excluded.
+Characteristic-curve models had the lowest median errors (descriptive). Shape constraints leave the temperature
+dependence free: the constrained model's isosteric heat was negative in \V{h3q_p_neg}{10} of \V{h3_fits}{26}
+extrapolations, and on one material, restarts with training losses within \V{so3h_loss_spread}{9}\% of each other gave
+held-out errors from \V{sulfo_seed_lo_pct}{3.5}\% to \V{sulfo_seed_hi_pct}{770}\% of the largest uptake (both post hoc).
+Monotonicity is thus easy to guarantee; the results point to the temperature dependence as what to constrain next.
 \end{abstract}
 \noindent\rule{\linewidth}{\C{0.4}pt}\par
 \linenumbers
@@ -102,8 +102,11 @@ contributed to large discrepancies between laboratories\cite{heinselman2026}. Tw
 temperature models are common. In the characteristic curve, the uptake is a function of the adsorption potential
 $A = RT\ln(p_{\mathrm{sat}}/p)$, the isotherms of all temperatures are expected to fall on one curve, and that curve
 is used to model cycles\cite{liu2020}; within this approach, in its simplest form, the isosteric heat is the
-vaporization enthalpy plus $A$\cite{lenzen2019}. Invariance is usually shown by overlaying curves, without a
-quantitative error, and it is not exact: MOF-303 loses a large part of its capacity between \V{c59_lo}{25} and
+vaporization enthalpy plus $A$\cite{lenzen2019}. Early work on the theory had already examined the error of assuming invariance and concluded that, although many systems
+violate it, calculations that postulate it can still give satisfactory results\cite{bering1972}. Today invariance is
+usually shown by overlaying curves, without a quantitative error; a study of cement--salt composites is an exception
+that compared curves extrapolated to a higher temperature with measured points\cite{mondello2026}. The invariance is not
+exact: MOF-303 loses a large part of its capacity between \V{c59_lo}{25} and
 \V{c59_hi}{45}~\textdegree C\cite{hastings2024}. The other route, Langmuir or Sips sites with temperature-dependent parameters fitted to
 isotherms at several temperatures\cite{lenzen2019,siperstein2021}, has its own defects: Sips and Freundlich terms do
 not reduce to Henry's law at zero pressure, in their usual forms, with temperature-dependent exponents, their heats diverge at low coverage, and models that all fit the isotherms well disagree on the heat wherever they extrapolate
@@ -123,7 +126,10 @@ independently learned heat through an integrated Clausius--Clapeyron step\cite{d
 for propylene/propane separation in MOFs is reported to extrapolate well\cite{huan2026}. Where physics is imposed on the isotherm itself, it often enters as a
 penalty. A network for hydrogen sorption adds monotonicity as a weighted loss term and reports \V{l02_sat}{98.6}\%
 monotonicity satisfaction, so \V{l02_viol}{1.4}\% of held-out cases violate it; its van't Hoff temperature dependence
-enters through input features, not through the structure of the model\cite{nooraiepour2026}. A penalty-trained
+enters through input features, not through the structure of the model\cite{nooraiepour2026}. In a related preprint the same
+authors argue that such thermodynamic constraints should stay soft, because a single equilibrium constant may not
+describe a heterogeneous surface and a network should be free to learn the temperature dependence of each
+sample\cite{nooraiepour2026arxiv}. A penalty-trained
 network is not provably monotone; monotonicity can only be certified afterwards\cite{liu2020cert}, unless the
 architecture builds it in\cite{wehenkel2019,you2017}; physics-guided architectures hard-code physical
 constraints in the same way in lake-temperature models\cite{daw2020}.
@@ -152,7 +158,10 @@ than \V{l47_err}{10}~kJ\,mol$^{-1}$ under a hard thermodynamic constraint, while
 accuracy\cite{leenhouts2025}. On experimental vapor--liquid equilibria related by the Clapeyron equation, a hard
 constraint matched a soft one for the vapor pressure and vapor volume, though not for the liquid volume or the
 enthalpy of vaporization, at far higher thermodynamic consistency; an augmented Lagrangian improved the soft
-constraint's consistency over a fixed penalty weight\cite{pavsek2026}. In predicting hydrogen crossover in water
+constraint's consistency over a fixed penalty weight\cite{pavsek2026}. That study is the closest to ours; it tests on
+molecules not seen in training and imposes an exact relation between predicted properties, whereas here the held-out
+quantity is a temperature, the data are a few measured isotherms per material, and the constraint is an inequality. In
+predicting hydrogen crossover in water
 electrolysers, a network built on Henry's, Fick's and Faraday's laws extrapolated in pressure better than a
 network with soft physics constraints\cite{kim2026apen}. Without constraints, symbolic regression fits stepped water
 isotherms measured at one or more temperatures\cite{haghpanah2023}; in another study, on historical adsorption data sets, symbolic regression stalled when zero uptake at zero pressure, a
@@ -174,7 +183,9 @@ water isotherms better than penalties, generic networks and classical models. It
 factorial design that crosses the shape constraint (none, penalty or hard) with the temperature structure (free in
 $\C{1}/T$, van't Hoff per term, or a temperature-invariant characteristic curve). The reference model, P, is the cell
 with hard constraints and van't Hoff terms: a positive mixture of Langmuir and cooperative terms written as the
-derivative of one convex potential, fitted to each material. It is compared with its penalty and unconstrained twins,
+derivative of one convex potential, fitted to each material. We call it machine-learned in a modest sense: it has
+\V{p_npar}{18} parameters, fitted by gradient-based optimization to the isotherms of a single material, and it is much closer to a
+classical mixture isotherm than to a network trained across many materials. It is compared with its penalty and unconstrained twins,
 the hard-constrained cells of the other two temperature structures, a generic neural network and a dual-site Sips
 model with van't Hoff affinities. The data are \V{n_conf}{13} real sets of water isotherms measured at
 \W{min_T_word}{three} or more temperatures, \V{n_mof}{5} on MOFs and \V{n_cof}{8} on COFs. Each model predicts a
@@ -196,7 +207,8 @@ refits, a monotonicity weight $\C{10}^{\V{vw_e3}{6}}$ times heavier removed them
 the confirmatory materials; the weight a rule chose on the development materials left \V{vw_sel_in}{4}.
 \item A pre-registered, inconclusive accuracy comparison of the hard constraints with the penalty (error ratio
 \V{h1b_R}{1.10}, \V{h1b_lo}{0.93} to \V{h1b_hi}{1.65}): no cost was detected, but a cost larger than the margin could
-not be excluded.
+not be excluded. The same holds against dual-site Sips (\V{h1e_R}{1.23}, \V{h1e_lo}{0.92} to \V{h1e_hi}{1.96}), a
+classical model that carries the same guarantee.
 \item Descriptive and exploratory evidence that points to the temperature dependence as the next thing to constrain: P's heat,
 whose sign is not constrained, was negative in \V{h3q_p_neg}{10} of \V{h3_fits}{26} extrapolations, positive heats
 removed its worst failure (post hoc), and the characteristic curves had the lowest median errors (descriptive).
@@ -525,6 +537,16 @@ isotherm over a temperature swing, a non-monotone stretch can make an adsorber a
 error that only a dedicated check would reveal. The problem is not peculiar to learned models: the isosteres of the
 classical isostere extrapolation crossed in \V{iso_fold}{15} of \V{h3_fits}{26} extrapolations.
 
+Nor is the guarantee peculiar to them. The dual-site Sips model C1 is a sum of increasing terms, so it is monotone
+without any added constraint. It had no violating fit, its accuracy could not be separated from P's
+($R = \V{h1e_R}{1.23}$, \V{h1e_lo}{0.92} to \V{h1e_hi}{1.96}), and its heat left the range in \V{h3q_c1_any}{2} fits
+against \V{h3q_p_any}{14} for P. For a single material with a few isotherms, these results therefore give no reason to
+prefer P over C1. What P adds, a finite Henry slope and an isotherm derived from one potential, could not be tested on
+these data. The choice between a hard constraint and a penalty arises only when the function class is wider than a sum of
+increasing terms, as in a network, or in a mixture whose capacities may change sign, as in V-pen. Such flexible models are
+used where one model must cover many materials or operating conditions, and there the guarantee has to be built in or
+checked; whether our results carry over to that setting was not tested.
+
 \subsection{Temperature dependence and the sign of the heat}
 
 The shape constraints say nothing about how the isotherm moves with temperature. P's heats $Q_k$ and capacity
@@ -537,14 +559,16 @@ same sign freedom, but their reported seeds happened to extrapolate well there (
 For water in rigid frameworks, whose adsorption is exothermic, $Q_k > \C{0}$ and $\alpha_k \ge \C{0}$ are natural
 constraints that P lacks; with both, every term's affinity and capacity fall with temperature and the heat is positive by
 construction. A recent sorption model makes the opposite choice, keeping its thermodynamic constraints as penalties and
-bringing the temperature dependence in through input features\cite{nooraiepour2026}. Here, P's worst extrapolation came from a term with a negative heat and a capacity rising with temperature (post hoc). In an exploratory refit with the two sign constraints added and nothing else changed (P-sign; post hoc,
+bringing the temperature dependence in through input features\cite{nooraiepour2026}, on the argument that a rigid van't
+Hoff form may fail on heterogeneous surfaces\cite{nooraiepour2026arxiv}. Here, P's worst extrapolation came from a term with a negative heat and a capacity rising with temperature (post hoc). In an exploratory refit with the two sign constraints added and nothing else changed (P-sign; post hoc,
 Methods), the COF-SO\ID{\textsubscript{3}}H error fell from $E = \V{sulfo_sel_pct}{404}\%$ to \V{ps_so3h_pct}{5.6}\%
 (all five seeds \V{ps_so3h_lo_pct}{5.6}\% to \V{ps_so3h_hi_pct}{17}\%). P-sign was not better everywhere
 (\V{ps_482_pct}{60}\% against \V{p_482_pct}{9.3}\% for P on COF-482-hydrazide in E-high; heats above
 \V{qst_hi}{150}~kJ\,mol$^{-1}$ somewhere on the grid in \V{ps_high}{8} of \V{ps_fits}{26} extrapolations, where on the
 grid was not analysed), and over all materials its error relative to P was \V{ps_vs_p}{0.81} (\V{ps_vs_p_lo}{0.54} to
 \V{ps_vs_p_hi}{1.05}; Note~S\snote{6}). Most of its coefficients $\alpha_k$ sat at the bound zero (\V{ps_alpha0}{131} of
-\V{ps_alpha_n}{156}). Designed after the confirmatory results were known, from one failure, P-sign is a hypothesis for a
+\V{ps_alpha_n}{156}). The argument for soft thermodynamic constraints is therefore not refuted here: fixing the signs
+prevented an unphysical extrapolation on one material and made another worse. Designed after the confirmatory results were known, from one failure, P-sign is a hypothesis for a
 future pre-registered test, not a result of this one.
 
 \subsection{Interpreting the inconclusive accuracy comparison}
@@ -578,8 +602,8 @@ offer only two training temperatures in the extrapolation tasks; with two, fits 
 by two orders of magnitude at a third temperature, as P's seeds did on COF-SO\ID{\textsubscript{3}}H. The number of
 temperatures was not varied here, so its effect is an interpretation, not a result. Until it is tested on materials
 measured at many temperatures, such as Mg-SU-102, learned isotherm models fitted to so few temperatures should report
-the spread over restarts, and water isotherms measured at four or more temperatures, with deposited numbers, may matter
-more for temperature extrapolation than any constraint tested here.
+the spread over restarts. Water isotherms measured at four or more temperatures, with deposited numbers, would allow the
+effect of the number of temperatures to be tested.
 
 \subsection{Isosteric heat}
 
@@ -599,10 +623,11 @@ For anyone who builds or evaluates a learned isotherm model fitted to few temper
 practices:
 \begin{enumerate}
 \item Count shape violations on a grid finer than any penalty's collocation points, and report the count: a penalty
-weight chosen for accuracy left violations in a third of the fits (pre-registered), and one chosen on tuning materials
-that showed no violations did not transfer to new ones (post hoc).
-\item Where a guarantee is wanted, build the property into the model; no accuracy cost was detected here, although one
-of up to \V{h1b_cost_pct}{65}\% could not be excluded (pre-registered).
+weight chosen for accuracy left violations in a third of the fits (pre-registered), and one that showed no violations in the \V{vw_dev_fits}{8} extrapolations on the tuning materials still left some on new
+ones (post hoc).
+\item Where a guarantee is wanted, first ask whether a classical model that has it, such as dual-site Sips, is enough. If
+a more flexible model is needed, build the property in; no accuracy cost was detected here, although one of up to
+\V{h1b_cost_pct}{65}\% could not be excluded (pre-registered).
 \item Constrain the temperature dependence as well, at least the sign of the heats; the shape constraints alone allowed
 P's worst failure (post hoc).
 \item Report the spread of the held-out error over restarts; with two training temperatures it can exceed two orders of
@@ -669,6 +694,10 @@ nearest training temperature:
 \begin{enumerate}
 \item The hard shape constraints gave no shape violation in any extrapolation fit, by construction; the penalty
 model at its accuracy-tuned weight violated in \V{h3_vpen}{9} of \V{h3_fits}{26} (pre-registered).
+\item A classical dual-site Sips model, monotone by construction as well, gave the same guarantee, and its accuracy could
+not be separated from that of the constrained learned model ($R = \V{h1e_R}{1.23}$, \V{h1e_lo}{0.92} to
+\V{h1e_hi}{1.96}; pre-registered). For one material with few isotherms, the guarantee alone is no reason to use a learned
+model.
 \item The accuracy comparison of the hard constraints with the penalty was inconclusive ($R = \V{h1b_R}{1.10}$,
 \V{h1b_lo}{0.93} to \V{h1b_hi}{1.65}): no cost was detected, and a cost larger than the \V{sesoi_pct}{25}\% margin
 was not excluded (pre-registered).
@@ -683,9 +712,8 @@ future pre-registered test.
 \end{enumerate}
 These conclusions rest on \V{n_conf}{13} mostly digitized data sets, short temperature steps from two training
 temperatures for most materials and no calorimetric heat found for the confirmatory set; isotherms measured at
-more temperatures would test whether extrapolation improves with them. Beyond water sorbents, the study shows how to test a constraint strategy so that a null result can be
-told apart from an inconclusive one, and it suggests that where a guarantee is wanted, building it into the model cost no detectable accuracy here, although a cost larger than
-the margin was not excluded.
+more temperatures would test whether extrapolation improves with them. Beyond water sorbents, the protocol fixes in advance what separates a null result from an inconclusive one; by
+that standard, the primary comparison here was inconclusive, and a larger set of materials is needed to settle it.
 
 \section{Methods}
 
@@ -851,7 +879,7 @@ Pillow~\V{v_pil}{12.2.0}, and the figures matplotlib~\ID{3.10.9}\cite{hunter2007
 requirements-lock.txt, part of the frozen manifest. 
 
 \paragraph*{Use of generative AI.} The first author used generative AI assistants from Anthropic as tools:
-Claude Code (models Claude Opus~\ID{5} and Claude Opus~\ID{5.5}) and Claude Science (model Claude
+Claude Code (models Claude Opus~\ID{5}, Claude Opus~\ID{5.5} and Claude Opus~\ID{5.6}) and Claude Science (model Claude
 Opus~\ID{5.5}). They assisted with writing, running and checking the code of the analysis and the figures, with drafting, language
 editing and checking of the text, and with checking bibliographic records. The prompts were task instructions written by the first author in plain language and, where an assistant passed part
 of a task to another under those instructions, written task briefs, with the files of the repository as context; for example, an
@@ -952,7 +980,7 @@ editor, referees and data reviewer as a confidential file uploaded with the subm
 This work received no specific funding.
 
 \emph{Use of generative AI tools.} During the preparation of this work the first author used Claude Code
-(Anthropic; models Claude Opus~\ID{5} and Claude Opus~\ID{5.5}) and Claude Science (Anthropic; model
+(Anthropic; models Claude Opus~\ID{5}, Claude Opus~\ID{5.5} and Claude Opus~\ID{5.6}) and Claude Science (Anthropic; model
 Claude Opus~\ID{5.5}) as tools to assist with writing, running and checking code, with drafting, language editing and checking of the
 manuscript, the ESI and the cover letter, and with checking bibliographic records. The first author designed the
 study, made every scientific decision, and reviewed and edited all content. The AI tools are not authors; the
