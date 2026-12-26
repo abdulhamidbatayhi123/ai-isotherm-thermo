@@ -135,11 +135,11 @@ def panel_h3(ax, v):
                 fontsize=fs.SMALL_PT, transform=ax.get_yaxis_transform())
     ax.axvline(0.2, color=fs.ROLE["muted"], lw=0.6, ls=":")
     ax.set_yticks(range(len(names)))
-    ax.set_yticklabels([n.replace("V-pen, heavy", "V-pen, weight from\ndev. set (post hoc)") for n in reversed(names)])
+    ax.set_yticklabels([n.replace("V-pen, heavy", "V-pen, dev.-set\nweight (post hoc)") for n in reversed(names)])
     ax.tick_params(axis="y", length=0)
     k0 = len(names) - 1
     for g, n in GROUPS:
-        ax.text(-0.62, k0 - (n - 1) / 2, g, rotation=90, ha="center", va="center", fontsize=fs.SMALL_PT,
+        ax.text(-0.66, k0 - (n - 1) / 2, g, rotation=90, ha="center", va="center", fontsize=fs.SMALL_PT,
                 transform=ax.get_yaxis_transform())
         if k0 - n + 0.5 > 0.5:
             ax.axhline(k0 - n + 0.5, color=fs.OI["light"], lw=0.5)
@@ -156,11 +156,11 @@ def main():
     fs.apply()
     fig = plt.figure(figsize=(fs.W2, 84 * fs.MM))
     ax1 = fig.add_axes([0.205, 0.14, 0.35, 0.80])
-    ax2 = fig.add_axes([0.80, 0.14, 0.135, 0.80])
+    ax2 = fig.add_axes([0.82, 0.14, 0.125, 0.80])
     panel_h1(ax1, v)
     panel_h3(ax2, v)
     fs.letter(ax1, "a", x=-0.56)
-    fs.letter(ax2, "b", x=-0.98)
+    fs.letter(ax2, "b", x=-1.06)
     print(fs.save(fig, stem, inputs=[str(src), str(DSD), str(VW)]))
 
 

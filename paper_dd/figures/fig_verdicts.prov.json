@@ -1,0 +1,25 @@
+{
+ "figure": "fig_verdicts",
+ "size_mm": [
+  171.0,
+  84.0
+ ],
+ "font_pt": [
+  7.0,
+  8.0
+ ],
+ "made": "2026-12-26 22:57:27",
+ "hash": "sha256, text files LF-normalised",
+ "style": "figure_scripts/figstyle.py",
+ "style_sha256": "89704f9b24776265f69cdc80f3ee3d064dec605b5c4942d92cc0c4091fff9283",
+ "script": "figure_scripts/fig_verdicts.py",
+ "script_sha256": "b97dd5988806ed4ecb146ec0821b33cbf9b6255f4fe38ba9e922c55a22b9cf7a",
+ "inputs": {
+  "../results/verdicts.json": "727112e3b39e6385d188f5255b89af4193d3529f826d2adc2dc7ffc3f729374a",
+  "../results/descriptive_seeds.json": "f7c02e5686714ee9d497840f1ed8045e3910f3012588ed8ea8c613fbe8a4e892",
+  "../results/vpen_weight_summary.json": "e98eb0e0862f5090f92bf886c4e8c9568b878630d09a588fdd7bd4fcba26b126"
+ },
+ "git_dirty_files": [
+  "paper_dd/figure_scripts/fig_verdicts.py"
+ ]
+}

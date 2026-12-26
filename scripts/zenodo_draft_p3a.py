@@ -31,11 +31,12 @@ TITLE = ("Code, results and pre-registration for: Admissible but not necessarily
          "penalties for machine-learned water isotherms extrapolated in temperature")
 DESC = ("<p>Archive of the repository github.com/abdulhamidbatayhi123/ai-isotherm-thermo for the manuscript "
         "\"Admissible but not necessarily accurate: hard constraints versus penalties for machine-learned water isotherms "
-        "extrapolated in temperature\" (A. Batayhi and H. Cankurt; submitted to Digital Discovery). Versions up to 1.1.7 "
+        "extrapolated in temperature\" (A. Batayhi and H. Cankurt; prepared for Digital Discovery). Versions up to 1.1.7 "
         "carried the earlier title \"Hard Constraints or Penalties? Temperature Extrapolation of MOF and COF Water "
         "Isotherms\"; version 1.2.0 adds the Digital Discovery sources (paper_dd/: text, ESI, figure scripts and the "
         "script that checks every number in the text against its source file) and a reviewer path in the README, with "
-        "results, data and analysis code identical to version 1.1.7. It contains the frozen pre-registration and "
+        "results, data and analysis code identical to version 1.1.7; version 1.3.0 revises that text (no result "
+        "changed). It contains the frozen pre-registration and "
         "its manifest (SHA-256 of every frozen file), the public corrections ledger, the models, fitting, scoring "
         "and thermodynamic code, the separately written second scorer, every confirmatory, synthetic-heat, "
         "sensitivity and diagnostic run record and result file, the figure scripts with provenance, and the "
@@ -46,7 +47,7 @@ DESC = ("<p>Archive of the repository github.com/abdulhamidbatayhi123/ai-isother
         "set is in the freeze manifest.</p>")
 
 
-VERSION = "v1.2.0"
+VERSION = "v1.3.0"
 KEYWORDS = ["metal-organic frameworks", "covalent organic frameworks", "water adsorption", "adsorption isotherm",
             "isosteric heat", "physics-informed machine learning", "shape constraints", "pre-registration",
             "benchmark"]
