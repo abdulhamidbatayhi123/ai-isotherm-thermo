@@ -28,7 +28,7 @@
 \titlespacing*{\subsection}{0pt}{1.8ex plus 0.5ex minus 0.2ex}{0.6ex}
 \titlespacing*{\subsubsection}{0pt}{1.4ex plus 0.4ex minus 0.2ex}{0.4ex}
 \usepackage[hidelinks]{hyperref}
-\hypersetup{pdftitle={Admissible but not necessarily accurate: hard constraints versus penalties for machine-learned water isotherms extrapolated in temperature},pdfauthor={Abdulhamid Batayhi, Hasan Cankurt}}
+\hypersetup{pdftitle={Admissible but not necessarily accurate: hard constraints versus penalties for machine-learned water isotherms extrapolated in temperature},pdfauthor={Abdulhamid Batayhi}}
 \input{ms_macros.tex}
 \renewcommand{\figurename}{Fig.}
 \setlength{\emergencystretch}{1.5em}
@@ -39,14 +39,13 @@
 \begin{flushleft}
 {\sffamily\bfseries\LARGE\setstretch{\C{1.15}} Admissible but not necessarily accurate: hard constraints versus penalties for machine-learned water isotherms extrapolated in temperature\textsuperscript{\textdagger}\par}
 \vspace{10pt}
-{\sffamily\large Abdulhamid Batayhi\textsuperscript{a} and Hasan Cankurt\textsuperscript{*b}\par}
+{\sffamily\large Abdulhamid Batayhi\par}
 \end{flushleft}
 \begingroup
 \renewcommand{\thefootnote}{}
-\footnotetext{\hspace*{-\C{1.8}em}\textsuperscript{a}\,Department of Mechatronics Engineering, Faculty of Mechanical
-Engineering, Yildiz Technical University, \ID{34220} Istanbul, T\"urkiye.}
-\footnotetext{\hspace*{-\C{1.8}em}\textsuperscript{b}\,Department of Food Engineering, Faculty of Chemical and Metallurgical
-Engineering, Yildiz Technical University, \ID{34220} Istanbul, T\"urkiye. E-mail: hasan.cankurt@yildiz.edu.tr}
+\footnotetext{\hspace*{-\C{1.8}em}Department of Mechatronics Engineering, Faculty of Mechanical
+Engineering, Yildiz Technical University, \ID{34220} Istanbul, T\"urkiye. E-mail: abdulhamid.batayhi@std.yildiz.edu.tr}
+
 \footnotetext{\hspace*{-\C{1.8}em}\textdagger\,Electronic supplementary information (ESI) available: data set,
 per-material error ratios, violating fits, seed spread, isosteric-heat tests, data set variants, bootstrap intervals
 and model settings, and the penalty-weight refit (Tables S1--S9); confirmatory isotherms (Fig.~S1); synthetic worlds
@@ -730,7 +729,7 @@ that standard, the primary comparison here was inconclusive, and a larger set of
 
 The design, the data, the models, the tuning rules, the metrics, the statistical tests and the words of every
 verdict were fixed in a pre-registration\cite{nosek2018} and frozen before any confirmatory fit. The freeze is a public, tagged
-commit (\texttt{prereg-p3a-freeze}), held in the first author's public repository rather than an external registry, so
+commit (\texttt{prereg-p3a-freeze}), held in the author's public repository rather than an external registry, so
 its hashes prove the content of the frozen files, not the time of freezing. Its manifest holds the SHA-256 of \V{n_frozen}{71} files (text, data, tuned configurations, synthetic-world and power results, and every script that builds,
 fits or scores, including a second scorer written separately from the frozen text by an AI agent, Claude, without
 importing the first's code) and the package versions; the
@@ -888,14 +887,14 @@ pandas~\V{v_pd}{3.0.3}\cite{mckinney2010}; the digitization used PyMuPDF~\V{v_fi
 Pillow~\V{v_pil}{12.2.0}, and the figures matplotlib~\ID{3.10.9}\cite{hunter2007}. Exact versions of the fitting and digitization packages are in
 requirements-lock.txt, part of the frozen manifest. 
 
-\paragraph*{Use of generative AI.} The first author used generative AI assistants from Anthropic as tools:
+\paragraph*{Use of generative AI.} The author used generative AI assistants from Anthropic as tools:
 Claude Code (models Claude Opus~\ID{5}, Claude Opus~\ID{5.5} and Claude Opus~\ID{5.6}) and Claude Science (model Claude
 Opus~\ID{5.5}). They assisted with writing, running and checking the code of the analysis and the figures, with drafting, language
-editing and checking of the text, and with checking bibliographic records. The prompts were task instructions written by the first author in plain language and, where an assistant passed part
+editing and checking of the text, and with checking bibliographic records. The prompts were task instructions written by the author in plain language and, where an assistant passed part
 of a task to another under those instructions, written task briefs, with the files of the repository as context; for example, an
 instruction to write a second scorer from the frozen pre-registration text alone, without importing the analysis
 code (Pre-registration), and an instruction to check every entry of the reference list against its bibliographic
-record. The first author reviewed and edited all code and text produced with the tools; they are in the public repository,
+record. The author reviewed and edited all code and text produced with the tools; they are in the public repository,
 where the test suite, the freeze-manifest check and the manuscript build that checks every number
 against its source file apply to them. No generative image model was used: every figure was drawn by the plotting
 scripts of the repository from its result files. The Acknowledgements give the tool details.
@@ -947,8 +946,7 @@ V-pen.\par}
 \section*{Author contributions}
 
 A.B.: conceptualization, methodology, software, data curation, formal analysis,
-investigation, visualization, writing -- original draft, and writing -- review and editing. H.C.: supervision. Both
-authors read and approved the final manuscript.
+investigation, visualization, writing -- original draft, and writing -- review and editing.
 
 \section*{Conflicts of interest}
 
@@ -986,14 +984,14 @@ exactly.
 
 \section*{Acknowledgements}
 
-This work received no specific funding.
+Hasan Cankurt (Yildiz Technical University) supervised this work and read the manuscript. This work received no specific funding.
 
-\emph{Use of generative AI tools.} During the preparation of this work the first author used Claude Code
+\emph{Use of generative AI tools.} During the preparation of this work the author used Claude Code
 (Anthropic; models Claude Opus~\ID{5}, Claude Opus~\ID{5.5} and Claude Opus~\ID{5.6}) and Claude Science (Anthropic; model
 Claude Opus~\ID{5.5}) as tools to assist with writing, running and checking code, with drafting, language editing and checking of the
-manuscript, the ESI and the cover letter, and with checking bibliographic records. The first author designed the
+manuscript, the ESI and the cover letter, and with checking bibliographic records. The author designed the
 study, made every scientific decision, and reviewed and edited all content. The AI tools are not authors; the
-authors take full responsibility for the content of this publication.
+author takes full responsibility for the content of this publication.
 
 {\raggedright
 \input{refs_main_v2.tex}
