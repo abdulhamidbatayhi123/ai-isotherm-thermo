@@ -91,7 +91,7 @@ OVERRIDES = {
                          bf("2021") + ", pp. 26548--26560, arXiv:2109.01050.",
     "zenodo_p3a": ("A. Batayhi, Code, results and pre-registration for: Admissible but not necessarily accurate: hard "
                    "constraints versus penalties for machine-learned water isotherms extrapolated in temperature, version "
-                   "1.3.0, Zenodo, " + BS + "textbf{2026}, DOI: 10.5281/zenodo.25667248."),
+                   "1.2.0, Zenodo, " + BS + "textbf{2026}, DOI: 10.5281/zenodo.24653066."),
     "isodb": "D. W. Siderius, V. K. Shen, R. D. Johnson III and R. D. van Zee, eds., " +
              it("NIST/ARPA-E Database of Novel and Emerging Adsorbent Materials") + ", version 1.0.4, National "
              "Institute of Standards and Technology, Gaithersburg, MD, " + bf("2020") +
