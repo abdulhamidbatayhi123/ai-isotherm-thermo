@@ -12,6 +12,7 @@ SRC = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
 NEW = {
+ "wu2016": "D. Wu, X. Guo, H. Sun and A. Navrotsky, \\textit{J. Phys. Chem. C}, \\textbf{2016}, \\textit{120}, 7562--7567, DOI: 10.1021/acs.jpcc.5b12239.",
  "kim2026apen": "Y.-W. Kim, J. Lee, C. Kang and Y.-C. Byun, \\textit{Appl. Energy}, \\textbf{2026}, \\textit{421}, 128220, DOI: 10.1016/j.apenergy.2026.128220.",
  "khan2025": "M. A. Khan and S. Mitra, \\textit{Int. Commun. Heat Mass Transfer}, \\textbf{2025}, \\textit{168}, 109443, DOI: 10.1016/j.icheatmasstransfer.2025.109443.",
  "pan1998": "H. Pan, J. A. Ritter and P. B. Balbuena, \\textit{Langmuir}, \\textbf{1998}, \\textit{14}, 6323--6327, DOI: 10.1021/la9803373.",
@@ -35,6 +36,7 @@ NEW = {
 }
 
 VERIFIED = {
+ "wu2016": "Crossref (2027-01-02); accepted manuscript read at OSTI 2026-10-13 (research/lit_3a_calorimetry.md K04)",
  "kim2026apen": "Crossref + OpenAlex abstract",
  "daw2020": "Crossref + OpenAlex abstract",
  "khan2025": "Crossref; abstract via publisher-page/ResearchGate snippets (web search 2026-11-28)",

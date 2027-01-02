@@ -180,7 +180,8 @@ conditions ``often'' (lower Wilson bound of the rate at least \V{h3_thr_pct}{20}
 over the measured range. The failure direction of the accuracy comparison of hard constraints with penalties (penalty better) therefore
 could not be produced synthetically, and it is tested as non-inferiority. The rival claim, that penalties suffice for accuracy,
 predicts the same equivalence, so accuracy alone cannot separate the two approaches; admissibility (H3) is the
-comparison that can.
+comparison that can. Its prediction, at least one violating fit for V-pen and none for P, was met in only one of the
+\W{n_truth_word}{five} worlds before the freeze: V-pen violated in \V{fw_vpen}{3} of \V{h3_fits}{26} fits in FW and in none in the other four.
 
 The power of each verdict was simulated with the frozen analysis code at $n = \V{n_conf}{13}$
 (\V{mde_nsim}{2000} simulations per setting). At the spread expected for the comparison with V-pen
@@ -225,7 +226,9 @@ with no false detection; markers drawn hollow are not read by the raster method.
 another paper\cite{kang2024} (its Figure~\ID{1a} and Supplementary Figure~\ID{21a}), the root-mean-square uptake error per series was \V{dig_ras_lo}{0.11} to
 \V{dig_ras_hi}{0.19}\% of the axis span, or \V{dig_rel_lo}{0.0012} to \V{dig_rel_hi}{0.0034} of the series'
 largest uptake, again with no false detection; markers hidden under other markers are missed (recall of the
-visible markers \V{hk_recvis_lo}{0.91} to \V{hk_recvis_hi}{1.00}). On vector figures of two further papers\cite{liu2022emm8,gao2026} read
+visible markers \V{hk_recvis_lo}{0.91} to \V{hk_recvis_hi}{1.00}; of all points \V{hk_rec_lo_f}{0.26} to \V{hk_rec_hi_f}{0.92}). The lowest value is the pristine
+HKUST-1 series, where \V{hk_iso_missed}{3} of \V{hk_iso_n}{9} isolated markers were missed as well, because its markers are partly transparent and
+their color falls outside the tolerance. On vector figures of two further papers\cite{liu2022emm8,gao2026} read
 through their legend colors, every point was recovered and the root-mean-square uptake error was
 \V{vec_leg_lo}{0.04} to \V{vec_leg_hi}{0.08}\% of the axis span. The noise level of the synthetic tests,
 \V{sigma_pct}{0.4}\% of $\qref$, is the largest raster error per isotherm maximum rounded up.

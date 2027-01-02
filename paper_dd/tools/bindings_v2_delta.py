@@ -1,9 +1,23 @@
 """Presentation-only bindings of the Digital Discovery v2 text (decision D3): new keys computed from the result files
 of the repository at c5ce7e2 (same evaluation as paper/tex/build_ms.py G1), and v1.1.7 keys no longer used in the v2
 text (moved numbers stay bound in the ESI; removed numbers are listed in CHANGELOG_v2.md). No v1.1.7 binding is redefined."""
-FILES = {}
+FILES = {'WFW': 'results/verdicts_worlds_FW.json'}
 
 ADD = {
+    'c1_seed_lo_pct': {'expr': "int(round(100*min([r for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'C1' and r['task'] == 'E-high' and r['material'].startswith('HFPTP-DMePDA-COF')][0]['E_all_seeds'].values())))", 'fmt': 'd'},
+    'c1_seed_hi_pct': {'expr': "int(round(100*max([r for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'C1' and r['task'] == 'E-high' and r['material'].startswith('HFPTP-DMePDA-COF')][0]['E_all_seeds'].values()), -3))", 'fmt': 'd'},
+    'c1_seed_dec': {'expr': "math.log10(max([r for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'C1' and r['task'] == 'E-high' and r['material'].startswith('HFPTP-DMePDA-COF')][0]['E_all_seeds'].values())/min([r for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'C1' and r['task'] == 'E-high' and r['material'].startswith('HFPTP-DMePDA-COF')][0]['E_all_seeds'].values()))", 'fmt': 'f1'},
+    'p_seed_dec': {'expr': "math.log10(max([r for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'P' and r['task'] == 'E-high' and r['material'].startswith('COF-SO3H')][0]['E_all_seeds'].values())/min([r for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'P' and r['task'] == 'E-high' and r['material'].startswith('COF-SO3H')][0]['E_all_seeds'].values()))", 'fmt': 'f1'},
+    'h3q_neg_a': {'expr': "sum(1 for r in (RD0+RD1+RD2) if r['cell'] == 'P' and (r['heat']['neg_in'] + r['heat']['neg_out']) > 0 and min(r['terms']['alpha_per_K']) < 0)", 'fmt': 'd'},
+    'h3q_neg_q': {'expr': "sum(1 for r in (RD0+RD1+RD2) if r['cell'] == 'P' and (r['heat']['neg_in'] + r['heat']['neg_out']) > 0 and min(r['terms']['Q_kJ']) < 0)", 'fmt': 'd'},
+    'hk_rec_lo': {'expr': "int(round(100*min([s['recall'] for f in ('hkust1_si21a', 'hkust1_fig1a') for s in DV['figures'][f]['series'].values()])))", 'fmt': 'd'},
+    'hk_rec_hi': {'expr': "int(round(100*max([s['recall'] for f in ('hkust1_si21a', 'hkust1_fig1a') for s in DV['figures'][f]['series'].values()])))", 'fmt': 'd'},
+    'hk_rec_lo_f': {'expr': "min([s['recall'] for f in ('hkust1_si21a', 'hkust1_fig1a') for s in DV['figures'][f]['series'].values()])", 'fmt': 'f2'},
+    'hk_rec_hi_f': {'expr': "max([s['recall'] for f in ('hkust1_si21a', 'hkust1_fig1a') for s in DV['figures'][f]['series'].values()])", 'fmt': 'f2'},
+    'hk_iso_missed': {'expr': "[s for s in DV['figures']['hkust1_fig1a']['series'].values() if s['recall'] < 0.5][0]['n_isolated'] - [s for s in DV['figures']['hkust1_fig1a']['series'].values() if s['recall'] < 0.5][0]['n_isolated_matched']", 'fmt': 'd'},
+    'hk_iso_n': {'expr': "[s for s in DV['figures']['hkust1_fig1a']['series'].values() if s['recall'] < 0.5][0]['n_isolated']", 'fmt': 'd'},
+    'fw_vpen': {'expr': "WFW['H3']['cells']['V-pen']['violating_in_domain']", 'fmt': 'd'},
+    'wu_T': {'doc': 'PREREG_P3A.md', 'contains': 'at 25 C only on a water-unstable sample', 'scale': 1},
     'sulfo_seed_lo_pct': {'expr': "100*min([r for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'P' and r['task'] == 'E-high' and r['material'].startswith('COF-SO3H')][0]['E_all_seeds'].values())", 'fmt': 'f1'},
     'sulfo_seed_hi_pct': {'expr': "int(round(100*max([r for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'P' and r['task'] == 'E-high' and r['material'].startswith('COF-SO3H')][0]['E_all_seeds'].values()), -1))", 'fmt': 'd'},
     'sulfo_sel_pct': {'expr': "int(round(100*[r for r in (CR0+CR1+CR2+CR3) if r['cell'] == 'P' and r['task'] == 'E-high' and r['material'].startswith('COF-SO3H')][0]['E']))", 'fmt': 'd'},
